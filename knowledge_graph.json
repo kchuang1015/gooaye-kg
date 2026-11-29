@@ -18946,9 +18946,9 @@
     "last_update": "2026-11-29",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP248 分析報告",
+    "source": "EP1-EP249 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2331,
+    "total_entities": 2337,
     "total_relations": 911
   },
   "nodes": [
@@ -48467,6 +48467,78 @@
       "name": "標普600 ETF（SPSM）",
       "notion_id": "427b9258820781d4bcabfff99f9900e6",
       "type": "🏢公司/標的"
+    },
+    {
+      "description": "買房要留安全邊際：不要剛好把可付房貸金額抓滿，要留空間因應升息與裁員。",
+      "eps": [
+        "EP249"
+      ],
+      "first_ep": "EP249",
+      "id": "ep249-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "買房要留安全邊際，不要把可付房貸抓滿",
+      "notion_id": "427b925882078164be62eae8e637e4e7",
+      "type": "🧠心法"
+    },
+    {
+      "description": "低利房貸與5-6%投資報酬之間約有3-4%利差，這是長貸的經濟理由。",
+      "eps": [
+        "EP249"
+      ],
+      "first_ep": "EP249",
+      "id": "ep249-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "低利長貸與投資報酬的3-4%利差，是長貸的經濟理由",
+      "notion_id": "427b925882078165bcfedce73a723fe6",
+      "type": "🧠心法"
+    },
+    {
+      "description": "小資金與大盤定期定額族群不太需要避險；積極操作且資金達一兩千萬以上才需要考慮。",
+      "eps": [
+        "EP249"
+      ],
+      "first_ep": "EP249",
+      "id": "ep249-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "小資金與定期定額不用避險，積極操作大資金才要",
+      "notion_id": "427b9258820781f48a54eefec9608dd8",
+      "type": "🧠心法"
+    },
+    {
+      "description": "避險部位必須與被避險部位有相關性或負相關，不能拿八竿子打不著的東西硬湊。",
+      "eps": [
+        "EP249"
+      ],
+      "first_ep": "EP249",
+      "id": "ep249-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "避險部位必須與被避險部位有相關性或負相關",
+      "notion_id": "427b9258820781eea9c7fcaaf34608d8",
+      "type": "🧠心法"
+    },
+    {
+      "description": "資金變大後首要考慮不是賺更多，而是風險控制；猴子都知道怎麼賺更多錢。",
+      "eps": [
+        "EP249"
+      ],
+      "first_ep": "EP249",
+      "id": "ep249-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "資金變大後先想風險控制，不是先想賺更多",
+      "notion_id": "427b9258820781dab7bccd07909456fc",
+      "type": "🧠心法"
+    },
+    {
+      "description": "判斷泡沫最簡單的方法：看它有沒有真的賺錢、有沒有生產力、財報成長能否對應股價。",
+      "eps": [
+        "EP249"
+      ],
+      "first_ep": "EP249",
+      "id": "ep249-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "判斷泡沫看生產力與財報，不是單一PE門檻",
+      "notion_id": "427b9258820781798b8cd43da5eea589",
+      "type": "🧠心法"
     }
   ]
 }
