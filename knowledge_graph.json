@@ -18946,9 +18946,9 @@
     "last_update": "2026-12-03",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP252 分析報告",
+    "source": "EP1-EP253 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2361,
+    "total_entities": 2369,
     "total_relations": 911
   },
   "nodes": [
@@ -48837,6 +48837,104 @@
       "importance": "⭐⭐⭐⭐",
       "name": "面板（面板類股）",
       "notion_id": "42bb9258820781258dd6d491301fe157",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "已經做錯還去加槓桿，是跌入萬劫不復的第一步。",
+      "eps": [
+        "EP253"
+      ],
+      "first_ep": "EP253",
+      "id": "ep253-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "已經做錯還去加槓桿，是跌入萬劫不復的第一步",
+      "notion_id": "42bb92588207810aa050cd54b7e06393",
+      "type": "🧠心法"
+    },
+    {
+      "description": "他相信Hot Streak與Cold Hand：順的時候加把勁，不順時減碼甚至休息。",
+      "eps": [
+        "EP253"
+      ],
+      "first_ep": "EP253",
+      "id": "ep253-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "順的時候加把勁，不順時減碼甚至休息",
+      "notion_id": "42bb9258820781dfb440ed9773e52551",
+      "type": "🧠心法"
+    },
+    {
+      "description": "沒有辦法掌握的事情就Let it be，只去掌握自己能解決的事情。",
+      "eps": [
+        "EP253"
+      ],
+      "first_ep": "EP253",
+      "id": "ep253-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "沒有辦法掌握的事情就 Let it be，只去掌握自己能解決的事情",
+      "notion_id": "42bb9258820781beafbbe0f53c658566",
+      "type": "🧠心法"
+    },
+    {
+      "description": "算PE沒有人在算今年的，一定看未來。",
+      "eps": [
+        "EP253"
+      ],
+      "first_ep": "EP253",
+      "id": "ep253-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "算 PE 沒有人在算今年的，一定看未來",
+      "notion_id": "42bb925882078149bd2cfdc58dab0789",
+      "type": "🧠心法"
+    },
+    {
+      "description": "主持人主張壓個五六支標的、一支12%左右，是還蠻健康的配置。",
+      "eps": [
+        "EP253"
+      ],
+      "first_ep": "EP253",
+      "id": "ep253-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "壓個五六支標的、一支 12% 左右，是還蠻健康的配置",
+      "notion_id": "42bb925882078124907dd55ac8d2482a",
+      "type": "🧠心法"
+    },
+    {
+      "description": "Oil Up、US Dollar Up、Interest Up同時發生，代表企業獲利會受到很大打擊。",
+      "eps": [
+        "EP253"
+      ],
+      "first_ep": "EP253",
+      "id": "ep253-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "Oil Up、US Dollar Up、Interest Up 同時發生，企業獲利會受到很大打擊",
+      "notion_id": "42bb92588207814fb161dffd16206232",
+      "type": "🧠心法"
+    },
+    {
+      "code": "CRYPTO",
+      "description": "第553-561列主持人直接表態「我覺得真正的泡沫，其實在幣圈裡面」，並說「幣圈這些東西…現在就是沒有任何的產值，所以這邊絕對是一個泡沫沒錯」；第1504-1510列再說「加密貨幣這種東西，比較像是一個資金寬鬆的產物」、「我相信它不會這樣就死透，它一定會再回來」，還自行猜測 2024、2025 年回來。這是主持人自己對加密貨幣的明確當下泡沫判斷，但同時保留長期回歸的追蹤觀點，屬於 balanced_stance_with_active_tracking，依契約記為觀望。不確定性邊界：這是資產類別層級的觀點，沒有指定幣種、價位、部位規模或放空工具，不能讀成放空建議。",
+      "eps": [
+        "EP253"
+      ],
+      "first_ep": "EP253",
+      "id": "ep253-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "幣圈（加密貨幣）",
+      "notion_id": "42bb92588207818b9a85f660468e30ec",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "UST",
+      "description": "第703-722列講 Druckenmiller 在 1999 年做多債券把虧損拉回來，主持人接著說「所以債的做多交易，大家可以注意看看，這個背景是有點像的」，並在第710-716列說明現在 10 年債價格跌得很爛、若真的撐不住進入衰退 Fed 還是要放水。這是主持人自己對美債做多交易的明確 active watch/research 表態，屬於 explicit_watchlist_or_research，依契約記為觀望。不確定性邊界：這是「可以注意看看」的研究觀察，不是已成交部位，也沒有價位、天期或規模；背景是 Druckenmiller 的歷史交易，不能讀成現在就應該買債。",
+      "eps": [
+        "EP253"
+      ],
+      "first_ep": "EP253",
+      "id": "ep253-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "美債（10年債／債券）",
+      "notion_id": "42bb92588207817099cdf5ad2d0e6175",
       "type": "🏢公司/標的"
     }
   ]
