@@ -18946,9 +18946,9 @@
     "last_update": "2026-12-04",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP255 分析報告",
+    "source": "EP1-EP256 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2399,
+    "total_entities": 2417,
     "total_relations": 911
   },
   "nodes": [
@@ -49315,6 +49315,234 @@
       "importance": "⭐⭐⭐⭐",
       "name": "Q3 大型科技財報（觀察）",
       "notion_id": "42cb925882078138bf57f9572c76638b",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "錢無限就DCA，錢有限就要有策略。",
+      "eps": [
+        "EP256"
+      ],
+      "first_ep": "EP256",
+      "id": "ep256-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "錢無限就 DCA，錢有限就要有策略",
+      "notion_id": "42cb9258820781818cb3c4171a1fff80",
+      "type": "🧠心法"
+    },
+    {
+      "description": "行情是在絕望中產生。",
+      "eps": [
+        "EP256"
+      ],
+      "first_ep": "EP256",
+      "id": "ep256-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "行情是在絕望中產生",
+      "notion_id": "42cb9258820781df971ecdd10f9ff7dc",
+      "type": "🧠心法"
+    },
+    {
+      "description": "FMS顯示極度悲觀，別人恐懼我貪婪失靈，貪婪者套滿手。",
+      "eps": [
+        "EP256"
+      ],
+      "first_ep": "EP256",
+      "id": "ep256-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "別人恐懼我貪婪失靈：極度悲觀時貪婪的人套滿手",
+      "notion_id": "42cb9258820781198552fe1ab010b3e3",
+      "type": "🧠心法"
+    },
+    {
+      "description": "買進理由消失就賣，與營收獲利無關。",
+      "eps": [
+        "EP256"
+      ],
+      "first_ep": "EP256",
+      "id": "ep256-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "買進理由消失就賣，與營收獲利無關",
+      "notion_id": "42cb9258820781178a1fdb8cf333a4c5",
+      "type": "🧠心法"
+    },
+    {
+      "description": "等到確認轉多，可能已反彈10%以上，個股甚至20%到30%。",
+      "eps": [
+        "EP256"
+      ],
+      "first_ep": "EP256",
+      "id": "ep256-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "等到確認轉多，可能已錯過最甜的反彈",
+      "notion_id": "42cb9258820781168951f9802ebb9a98",
+      "type": "🧠心法"
+    },
+    {
+      "description": "大綠棒是反攻契機，不代表一定成功；股市沒有穩贏。",
+      "eps": [
+        "EP256"
+      ],
+      "first_ep": "EP256",
+      "id": "ep256-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "股市沒有穩贏，只有期望值",
+      "notion_id": "42cb9258820781b6995bd952a0cfbe4b",
+      "type": "🧠心法"
+    },
+    {
+      "code": "US-ADD",
+      "description": "主持人明確說自己只要有錢就入金繼續打，並說部位套在山上、越套越多；這是明確的當前多頭曝險與加碼行為。不確定性邊界：沒有揭露標的、比重與價位，且主持人自述這是與市場反著想的結果，不能讀成必勝或必漲建議。",
+      "eps": [
+        "EP256"
+      ],
+      "first_ep": "EP256",
+      "id": "ep256-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "美股部位（有錢就入金、越套越多）",
+      "notion_id": "42cb9258820781d09666e2cd4a93094c",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "AMD",
+      "description": "主持人明確說 AMD 與 Marvell 這兩檔都是他看好、並且有在做多的標的，前段也說 AMD 是財報後買進現股、另外買了 call；這是明確的當前多頭曝險。不確定性邊界：call 部位相對小、strike 偏高有歸零風險，沒有揭露比重與價位，不能當成加碼建議。",
+      "eps": [
+        "EP256"
+      ],
+      "first_ep": "EP256",
+      "id": "ep256-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "AMD（現股＋買權）",
+      "notion_id": "42cb9258820781108626d940f6753958",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "MRVL",
+      "description": "主持人明確說 Marvell 已經早就買完，之後是否加碼再看，後續並把 Marvell 與 AMD 並列為看好且做多的標的；這是明確的當前多頭曝險。不確定性邊界：沒有揭露比重、成本與價位，加碼與否未定。",
+      "eps": [
+        "EP256"
+      ],
+      "first_ep": "EP256",
+      "id": "ep256-holding-3",
+      "importance": "⭐⭐⭐⭐",
+      "name": "Marvell（已建立部位）",
+      "notion_id": "42cb9258820781469ea1f7d47622d8ed",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "TSMC",
+      "description": "主持人明確說台積電至少目前看長期沒有問題，並以公司派法說與展望為主；這是對台積電的長期偏多表態。不確定性邊界：他同時說短期可能跌到 400 多、500 多或噴上 600，也沒有揭露自己的部位，不能當成短線價位判斷。",
+      "eps": [
+        "EP256"
+      ],
+      "first_ep": "EP256",
+      "id": "ep256-holding-4",
+      "importance": "⭐⭐⭐⭐",
+      "name": "台積電（長期看法）",
+      "notion_id": "42cb925882078150a381dcb9ed4d7beb",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "US-INDEX",
+      "description": "主持人明確列出自己會盯的美股主要指數，並說這些指數表現非常強勁、出現很大根的反彈；這是主動研究與觀察立場。不確定性邊界：他只說這是反攻的契機、不代表一定成功，沒有指定部位或價位。",
+      "eps": [
+        "EP256"
+      ],
+      "first_ep": "EP256",
+      "id": "ep256-holding-5",
+      "importance": "⭐⭐⭐⭐",
+      "name": "美股主要指數（納斯達克／標普／費半／道瓊）",
+      "notion_id": "42cb92588207817689adf6403122b51b",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "TW-INDEX",
+      "description": "主持人說台股在這一波跟漲、昨天也跟著漲，並明確說這是不錯的訊號、可以期待下週一攻勢延續；這是對台股大盤的短線偏多表態。不確定性邊界：這是一日的訊號與期待，不是趨勢保證，也沒有指定價位或部位。",
+      "eps": [
+        "EP256"
+      ],
+      "first_ep": "EP256",
+      "id": "ep256-holding-6",
+      "importance": "⭐⭐⭐⭐",
+      "name": "台股大盤（跟漲、下週攻勢）",
+      "notion_id": "42cb9258820781dfa028c460867b7030",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "VR-LENS",
+      "description": "主持人明確說 VR 鏡頭是他最近注意到的新故事，未來他覺得一定會噴；這是明確的偏多表態與主動研究。不確定性邊界：他自己說不是現在就會噴、時間點不知道，也沒有指定個股、價位或部位。",
+      "eps": [
+        "EP256"
+      ],
+      "first_ep": "EP256",
+      "id": "ep256-holding-7",
+      "importance": "⭐⭐⭐⭐",
+      "name": "VR 鏡頭（新故事）",
+      "notion_id": "42cb9258820781d0bc78c343be80541b",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "YUANTA",
+      "description": "主持人明確說元太的故事與題材很好，但股價已漲數倍，對後面還有多少空間自己不會看得非常樂觀，並說可能是暫時的資金 parking 對象；這是明確的偏空表態。不確定性邊界：他沒有放空或賣出建議，也說除非營收持續開出來，不能當成必然下跌。",
+      "eps": [
+        "EP256"
+      ],
+      "first_ep": "EP256",
+      "id": "ep256-holding-8",
+      "importance": "⭐⭐⭐⭐",
+      "name": "元太（電子紙）",
+      "notion_id": "42cb92588207818489a7cdd8b87f46ca",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "BIOTECH",
+      "description": "主持人明確質疑生技股這波買盤不是真的看好族群，而是閒錢找地方 parking，連投信都進去追；這是對生技族群的偏空表態。不確定性邊界：他描述的是資金行為，沒有指名個股、價位或放空建議。",
+      "eps": [
+        "EP256"
+      ],
+      "first_ep": "EP256",
+      "id": "ep256-holding-9",
+      "importance": "⭐⭐⭐⭐",
+      "name": "生技股（資金 parking）",
+      "notion_id": "42cb92588207813d969ce0ba697351dd",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "NB-PC",
+      "description": "主持人明確說筆電、NB、PC 面板這些存貨可能到 2024 年下半年都不一定去化得完；這是對該族群的偏空表態。不確定性邊界：這是庫存週期判斷，不是個股放空建議，也沒有指定價位。",
+      "eps": [
+        "EP256"
+      ],
+      "first_ep": "EP256",
+      "id": "ep256-holding-10",
+      "importance": "⭐⭐⭐⭐",
+      "name": "筆電／PC／面板（去庫存）",
+      "notion_id": "42cb925882078130b1dde0a445f39db2",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "NODE28",
+      "description": "主持人明確說 28 奈米是目前最夯的節點之一、這一塊很旺很旺，並說 16 奈米在網通設備很倚重、不認為會太差；這是對成熟製程節點的偏多表態。不確定性邊界：這是產業節點需求判斷，不是個股推薦，且他同時提醒 7／16 奈米稼動率鬆脫的市場傳言。",
+      "eps": [
+        "EP256"
+      ],
+      "first_ep": "EP256",
+      "id": "ep256-holding-11",
+      "importance": "⭐⭐⭐⭐",
+      "name": "28 奈米（成熟製程最旺節點）",
+      "notion_id": "42cb92588207818ebbb8fd041c75f63d",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "MINILED",
+      "description": "主持人說 miniLED 這個故事聽了好幾年，本來以為今年有機會爆發，結果可能要看明年跟後年；這是持續觀察、尚未給出單邊方向的立場。不確定性邊界：沒有指定標的、時間點或部位，爆發時點可能再延後。",
+      "eps": [
+        "EP256"
+      ],
+      "first_ep": "EP256",
+      "id": "ep256-holding-12",
+      "importance": "⭐⭐⭐⭐",
+      "name": "miniLED（等明年後年）",
+      "notion_id": "42cb925882078159b972f9efd850546c",
       "type": "🏢公司/標的"
     }
   ]
