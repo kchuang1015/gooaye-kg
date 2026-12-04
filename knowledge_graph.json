@@ -18946,9 +18946,9 @@
     "last_update": "2026-12-04",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP254 分析報告",
+    "source": "EP1-EP255 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2383,
+    "total_entities": 2399,
     "total_relations": 911
   },
   "nodes": [
@@ -26601,13 +26601,14 @@
     },
     {
       "code": "2454.TW",
-      "description": "第206-212列明說「聯發科是我的持股」，佔比約 12% 到 15%、「有加碼」，並在 217-220 列說明是在它沒有創新低時加碼；屬主持人現行持股且明確加碼的看多。第53列提到它 YTD −26% 只是相對績效背景。",
+      "description": "主持人明確說若海思復活、透過台積電製造先進晶片供應華為手機，聯發科一定會受到很大的打擊；這是對聯發科的偏空表態。不確定性邊界：這是狂野劇本下的條件式判斷，主持人同時說美國應該沒有下限到這種程度，不能當成必然發生的放空建議。",
       "eps": [
         "EP69",
         "EP226",
         "EP230",
         "EP232",
-        "EP234"
+        "EP234",
+        "EP255"
       ],
       "first_ep": "EP69",
       "id": "ep69-mediatek",
@@ -49112,6 +49113,208 @@
       "importance": "⭐⭐⭐⭐",
       "name": "NB／PC",
       "notion_id": "42cb92588207819e8bd0f2bcf510017f",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "現金要看相對價值，不能只看絕對數字。",
+      "eps": [
+        "EP255"
+      ],
+      "first_ep": "EP255",
+      "id": "ep255-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "現金要看相對價值，不能只看絕對數字",
+      "notion_id": "42cb9258820781c5b1f4d55313bc4c69",
+      "type": "🧠心法"
+    },
+    {
+      "description": "手握空單可在系統性風險時起到保護作用。",
+      "eps": [
+        "EP255"
+      ],
+      "first_ep": "EP255",
+      "id": "ep255-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "維持 long short 的 neutral，空單在系統性風險時保護下檔",
+      "notion_id": "42cb925882078119b842e8bc79fc9a58",
+      "type": "🧠心法"
+    },
+    {
+      "description": "典型長期持有者不做避險，聰明反被聰明誤。",
+      "eps": [
+        "EP255"
+      ],
+      "first_ep": "EP255",
+      "id": "ep255-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "長期持有者不必避險，聰明反被聰明誤",
+      "notion_id": "42cb9258820781eaa299c58903aecf8a",
+      "type": "🧠心法"
+    },
+    {
+      "description": "壞消息連發而股價下不去，代表已消化完畢，可能就是低點。",
+      "eps": [
+        "EP255"
+      ],
+      "first_ep": "EP255",
+      "id": "ep255-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "壞消息連發而股價下不去，代表已消化完畢、可能就是低點",
+      "notion_id": "42cb9258820781a9829cf1aa8edb28ce",
+      "type": "🧠心法"
+    },
+    {
+      "description": "跌三成很罕見，但不要期待這裡一定是低點。",
+      "eps": [
+        "EP255"
+      ],
+      "first_ep": "EP255",
+      "id": "ep255-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "不要期待均值回歸，跌三成不代表這裡一定是低點",
+      "notion_id": "42cb925882078153b694e0f5b102d8db",
+      "type": "🧠心法"
+    },
+    {
+      "description": "風控超級重要，不要借錢投資、不要融資開槓。",
+      "eps": [
+        "EP255"
+      ],
+      "first_ep": "EP255",
+      "id": "ep255-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "風控超級重要，不要借錢投資、不要融資開槓",
+      "notion_id": "42cb92588207814b92d7e2a01d631af8",
+      "type": "🧠心法"
+    },
+    {
+      "code": "US-LONG",
+      "description": "主持人明確描述自己目前的美股部位是長期持有、沒有做避險，直接承受市場回吐；這是明確的當前多頭曝險，不是假設或建議。不確定性邊界：沒有揭露標的、比重或價位，且主持人自述這是觀念改不過來的結果，不能讀成加碼建議。",
+      "eps": [
+        "EP255"
+      ],
+      "first_ep": "EP255",
+      "id": "ep255-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "美股部位（長期持有、未避險）",
+      "notion_id": "42cb9258820781ccb192f2384013ae46",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "TW-LONGSHORT",
+      "description": "主持人明確說自己的配置是持續維持 long short、做到 neutral，多空單都有配置；這是當前的平衡曝險，依契約記為觀望。不確定性邊界：多空比重、標的與調整時點都沒有揭露，不能推成單邊方向。",
+      "eps": [
+        "EP255"
+      ],
+      "first_ep": "EP255",
+      "id": "ep255-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "台股多空配置（long／short、neutral）",
+      "notion_id": "42cb9258820781ddb4a1ed4dfb7f9e2d",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "TW-LARGE-CAP",
+      "description": "主持人明確說長久以來都很看好台灣大權值股，並說實際股價表現沒有讓大家失望過；這是明確的偏多表態。不確定性邊界：這是長期看法，且前提是後面假設的關稅與華為劇本沒有出現，不是短線價位判斷。",
+      "eps": [
+        "EP255"
+      ],
+      "first_ep": "EP255",
+      "id": "ep255-holding-3",
+      "importance": "⭐⭐⭐⭐",
+      "name": "台灣大權值股",
+      "notion_id": "42cb92588207815592a0ffa0484cbf3a",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "TW-INDEX-MARGIN",
+      "description": "主持人明確說台股維持率在 130、140 左右，長期來看有一個超讚的買點，並說開始慢慢加可能是一個選項；這是對台股大盤的偏多表態。不確定性邊界：他也說短線可能再遇到斷頭潮、帳上可能再負 15%，不能當成精確抄底點位。",
+      "eps": [
+        "EP255"
+      ],
+      "first_ep": "EP255",
+      "id": "ep255-holding-4",
+      "importance": "⭐⭐⭐⭐",
+      "name": "台股大盤（融資維持率 130–140 的長期買點）",
+      "notion_id": "42cb9258820781759db2d6ac1e5582d9",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "TWD",
+      "description": "主持人明確預估台幣應該會搶貶，並以台幣尚未貶破前高作為後續觀察；這是對台幣相對美元的偏空表態。不確定性邊界：這是匯率預測，不是交易建議，也沒有指定價位或工具，實際走勢可能與預期不同。",
+      "eps": [
+        "EP255"
+      ],
+      "first_ep": "EP255",
+      "id": "ep255-holding-5",
+      "importance": "⭐⭐⭐⭐",
+      "name": "台幣／美元（預計台幣搶貶）",
+      "notion_id": "42cb925882078192b669f0e526d492c6",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "USD-REV-COMPONENTS",
+      "description": "主持人明確推薦收美元的電子零組件，說台幣貶值下毛利與 EPS 的增幅會倍數放大；這是對特定族群的偏多表態。不確定性邊界：前提是台幣真的貶值、需求沒有崩壞，這是產業方向而不是個股推薦。",
+      "eps": [
+        "EP255"
+      ],
+      "first_ep": "EP255",
+      "id": "ep255-holding-6",
+      "importance": "⭐⭐⭐⭐",
+      "name": "電零組（收美元）",
+      "notion_id": "42cb92588207819c843ec54e959b544f",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "TW-INDEX-TARIFF-BOUNCE",
+      "description": "主持人明確說取消中國關稅若造成市場彈起來，這是一個空點，並不是讓你做多；這是對大盤反彈的偏空表態。不確定性邊界：這是條件式情境，只有反彈發生才成立，也沒有指定價位或部位。",
+      "eps": [
+        "EP255"
+      ],
+      "first_ep": "EP255",
+      "id": "ep255-holding-7",
+      "importance": "⭐⭐⭐⭐",
+      "name": "台股大盤（關稅利多反彈＝空點）",
+      "notion_id": "42cb9258820781c89011e1ded664be19",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "MATURE-NODE",
+      "description": "主持人明確說若中國取得成熟製程機台、擴大市佔，對台灣與全球成熟製程（點名 Global Foundries）一定會有影響；這是偏空表態。不確定性邊界：這是假設美國放行中國的條件式劇本，且「有影響」不等於精確跌幅或個股放空建議。",
+      "eps": [
+        "EP255"
+      ],
+      "first_ep": "EP255",
+      "id": "ep255-holding-8",
+      "importance": "⭐⭐⭐⭐",
+      "name": "成熟製程（台灣／全球）",
+      "notion_id": "42cb9258820781a4b0a3ff99e9f99551",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "REVIVAL-SECTORS",
+      "description": "主持人說建廠相關類股、電零組件、鏡頭廠這些本來被打死的族群，在晶片代工與 IC 設計受害的同時呈現復活契機；這是對特定族群的偏多表態。不確定性邊界：這是假設性劇本下的受惠方向，沒有指定個股、價位或比重。",
+      "eps": [
+        "EP255"
+      ],
+      "first_ep": "EP255",
+      "id": "ep255-holding-10",
+      "importance": "⭐⭐⭐⭐",
+      "name": "建廠／電零組件／鏡頭廠（復活契機）",
+      "notion_id": "42cb92588207819387aed6a1b4c84869",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "Q3-EARNINGS",
+      "description": "主持人明確說會看下一次財報季，觀察大型科技股 guidance 是否下修、股價是否繼續破底，作為低點判斷；這是主動研究與觀察立場。不確定性邊界：沒有指定標的或方向，只是一個觀察框架，也沒有指定時間點或部位。",
+      "eps": [
+        "EP255"
+      ],
+      "first_ep": "EP255",
+      "id": "ep255-holding-11",
+      "importance": "⭐⭐⭐⭐",
+      "name": "Q3 大型科技財報（觀察）",
+      "notion_id": "42cb925882078138bf57f9572c76638b",
       "type": "🏢公司/標的"
     }
   ]
