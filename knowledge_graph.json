@@ -18941,14 +18941,14 @@
   "metadata": {
     "apply_authorized": false,
     "created": "2026-02-24",
-    "lastUpdated": "2026-12-03",
+    "lastUpdated": "2026-12-04",
     "last_repair": "2026-02-28",
-    "last_update": "2026-12-03",
+    "last_update": "2026-12-04",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP253 分析報告",
+    "source": "EP1-EP254 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2369,
+    "total_entities": 2383,
     "total_relations": 911
   },
   "nodes": [
@@ -42018,9 +42018,10 @@
     },
     {
       "code": "DXY",
-      "description": "主持人分析外資匯入、台商資金回流與央行阻升不阻貶後，明確表示「美元指數應該還是有上漲的空間，這是我自己的一個判斷」，並以美元微笑曲線已做出來佐證，屬明確看多美元指數的立場；未揭露任何實際外匯部位或工具。",
+      "description": "主持人把DXY美元指數列為當前必須盯住的觀察指標，與台幣匯率並列；不確定性邊界：屬研究／觀察立場，未表達做多或做空方向。",
       "eps": [
-        "EP181"
+        "EP181",
+        "EP254"
       ],
       "first_ep": "EP181",
       "id": "ep181-holding-4",
@@ -48935,6 +48936,182 @@
       "importance": "⭐⭐⭐⭐",
       "name": "美債（10年債／債券）",
       "notion_id": "42bb92588207817099cdf5ad2d0e6175",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "進場前先知道最大損失，做好資金控管。",
+      "eps": [
+        "EP254"
+      ],
+      "first_ep": "EP254",
+      "id": "ep254-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "進場前先知道最大損失，做好資金控管",
+      "notion_id": "42cb92588207814cab89f94dc7965920",
+      "type": "🧠心法"
+    },
+    {
+      "description": "順風局末端要小心自己是最後一條魚、留下洗碗。",
+      "eps": [
+        "EP254"
+      ],
+      "first_ep": "EP254",
+      "id": "ep254-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "順風局末端要小心自己是最後一條魚、留下洗碗",
+      "notion_id": "42cb9258820781f0b06df7775558b4bc",
+      "type": "🧠心法"
+    },
+    {
+      "description": "投資本質是薪水扣除開銷後拿一部分投入，有現金流就能本多終勝。",
+      "eps": [
+        "EP254"
+      ],
+      "first_ep": "EP254",
+      "id": "ep254-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "投資本質是薪水扣掉開銷後拿一部分投入，有現金流就能本多終勝",
+      "notion_id": "42cb9258820781e69dbffac19d2f7992",
+      "type": "🧠心法"
+    },
+    {
+      "description": "每月有現金流時，大筆資金應在半年到一年內打掉，數據上分批太長不好。",
+      "eps": [
+        "EP254"
+      ],
+      "first_ep": "EP254",
+      "id": "ep254-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "每月有現金流時，大筆資金應在半年到一年內打掉",
+      "notion_id": "42cb9258820781579698c115c89877ca",
+      "type": "🧠心法"
+    },
+    {
+      "description": "牛市資金效率高，電子股不會一起噴，選股挑戰更大。",
+      "eps": [
+        "EP254"
+      ],
+      "first_ep": "EP254",
+      "id": "ep254-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "牛市資金效率高，電子股不會一起噴，選股挑戰更大",
+      "notion_id": "42cb9258820781b3b97dc9ba671c7787",
+      "type": "🧠心法"
+    },
+    {
+      "description": "目前先中性偏樂觀看待原物料下跌。",
+      "eps": [
+        "EP254"
+      ],
+      "first_ep": "EP254",
+      "id": "ep254-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "目前先中性偏樂觀看待原物料下跌",
+      "notion_id": "42cb925882078138bd70eaf5118cafe1",
+      "type": "🧠心法"
+    },
+    {
+      "code": "TWD",
+      "description": "主持人明確表示要觀察美元對台幣匯率，並以台幣是否往30靠攏作為外資拋售台灣資產的觸發條件，屬主動追蹤的研究立場；不確定性邊界：沒有指定價位、部位或工具，不能讀成放空台幣建議。",
+      "eps": [
+        "EP254"
+      ],
+      "first_ep": "EP254",
+      "id": "ep254-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "美元／台幣匯率（TWD）",
+      "notion_id": "42cb9258820781c9a8fce64258b81d33",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "EXPORT-SEMI",
+      "description": "主持人明確說台幣若貶到30，對外銷為主的電子零組件與半導體產業，毛利與EPS都會有非常大貢獻，並稱之為半年內的新題材；這是對特定產業的明確偏多表態。不確定性邊界：前提是需求沒有滅失、全球沒有衰退，且難在何時反映。",
+      "eps": [
+        "EP254"
+      ],
+      "first_ep": "EP254",
+      "id": "ep254-holding-3",
+      "importance": "⭐⭐⭐⭐",
+      "name": "外銷電子／半導體（台幣貶值受惠）",
+      "notion_id": "42cb92588207819d888ef1d6c1c22027",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "AUTO-SEMI",
+      "description": "主持人說車用庫存超低、STM與ON庫存超低、產能被曝光光、東西供不應求還在漲價；這是對車用半導體供需與價格的明確偏多表態。不確定性邊界：屬於產業供需觀察，未指定個股、價位或部位。",
+      "eps": [
+        "EP254"
+      ],
+      "first_ep": "EP254",
+      "id": "ep254-holding-4",
+      "importance": "⭐⭐⭐⭐",
+      "name": "車用半導體",
+      "notion_id": "42cb9258820781a79ab4e5aea738abc8",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "SERVER",
+      "description": "主持人明確說伺服器今年與明年都還是看成長，並以資本支出是否緊縮作為風險條件；屬對伺服器產業的偏多表態。不確定性邊界：這是需求展望，不是個股推薦，也沒有指定價位或部位。",
+      "eps": [
+        "EP254"
+      ],
+      "first_ep": "EP254",
+      "id": "ep254-holding-5",
+      "importance": "⭐⭐⭐⭐",
+      "name": "伺服器",
+      "notion_id": "42cb92588207814d90fed1389e154b7f",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "COMMODITY",
+      "description": "主持人對原物料集體下跌明確採「中性偏樂觀」的解讀，並說除非後續有更大炸彈，否則原物料回落是正向訊號；屬帶有不確定性邊界的平衡偏多立場，依契約記為觀望。不確定性邊界：同一訊號存在需求破壞的另一種解讀，不能當成單向做多的保證。",
+      "eps": [
+        "EP254"
+      ],
+      "first_ep": "EP254",
+      "id": "ep254-holding-6",
+      "importance": "⭐⭐⭐⭐",
+      "name": "原物料／大宗商品",
+      "notion_id": "42cb925882078129a3ecee8a699d7e3f",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "TSMC-ADV",
+      "description": "主持人明確說台積電先進製程絕對供不應求、強到爆掉，同時區分成熟製程可能鬆動；這是對台積電先進製程的明確偏多表態。不確定性邊界：成熟製程看法不同，不能整併成整家公司單一方向。",
+      "eps": [
+        "EP254"
+      ],
+      "first_ep": "EP254",
+      "id": "ep254-holding-7",
+      "importance": "⭐⭐⭐⭐",
+      "name": "台積電（先進製程）",
+      "notion_id": "42cb925882078158a91ddd0bf913b0c7",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "NOVATEK",
+      "description": "主持人說聯詠是台灣大IC設計最慘的、DDI最嚴重、即便付違約金也要砍單，但同時說年底就可調回均值；這是對聯詠庫存調整的主動追蹤立場，方向不明確，依契約記為觀望。不確定性邊界：講的是庫存調整劇烈程度，不是放空建議，也沒有指定價位或部位。",
+      "eps": [
+        "EP254"
+      ],
+      "first_ep": "EP254",
+      "id": "ep254-holding-8",
+      "importance": "⭐⭐⭐⭐",
+      "name": "聯詠（DDI）",
+      "notion_id": "42cb9258820781c6ba98f2a7c209cfb0",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "NBPC",
+      "description": "主持人明確對比車用低庫存，指出NB/PC庫存真的很高，並說PC/NB相關調節可能要到23Q4甚至24Q1；這是對NB/PC產業庫存的偏空表態。不確定性邊界：這是庫存去化觀察，未指定個股或放空工具。",
+      "eps": [
+        "EP254"
+      ],
+      "first_ep": "EP254",
+      "id": "ep254-holding-9",
+      "importance": "⭐⭐⭐⭐",
+      "name": "NB／PC",
+      "notion_id": "42cb92588207819e8bd0f2bcf510017f",
       "type": "🏢公司/標的"
     }
   ]
