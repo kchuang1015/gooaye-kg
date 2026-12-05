@@ -18941,14 +18941,14 @@
   "metadata": {
     "apply_authorized": false,
     "created": "2026-02-24",
-    "lastUpdated": "2026-12-04",
+    "lastUpdated": "2026-12-05",
     "last_repair": "2026-02-28",
-    "last_update": "2026-12-04",
+    "last_update": "2026-12-05",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP256 分析報告",
+    "source": "EP1-EP257 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2417,
+    "total_entities": 2433,
     "total_relations": 911
   },
   "nodes": [
@@ -49543,6 +49543,208 @@
       "importance": "⭐⭐⭐⭐",
       "name": "miniLED（等明年後年）",
       "notion_id": "42cb925882078159b972f9efd850546c",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "主持人核心觀念是不要借錢、不要開槓桿。",
+      "eps": [
+        "EP257"
+      ],
+      "first_ep": "EP257",
+      "id": "ep257-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "不要借錢、不要開槓：爆掉後先處理債務，這輩子不要再碰股票",
+      "notion_id": "42db925882078168a6bbe095fb51501e",
+      "type": "🧠心法"
+    },
+    {
+      "description": "長期來看現金就是垃圾，現金為王只是短期視角。",
+      "eps": [
+        "EP257"
+      ],
+      "first_ep": "EP257",
+      "id": "ep257-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "現金長期是垃圾：持有現金會被課通膨稅",
+      "notion_id": "42db9258820781ada09fc334726cefa2",
+      "type": "🧠心法"
+    },
+    {
+      "description": "不要預設低點，修正幅度可能超出想像，便宜還有更便宜。",
+      "eps": [
+        "EP257"
+      ],
+      "first_ep": "EP257",
+      "id": "ep257-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "不要預設低點：成長股腰斬後還可能再腰斬",
+      "notion_id": "42db9258820781959cc3f71509c169a4",
+      "type": "🧠心法"
+    },
+    {
+      "description": "分批進場，每次打 4%，保留其他 16% 等下一次訊號。",
+      "eps": [
+        "EP257"
+      ],
+      "first_ep": "EP257",
+      "id": "ep257-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "分批進場每次 4%，保留 16% 等下一次訊號",
+      "notion_id": "42db9258820781f5ba2bddd55f2bc7a2",
+      "type": "🧠心法"
+    },
+    {
+      "description": "主持人相信驗證型技術指標，不相信費波納契、等幅測距、波浪理論等預測型指標。",
+      "eps": [
+        "EP257"
+      ],
+      "first_ep": "EP257",
+      "id": "ep257-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "只信驗證型指標，不信費波納契、等幅測距、波浪等預測型指標",
+      "notion_id": "42db925882078176997fdc410a935395",
+      "type": "🧠心法"
+    },
+    {
+      "description": "投入股市的金額以睡得著為準；Fidelity 統計顯示最賺錢的帳戶是死者與長期不進出的老人。",
+      "eps": [
+        "EP257"
+      ],
+      "first_ep": "EP257",
+      "id": "ep257-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "投入股市的金額以睡得著為準",
+      "notion_id": "42db92588207813d8bdcfdd525a02fee",
+      "type": "🧠心法"
+    },
+    {
+      "code": "US-OVERSEAS",
+      "description": "主持人明確說自己直接持有海外券商帳號買股票，並以「即便我只有買個一股，他一樣會寄股東信給我」說明股東名冊直接對到自己；這是明確的當前海外股票多頭曝險。不確定性邊界：沒有揭露標的、比重、成本與價位，且這是在回答複委託戰時風險的脈絡下，不能讀成加碼建議。",
+      "eps": [
+        "EP257"
+      ],
+      "first_ep": "EP257",
+      "id": "ep257-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "海外券商美股部位（直接持有）",
+      "notion_id": "42db92588207812eb803d66613415206",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "QCOM",
+      "description": "主持人明確說因蘋果 5G 晶片遇瓶頸，高通對蘋果供貨可回到 100%、至少到 2023 下半年，並說這是短期利多、股價可以維持得不錯；這是明確的偏多表態。不確定性邊界：他強調這是未經驗證的市場消息、股價已先反應，且長期蘋果仍會自製晶片，不能當成趨勢或加碼建議。",
+      "eps": [
+        "EP257"
+      ],
+      "first_ep": "EP257",
+      "id": "ep257-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "高通（短期供貨回升）",
+      "notion_id": "42db925882078192a656d6198f5ab71a",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "CASH",
+      "description": "主持人明確說長遠來看現金就是垃圾，並用 1966–1982 與長期購買力只剩一成的例子說明持有現金會被通膨稅吃掉；這是對現金長期購買力的明確偏空表態。不確定性邊界：他也說短期現金為王、時間軸短時持有現金未必錯，沒有建議放空現金或全部梭哈資產。",
+      "eps": [
+        "EP257"
+      ],
+      "first_ep": "EP257",
+      "id": "ep257-holding-3",
+      "importance": "⭐⭐⭐⭐",
+      "name": "現金（長期購買力）",
+      "notion_id": "42db9258820781f58406cdbb4d577b1e",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "ASSETS",
+      "description": "主持人明確說若按過往慣例，資產價格包括房地產與股票都會持續往上墊，並說長遠來看全市場投入的效果絕對比現金好；這是對全球資產的長期偏多表態。不確定性邊界：他同時說短期買什麼都套牢、可能遇到戰爭等極端事件，沒有保證報酬或指定價位。",
+      "eps": [
+        "EP257"
+      ],
+      "first_ep": "EP257",
+      "id": "ep257-holding-4",
+      "importance": "⭐⭐⭐⭐",
+      "name": "全球資產（股權／房地產）",
+      "notion_id": "42db9258820781f2aa94c33251d96a25",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "TSMC-16",
+      "description": "主持人明確說 16 奈米應該是還好，因為有車用客戶會從 28 奈米轉到 16 奈米；這是對台積電 16 奈米節點需求的偏多表態。不確定性邊界：他說這個演進未必會發生、仍在演進中，也沒有揭露台積電部位或價位。",
+      "eps": [
+        "EP257"
+      ],
+      "first_ep": "EP257",
+      "id": "ep257-holding-5",
+      "importance": "⭐⭐⭐⭐",
+      "name": "台積電 16 奈米（車用轉進）",
+      "notion_id": "42db92588207813aac10e7a668547e58",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "TSMC-7",
+      "description": "主持人明確說 7 奈米這邊確實有聽到鬆脫的現象，上一集也提到台積電最滿的製程可能鬆動；這是對 7 奈米需求轉弱的偏空表態。不確定性邊界：這是市場傳聞與供應鏈觀察，不是放空台積電的建議，也沒有揭露部位或價位。",
+      "eps": [
+        "EP257"
+      ],
+      "first_ep": "EP257",
+      "id": "ep257-holding-6",
+      "importance": "⭐⭐⭐⭐",
+      "name": "台積電 7 奈米（稼動率鬆脫）",
+      "notion_id": "42db9258820781408572f8f985eda0cc",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "IC-DESIGN",
+      "description": "主持人明確說現在 IC 設計砍單的狀況真的非常嚴重，並說過去兩年瘋狂招聘的工程師之後會看到修正；這是對 IC 設計族群的偏空表態。不確定性邊界：這是產業景氣判斷，沒有指名個股、價位或放空建議。",
+      "eps": [
+        "EP257"
+      ],
+      "first_ep": "EP257",
+      "id": "ep257-holding-7",
+      "importance": "⭐⭐⭐⭐",
+      "name": "IC 設計（砍單嚴重）",
+      "notion_id": "42db9258820781618e5dd928f3fb6004",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "FOUNDRY",
+      "description": "主持人明確說去庫存可能已走到接近末期、降下來的速度會很快，長鞭效應打到 Foundry 端已差不多到尾聲；這是主動研究與觀察立場。不確定性邊界：他馬上說股價會不會漲沒有辦法講、自己的觀點是先等 7 月財報，不能讀成買進訊號。",
+      "eps": [
+        "EP257"
+      ],
+      "first_ep": "EP257",
+      "id": "ep257-holding-8",
+      "importance": "⭐⭐⭐⭐",
+      "name": "半導體代工（去庫存接近尾聲）",
+      "notion_id": "42db9258820781979aa2cc7c3d9658e3",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "SEMI-GUIDANCE",
+      "description": "主持人明確預期 7 月財報季會開出很爛的 Guidance，並說若壞消息出來股價沒有再往下攻，可能是一個適當的機會；這是帶有條件的雙面觀察與主動追蹤。不確定性邊界：他沒有先假定低點、也說便宜還有更便宜，沒有給出買進價位或部位。",
+      "eps": [
+        "EP257"
+      ],
+      "first_ep": "EP257",
+      "id": "ep257-holding-9",
+      "importance": "⭐⭐⭐⭐",
+      "name": "半導體財報季（爛指引後找機會）",
+      "notion_id": "42db92588207815a8d28d50af7756273",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "US-BIG-TECH",
+      "description": "主持人明確說美國大科技 AMD 與輝達都跌掉一半，未來真的有差到這樣嗎，搞不好是 overshoot；這是對跌深大型科技股的平衡觀察。不確定性邊界：他緊接著說還是要先看市場怎麼反應再決定應對，沒有斷言落底或給出買點。",
+      "eps": [
+        "EP257"
+      ],
+      "first_ep": "EP257",
+      "id": "ep257-holding-10",
+      "importance": "⭐⭐⭐⭐",
+      "name": "美國大科技（AMD／輝達）",
+      "notion_id": "42db9258820781adab35d4577eb8a0da",
       "type": "🏢公司/標的"
     }
   ]
