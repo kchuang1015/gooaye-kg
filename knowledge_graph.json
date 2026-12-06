@@ -18941,14 +18941,14 @@
   "metadata": {
     "apply_authorized": false,
     "created": "2026-02-24",
-    "lastUpdated": "2026-12-05",
+    "lastUpdated": "2026-12-06",
     "last_repair": "2026-02-28",
-    "last_update": "2026-12-05",
+    "last_update": "2026-12-06",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP259 分析報告",
+    "source": "EP1-EP260 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2478,
+    "total_entities": 2487,
     "total_relations": 911
   },
   "nodes": [
@@ -44107,11 +44107,12 @@
     },
     {
       "code": "2454.TW",
-      "description": "主持人在同一句明言出國前拆散集中部位時「買台積電買聯發科」，並說「剛好就喊到盤」，屬對聯發科的當前做多曝險陳述；未揭露部位、成本或比重。",
+      "description": "主持人明確說發哥從做山寨機一路追到 5G 出貨量超越高通，是很用力在做事情的一家台灣廠商，並說「我還是會覺得，可以去期待他，會不會帶來更多很讚的表現」；這是明確的偏多表態。不確定性邊界：他沒有說自己持有聯發科、沒有價位與比重，且同一段也說高通在進步、兩家高度競爭所以估值被壓抑，不能讀成買進聯發科的建議。",
       "eps": [
         "EP204",
         "EP207",
-        "EP208"
+        "EP208",
+        "EP260"
       ],
       "first_ep": "EP204",
       "id": "ep204-holding-2",
@@ -50318,6 +50319,117 @@
       "importance": "⭐⭐⭐⭐",
       "name": "跌深成長股／IP／IC設計",
       "notion_id": "42db9258820781e5aaddcc7891c6aa0e",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "做空真的很困難，空軍在台灣更是特別劣勢。",
+      "eps": [
+        "EP260"
+      ],
+      "first_ep": "EP260",
+      "id": "ep260-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "做空真的很困難：空軍在台灣更是特別劣勢",
+      "notion_id": "42eb925882078144af56ea0ffaccabff",
+      "type": "🧠心法"
+    },
+    {
+      "description": "股票下跌不要怪空軍、PTT 或股癌，那都是自己的選擇。",
+      "eps": [
+        "EP260"
+      ],
+      "first_ep": "EP260",
+      "id": "ep260-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "股票下跌不要怪空軍、PTT 或股癌：那都是自己的選擇",
+      "notion_id": "42eb92588207812db49ef066fc809c15",
+      "type": "🧠心法"
+    },
+    {
+      "description": "沒有人能告訴你底部在哪，只能慢慢買。",
+      "eps": [
+        "EP260"
+      ],
+      "first_ep": "EP260",
+      "id": "ep260-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "沒有人能告訴你底部在哪：只能慢慢買",
+      "notion_id": "42eb92588207816a8a34f8bc2e2285a9",
+      "type": "🧠心法"
+    },
+    {
+      "description": "沒把握就把曝險位置往下拉，入金慢一點。",
+      "eps": [
+        "EP260"
+      ],
+      "first_ep": "EP260",
+      "id": "ep260-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "沒把握就把曝險位置往下拉：入金慢一點",
+      "notion_id": "42eb9258820781be9095e4cb594c354e",
+      "type": "🧠心法"
+    },
+    {
+      "description": "買每個標的都先做好歸零準備。",
+      "eps": [
+        "EP260"
+      ],
+      "first_ep": "EP260",
+      "id": "ep260-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "買每個標的都先做好歸零準備",
+      "notion_id": "42eb925882078150b6f6e3ea27534b44",
+      "type": "🧠心法"
+    },
+    {
+      "description": "開槓桿前先問自己有沒有長期向上的信仰。",
+      "eps": [
+        "EP260"
+      ],
+      "first_ep": "EP260",
+      "id": "ep260-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "開槓桿前先問自己有沒有長期向上的信仰",
+      "notion_id": "42eb9258820781618b67cd85ed9fa382",
+      "type": "🧠心法"
+    },
+    {
+      "code": "EQUITY-LONG",
+      "description": "主持人明確說自己在美股的作法就是一直買股票、把股數往上墊，不可以失去部位，可以的話就不停損，上個禮拜也照樣買；這是明確的當前多頭曝險與加碼行為。不確定性邊界：他沒有揭露持股明細、比重、成本與投入金額，且同一段是在談多數人承受不住期貨轉倉壓力的脈絡下陳述，不能讀成現在應全面加碼的建議。",
+      "eps": [
+        "EP260"
+      ],
+      "first_ep": "EP260",
+      "id": "ep260-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "台美股現股長期部位（持續買進）",
+      "notion_id": "42eb9258820781b889ebc0d7c260ec79",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "SQQQ",
+      "description": "主持人明確說自己昨天也在看 SQQQ，知道它是三倍槓桿做空納斯達克的 ETF，並說當 SQQQ 彈起來的時候會想去看有沒有機會空它、會稍微看一下這個標的有什麼上下起手的空間；這是明確的主動研究與觀察立場。不確定性邊界：他沒有說自己已建立 SQQQ 空單、沒有價位與部位大小，且明說這種槓桿型 ETF 不能長抱、只適合專業投機者短打，不能讀成現在放空 SQQQ 的建議。",
+      "eps": [
+        "EP260"
+      ],
+      "first_ep": "EP260",
+      "id": "ep260-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "SQQQ（三倍做空納斯達克 ETF）",
+      "notion_id": "42eb9258820781efb3adc83f6ceac6e4",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "MICRON",
+      "description": "主持人明確說自己之前就提醒美光是一個很重要的指標，因為美光開出垃圾 guidance，如果美光的底沒有再破，可能市場就已經在 pricing 這件事；這是明確的主動追蹤與研究立場。不確定性邊界：他沒有說自己持有美光、沒有價位與比重，且這是把美光當成記憶體與大盤轉折的觀察指標，不能讀成買進美光的建議。",
+      "eps": [
+        "EP260"
+      ],
+      "first_ep": "EP260",
+      "id": "ep260-holding-3",
+      "importance": "⭐⭐⭐⭐",
+      "name": "美光（記憶體多頭指標）",
+      "notion_id": "42eb9258820781db9831df4a2622c5df",
       "type": "🏢公司/標的"
     }
   ]
