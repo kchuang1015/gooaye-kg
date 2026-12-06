@@ -18946,9 +18946,9 @@
     "last_update": "2026-12-06",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP261 分析報告",
+    "source": "EP1-EP262 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2497,
+    "total_entities": 2507,
     "total_relations": 911
   },
   "nodes": [
@@ -50554,6 +50554,130 @@
       "importance": "⭐⭐⭐⭐",
       "name": "台積電（法說會觀察）",
       "notion_id": "42eb9258820781d0b4fbc4baee7fc2f8",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "Gogoro 被 Bonitas Research 做空，他認為影響應該不大。",
+      "eps": [
+        "EP262"
+      ],
+      "first_ep": "EP262",
+      "id": "ep262-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "看空報告先分辨有沒有打假：只講銷售下滑的影響有限",
+      "notion_id": "42eb92588207814d9668e7f73325a30e",
+      "type": "🧠心法"
+    },
+    {
+      "description": "華為海思砍單時稼動率掉到 85%，後來被 AMD 與聯發科補起來，反而成為買點。",
+      "eps": [
+        "EP262"
+      ],
+      "first_ep": "EP262",
+      "id": "ep262-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "華為海思砍單稼動率掉到 85%，後來被 AMD 與聯發科補起來，反而成為買點",
+      "notion_id": "42eb92588207812b9217fc54b9692fb5",
+      "type": "🧠心法"
+    },
+    {
+      "description": "大多數散戶不適合做空，做空通常賺不到錢。",
+      "eps": [
+        "EP262"
+      ],
+      "first_ep": "EP262",
+      "id": "ep262-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "大多數散戶不適合做空：做空通常賺不到錢",
+      "notion_id": "42eb92588207812a8e4df4b00d4419cd",
+      "type": "🧠心法"
+    },
+    {
+      "description": "個股已佈局完、錢打光就停，不會因為更便宜而無限加碼。",
+      "eps": [
+        "EP262"
+      ],
+      "first_ep": "EP262",
+      "id": "ep262-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "個股佈局完、錢打光就停：不會因為更便宜而無限加碼",
+      "notion_id": "42eb9258820781a1941bca2ca51403dc",
+      "type": "🧠心法"
+    },
+    {
+      "description": "專職交易者停損像家常便飯，勝率四、五成就很賺；重點是賺錢的放著跑、賠錢的守停損。",
+      "eps": [
+        "EP262"
+      ],
+      "first_ep": "EP262",
+      "id": "ep262-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "停損像家常便飯：賺錢的放著跑、賠錢的守停損",
+      "notion_id": "42eb9258820781e5b8cedb8472044ce1",
+      "type": "🧠心法"
+    },
+    {
+      "description": "如果股市波動影響生活，應該把部位降到舒服的數字。",
+      "eps": [
+        "EP262"
+      ],
+      "first_ep": "EP262",
+      "id": "ep262-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "股市波動影響生活時：把部位降到舒服的數字",
+      "notion_id": "42eb92588207814e83a5c7a963ea7608",
+      "type": "🧠心法"
+    },
+    {
+      "code": "EQUITY-LONG",
+      "description": "主持人明確說自己個股已經佈局完了、錢打光就是、不會再額外增加個股曝險；這是明確的當前個股多頭曝險。不確定性邊界：他沒有揭露個股名稱、比重、成本與投入金額，且同一段說要等有錢入金才會做下一波調整，不能讀成現在應加碼個股的建議。",
+      "eps": [
+        "EP262"
+      ],
+      "first_ep": "EP262",
+      "id": "ep262-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "台美股現股部位（個股佈局）",
+      "notion_id": "42eb92588207819fa8fefaabb43da376",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "NASDAQ",
+      "description": "主持人明確說因為指數位置跌到很低、是很難得的位置，會選擇在指數的部分佈局，並點名以 NASDAQ 為挑選方向；這是明確的當前指數多頭曝險。不確定性邊界：他沒有說已建立哪一檔 NASDAQ 商品、沒有價位與部位大小，且同一段明說市場風向很亂、看空的人認為還沒跌完，不能讀成現在應買進的建議。",
+      "eps": [
+        "EP262"
+      ],
+      "first_ep": "EP262",
+      "id": "ep262-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "NASDAQ 指數（科技股指數佈局）",
+      "notion_id": "42eb92588207811f9630e5cec67a517d",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "SMH",
+      "description": "主持人明確說自己挑 SMH 而不是 SOXX，因為 SMH 用台積電真正的估值計算、第一大持股就是台積電，並說以這個去介入半導體是他自己的選擇；這是明確的當前多頭持倉。不確定性邊界：他沒有揭露實際股數、成本與比重，且這是承接前面「個股已買完、指數位置很低」的資產配置說明，不能讀成買進 SMH 的建議。",
+      "eps": [
+        "EP262"
+      ],
+      "first_ep": "EP262",
+      "id": "ep262-holding-3",
+      "importance": "⭐⭐⭐⭐",
+      "name": "SMH（半導體 ETF）",
+      "notion_id": "42eb9258820781a39c4bf52d5d42217f",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "台積電",
+      "description": "主持人明確說七奈米與十幾奈米製程的砍單有沒有辦法補回來是「我們要注意的」，並說等公司講可能就慢了，所以自己要再去多打聽市場消息；這是明確的主動追蹤與研究立場。不確定性邊界：他沒有說自己持有台積電、沒有價位與比重，且明說市場消息就是市場消息、公司能不能找到人補上都很難說，不能讀成買進台積電的建議。",
+      "eps": [
+        "EP262"
+      ],
+      "first_ep": "EP262",
+      "id": "ep262-holding-4",
+      "importance": "⭐⭐⭐⭐",
+      "name": "台積電（2023 年砍單回補追蹤）",
+      "notion_id": "42eb925882078167a17aee6e6952395b",
       "type": "🏢公司/標的"
     }
   ]
