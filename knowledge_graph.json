@@ -18946,9 +18946,9 @@
     "last_update": "2026-12-06",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP260 分析報告",
+    "source": "EP1-EP261 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2487,
+    "total_entities": 2497,
     "total_relations": 911
   },
   "nodes": [
@@ -50430,6 +50430,130 @@
       "importance": "⭐⭐⭐⭐",
       "name": "美光（記憶體多頭指標）",
       "notion_id": "42eb9258820781db9831df4a2622c5df",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "丈母娘來台兩個月，先把短線部位清掉，期貨也先出清。",
+      "eps": [
+        "EP261"
+      ],
+      "first_ep": "EP261",
+      "id": "ep261-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "先把短線部位清掉：接下來兩個月盡量不看盤",
+      "notion_id": "42eb92588207816f8dd8d7af7bd6a859",
+      "type": "🧠心法"
+    },
+    {
+      "description": "現在短線週期變太短，隔兩天就要停損或追回，CP值不高。",
+      "eps": [
+        "EP261"
+      ],
+      "first_ep": "EP261",
+      "id": "ep261-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "短線週期變太短：CP值不高",
+      "notion_id": "42eb9258820781938523f25868fba5c6",
+      "type": "🧠心法"
+    },
+    {
+      "description": "國安基金最重要的啟示是政府表態覺得夠便宜、開始做多。",
+      "eps": [
+        "EP261"
+      ],
+      "first_ep": "EP261",
+      "id": "ep261-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "國安基金最重要的啟示：政府表態覺得夠便宜、開始做多",
+      "notion_id": "42eb9258820781bf868bec1308c3fa45",
+      "type": "🧠心法"
+    },
+    {
+      "description": "國安基金出手不是每次都贏，也有買進後再跌 20% 的案例。",
+      "eps": [
+        "EP261"
+      ],
+      "first_ep": "EP261",
+      "id": "ep261-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "國安基金不是每次都贏：也有買進後再跌 20% 的案例",
+      "notion_id": "42eb925882078108bcc2f0a50ef581f7",
+      "type": "🧠心法"
+    },
+    {
+      "description": "沒有人能告訴你 100% 會贏，只能講機率。",
+      "eps": [
+        "EP261"
+      ],
+      "first_ep": "EP261",
+      "id": "ep261-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "沒有人能告訴你 100% 會贏：只能講機率",
+      "notion_id": "42eb9258820781fa8053e0ea26a23a1e",
+      "type": "🧠心法"
+    },
+    {
+      "description": "研究一家公司先看創辦人、YouTube 訪談、Balance Sheet 與 Cash Flow。",
+      "eps": [
+        "EP261"
+      ],
+      "first_ep": "EP261",
+      "id": "ep261-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "研究公司先看創辦人、YouTube 訪談、Balance Sheet 與 Cash Flow",
+      "notion_id": "42eb9258820781408d65dd89cf5c74f8",
+      "type": "🧠心法"
+    },
+    {
+      "code": "EQUITY-LONG",
+      "description": "主持人明確說自己把手上的短線部位先清掉、期貨部分先出清，把錢匯去美國做一些佈局，台股則挑一些長線的標的下去打，接下來兩個月盡量不看盤；這是明確的當前多頭曝險與長線加碼行為。不確定性邊界：他沒有揭露台股與美股的持股明細、比重、成本與投入金額，這段是在說明自己因丈母娘來台、要當兩個月地陪而做的個人部位調整，不能讀成現在應全面做多台股的建議。",
+      "eps": [
+        "EP261"
+      ],
+      "first_ep": "EP261",
+      "id": "ep261-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "台美股現股長期部位（長線布局）",
+      "notion_id": "42eb9258820781abb0a2c0f1c1b663dc",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "IMAC",
+      "description": "主持人明確說自己跟了 Peter Lynch 申報的 IMAC Holdings，研究後決定跟單，買了大約幾十萬台幣，並說這筆錢歸零也沒有關係；這是明確的當前多頭持倉。不確定性邊界：他沒有揭露實際股數、成本與佔比，且明說這是小額、像樂透一樣的跟單實驗，自己也說沒有到現場查證、是摸黑投資，不能讀成買進 IMAC 的建議。",
+      "eps": [
+        "EP261"
+      ],
+      "first_ep": "EP261",
+      "id": "ep261-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "IMAC Holdings（The Backspace 母公司）",
+      "notion_id": "42eb925882078106abdec2a9c69ab9ba",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "TAIEX",
+      "description": "主持人明確說自己可能以指數為主，在這個位置做多、假設看兩三年，回頭看勝率一定比做空高；這是明確的偏多表態。不確定性邊界：他沒有說自己已建立指數多單、沒有價位與部位大小，且同一段明說國安基金護盤後仍可能再跌兩成、他只是講機率不是保證，不能讀成現在應買進指數的建議。",
+      "eps": [
+        "EP261"
+      ],
+      "first_ep": "EP261",
+      "id": "ep261-holding-3",
+      "importance": "⭐⭐⭐⭐",
+      "name": "台股指數（加權指數）",
+      "notion_id": "42eb9258820781ddbc79f3f3fbd4df99",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "台積電",
+      "description": "主持人明確說台積電法說會應該不會開出垃圾財報、財報數字還是漂亮，並把法說會當成觀察台股與半導體後市的第一大指標，期待它開出下修 guidance 測試股價底部；這是明確的主動追蹤與研究立場。不確定性邊界：他沒有說自己持有台積電、沒有價位與比重，且這是對法說會與股價底部的條件式推演，不能讀成買進台積電的建議。",
+      "eps": [
+        "EP261"
+      ],
+      "first_ep": "EP261",
+      "id": "ep261-holding-4",
+      "importance": "⭐⭐⭐⭐",
+      "name": "台積電（法說會觀察）",
+      "notion_id": "42eb9258820781d0b4fbc4baee7fc2f8",
       "type": "🏢公司/標的"
     }
   ]
