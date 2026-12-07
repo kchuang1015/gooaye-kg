@@ -18946,9 +18946,9 @@
     "last_update": "2026-12-07",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP263 分析報告",
+    "source": "EP1-EP264 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2516,
+    "total_entities": 2522,
     "total_relations": 911
   },
   "nodes": [
@@ -50790,6 +50790,78 @@
       "name": "特斯拉 Tesla（當前持股、不再加）",
       "notion_id": "42fb9258820781328afecbf1712191c2",
       "type": "🏢公司/標的"
+    },
+    {
+      "description": "他認為這波是信心突然回正，而不是軋空。",
+      "eps": [
+        "EP264"
+      ],
+      "first_ep": "EP264",
+      "id": "ep264-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "特斯拉財報後大漲不是軋空，而是市場信心突然回正",
+      "notion_id": "42fb925882078128accad445081f9d0d",
+      "type": "🧠心法"
+    },
+    {
+      "description": "上海封城管制對特斯拉這一季造成很強的衝擊。",
+      "eps": [
+        "EP264"
+      ],
+      "first_ep": "EP264",
+      "id": "ep264-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "上海封城是短期逆風：特斯拉最早復工，生產數字只會越開越高",
+      "notion_id": "42fb92588207815587a0cf8999b96688",
+      "type": "🧠心法"
+    },
+    {
+      "description": "特斯拉漲價完全可以轉嫁給消費者。",
+      "eps": [
+        "EP264"
+      ],
+      "first_ep": "EP264",
+      "id": "ep264-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "漲價完全轉嫁、庫存天數低於 5 天：需求不是問題",
+      "notion_id": "42fb925882078159b112c9ce0476bc85",
+      "type": "🧠心法"
+    },
+    {
+      "description": "特斯拉把七成比特幣賣掉。",
+      "eps": [
+        "EP264"
+      ],
+      "first_ep": "EP264",
+      "id": "ep264-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "賣掉七成比特幣不是看壞：公司要握有更多現金，也可能再買回",
+      "notion_id": "42fb9258820781089bfafa39fb39e1de",
+      "type": "🧠心法"
+    },
+    {
+      "description": "他現在把單一標的上限設在 15%，避免腰斬對總部位造成過大衝擊。",
+      "eps": [
+        "EP264"
+      ],
+      "first_ep": "EP264",
+      "id": "ep264-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "單一標的上限 15%：看過 Meta 與 Netflix 腰斬後的風險管理",
+      "notion_id": "42fb92588207810085f7e1fa244ce208",
+      "type": "🧠心法"
+    },
+    {
+      "description": "他認為「去成長」是邪魔歪道。",
+      "eps": [
+        "EP264"
+      ],
+      "first_ep": "EP264",
+      "id": "ep264-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "去成長是邪魔歪道：沒有成長，社會只會更差",
+      "notion_id": "42fb925882078141921eda7c262c9115",
+      "type": "🧠心法"
     }
   ]
 }
