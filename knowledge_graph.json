@@ -18941,14 +18941,14 @@
   "metadata": {
     "apply_authorized": false,
     "created": "2026-02-24",
-    "lastUpdated": "2026-12-06",
+    "lastUpdated": "2026-12-07",
     "last_repair": "2026-02-28",
-    "last_update": "2026-12-06",
+    "last_update": "2026-12-07",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP262 分析報告",
+    "source": "EP1-EP263 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2507,
+    "total_entities": 2516,
     "total_relations": 911
   },
   "nodes": [
@@ -50678,6 +50678,117 @@
       "importance": "⭐⭐⭐⭐",
       "name": "台積電（2023 年砍單回補追蹤）",
       "notion_id": "42eb925882078167a17aee6e6952395b",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "他認為這次沒有 FED PUT，聯準會不可能放流動性讓通膨更嚴重。",
+      "eps": [
+        "EP263"
+      ],
+      "first_ep": "EP263",
+      "id": "ep263-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "FED PUT 不存在：聯準會要打通膨，不可能放流動性",
+      "notion_id": "42fb9258820781cb9bb5c4eaff68a95a",
+      "type": "🧠心法"
+    },
+    {
+      "description": "晶片法案最主要的受惠者是 Foundry，台積電、GlobalFoundries、Intel 都在補貼範圍。",
+      "eps": [
+        "EP263"
+      ],
+      "first_ep": "EP263",
+      "id": "ep263-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "晶片法案最大受惠者是 Foundry：成熟製程反而變成血海戰場",
+      "notion_id": "42fb925882078106a149e2c2186a1995",
+      "type": "🧠心法"
+    },
+    {
+      "description": "Michael Burry 與 All In Podcast 把台灣／台海當成黑天鵝。",
+      "eps": [
+        "EP263"
+      ],
+      "first_ep": "EP263",
+      "id": "ep263-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "台灣被當成黑天鵝：他仍認為大做多指數的人會贏",
+      "notion_id": "42fb9258820781669dbdf761d9d00292",
+      "type": "🧠心法"
+    },
+    {
+      "description": "不用槓桿，很多問題就解決了。",
+      "eps": [
+        "EP263"
+      ],
+      "first_ep": "EP263",
+      "id": "ep263-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "不用槓桿，很多問題就解決了",
+      "notion_id": "42fb9258820781f58d42c328ac010e6f",
+      "type": "🧠心法"
+    },
+    {
+      "description": "想賣高補低、抓時機進出，通常會把長期部位弄丟。",
+      "eps": [
+        "EP263"
+      ],
+      "first_ep": "EP263",
+      "id": "ep263-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "賣高補低會弄丟長期部位：想抓時機進出往往兩頭空",
+      "notion_id": "42fb9258820781e68ec1e1dcfbec9816",
+      "type": "🧠心法"
+    },
+    {
+      "description": "他引用 Howard Marks 的慢慢打戰術，分批進場。",
+      "eps": [
+        "EP263"
+      ],
+      "first_ep": "EP263",
+      "id": "ep263-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "Howard Marks 的慢慢打戰術：分批進場，不要一次打完",
+      "notion_id": "42fb9258820781b39d13ec196e2a48e0",
+      "type": "🧠心法"
+    },
+    {
+      "code": "NFLX",
+      "description": "主持人明確說自己在網飛的部位是有的，這是直接的當前多頭曝險；同一段只說不會再繼續加碼，並沒有說要出清或看空。不確定性邊界：他沒有揭露股數、成本、比重與投入金額，且明說不會再加碼，不能讀成現在應買進或加碼網飛的建議。",
+      "eps": [
+        "EP263"
+      ],
+      "first_ep": "EP263",
+      "id": "ep263-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "網飛 Netflix（當前持股）",
+      "notion_id": "42fb925882078145a5f3f5ca87c54812",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "NVDA",
+      "description": "主持人明確說過去幾年最大的部位是輝達跟特斯拉，並且說輝達他會再加，這是直接的當前多頭持倉與加碼表態。不確定性邊界：他沒有揭露股數、成本、比重與加碼金額，也沒有說加碼時點，不能讀成現在應買進輝達的建議。",
+      "eps": [
+        "EP263"
+      ],
+      "first_ep": "EP263",
+      "id": "ep263-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "輝達 NVIDIA（當前持股、會再加）",
+      "notion_id": "42fb925882078167906bee47741f3a26",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "TSLA",
+      "description": "主持人明確說特斯拉是他過去幾年最大的部位之一，並說特斯拉他不會再加了、部位可能退到第四第五名；這是直接存在的當前多頭持倉。不確定性邊界：他沒有揭露股數、成本與比重，只說不再加碼，不能讀成現在應買進或放空特斯拉的建議。",
+      "eps": [
+        "EP263"
+      ],
+      "first_ep": "EP263",
+      "id": "ep263-holding-3",
+      "importance": "⭐⭐⭐⭐",
+      "name": "特斯拉 Tesla（當前持股、不再加）",
+      "notion_id": "42fb9258820781328afecbf1712191c2",
       "type": "🏢公司/標的"
     }
   ]
