@@ -18941,14 +18941,14 @@
   "metadata": {
     "apply_authorized": false,
     "created": "2026-02-24",
-    "lastUpdated": "2026-12-07",
+    "lastUpdated": "2026-12-09",
     "last_repair": "2026-02-28",
-    "last_update": "2026-12-07",
+    "last_update": "2026-12-09",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP264 分析報告",
+    "source": "EP1-EP265 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2522,
+    "total_entities": 2528,
     "total_relations": 911
   },
   "nodes": [
@@ -50861,6 +50861,78 @@
       "importance": "⭐⭐⭐",
       "name": "去成長是邪魔歪道：沒有成長，社會只會更差",
       "notion_id": "42fb925882078141921eda7c262c9115",
+      "type": "🧠心法"
+    },
+    {
+      "description": "做事會先擴張再收斂，很多人只記得加法而忘記減法。",
+      "eps": [
+        "EP265"
+      ],
+      "first_ep": "EP265",
+      "id": "ep265-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "先擴張、再收斂：用最小可行的方法達到目標",
+      "notion_id": "431b925882078104bcb9d7749c5891b5",
+      "type": "🧠心法"
+    },
+    {
+      "description": "把比特幣加項拉掉後，特斯拉淨現金流可能轉負，但公司仍可調整現金流項目。",
+      "eps": [
+        "EP265"
+      ],
+      "first_ep": "EP265",
+      "id": "ep265-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "特斯拉轉負的是 Net Cash，不是 FCF：看財報表不要看圖說故事",
+      "notion_id": "431b92588207815098c9cc0084380a26",
+      "type": "🧠心法"
+    },
+    {
+      "description": "聯發科找 Intel 主要是取得第二供應商與比價能力，並非大砍台積電訂單。",
+      "eps": [
+        "EP265"
+      ],
+      "first_ep": "EP265",
+      "id": "ep265-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "聯發科找 Intel 是第二供應商與比價，不是背棄台積電",
+      "notion_id": "431b9258820781d4a0eac73a91f45489",
+      "type": "🧠心法"
+    },
+    {
+      "description": "國發基金也會看錯，跟單者只模仿單一持股而不複製整體配置，風險很大。",
+      "eps": [
+        "EP265"
+      ],
+      "first_ep": "EP265",
+      "id": "ep265-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "跟單只抄單一持股、不複製整體配置：他賠 5%，你可能歸零",
+      "notion_id": "431b925882078126ac93c27834a6214a",
+      "type": "🧠心法"
+    },
+    {
+      "description": "每次最低點區間市場幾乎沒有人看多，全部人都在比誰更悲觀。",
+      "eps": [
+        "EP265"
+      ],
+      "first_ep": "EP265",
+      "id": "ep265-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "每次最低點，市場上幾乎沒有人看多",
+      "notion_id": "431b92588207817ea470cf5e9a1327fa",
+      "type": "🧠心法"
+    },
+    {
+      "description": "員工有很強的移動能力，不高興可以離職跳槽，股東的錢卻可能歸零。",
+      "eps": [
+        "EP265"
+      ],
+      "first_ep": "EP265",
+      "id": "ep265-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "員工不爽可以跳槽，股東的錢卻可能歸零",
+      "notion_id": "431b925882078115a04ad9378ce37c39",
       "type": "🧠心法"
     }
   ]
