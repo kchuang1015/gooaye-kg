@@ -18946,9 +18946,9 @@
     "last_update": "2026-12-10",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP266 分析報告",
+    "source": "EP1-EP267 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2536,
+    "total_entities": 2542,
     "total_relations": 911
   },
   "nodes": [
@@ -51032,6 +51032,78 @@
       "name": "英飛凌 Infineon（當前持股）",
       "notion_id": "432b92588207815aa716cb33d1989115",
       "type": "🏢公司/標的"
+    },
+    {
+      "description": "長期交易有它猛的地方；傻傻抱大盤就贏過大多數基金。",
+      "eps": [
+        "EP267"
+      ],
+      "first_ep": "EP267",
+      "id": "ep267-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "長期交易有它猛的地方；傻傻抱大盤就贏過大多數基金",
+      "notion_id": "432b92588207813cb5e9fc621c5d9bc7",
+      "type": "🧠心法"
+    },
+    {
+      "description": "策略有胃納量上限，無法再多招更多的錢進來。",
+      "eps": [
+        "EP267"
+      ],
+      "first_ep": "EP267",
+      "id": "ep267-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "策略有胃納量上限，無法再多招更多的錢進來",
+      "notion_id": "432b9258820781dc9177e7eea637f76e",
+      "type": "🧠心法"
+    },
+    {
+      "description": "人腦可觀察規律設圈套給程式跳，但程式會一直修正。",
+      "eps": [
+        "EP267"
+      ],
+      "first_ep": "EP267",
+      "id": "ep267-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "人腦可觀察規律設圈套給程式跳，但程式會一直修正",
+      "notion_id": "432b92588207813b827cd3682831420d",
+      "type": "🧠心法"
+    },
+    {
+      "description": "認為台灣有矽盾所以不可能被打，是很錯誤的認知。",
+      "eps": [
+        "EP267"
+      ],
+      "first_ep": "EP267",
+      "id": "ep267-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "認為台灣有矽盾所以不可能被打，是很錯誤的認知",
+      "notion_id": "432b92588207810380d7d733068426b5",
+      "type": "🧠心法"
+    },
+    {
+      "description": "有一點能力的人，在國外配置資產是合理的選擇。",
+      "eps": [
+        "EP267"
+      ],
+      "first_ep": "EP267",
+      "id": "ep267-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "有一點能力的人，在國外配置資產是合理的選擇",
+      "notion_id": "432b92588207814eadc7e854c3ea10c9",
+      "type": "🧠心法"
+    },
+    {
+      "description": "看到別人都在實習而焦慮時，就去做當下能解決焦慮的事。",
+      "eps": [
+        "EP267"
+      ],
+      "first_ep": "EP267",
+      "id": "ep267-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "看到別人都在實習而焦慮時，就去做當下能解決焦慮的事",
+      "notion_id": "432b92588207817e9009fc95cecd87bf",
+      "type": "🧠心法"
     }
   ]
 }
