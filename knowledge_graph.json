@@ -18941,14 +18941,14 @@
   "metadata": {
     "apply_authorized": false,
     "created": "2026-02-24",
-    "lastUpdated": "2026-12-09",
+    "lastUpdated": "2026-12-10",
     "last_repair": "2026-02-28",
-    "last_update": "2026-12-09",
+    "last_update": "2026-12-10",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP265 分析報告",
+    "source": "EP1-EP266 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2528,
+    "total_entities": 2536,
     "total_relations": 911
   },
   "nodes": [
@@ -50934,6 +50934,104 @@
       "name": "員工不爽可以跳槽，股東的錢卻可能歸零",
       "notion_id": "431b925882078115a04ad9378ce37c39",
       "type": "🧠心法"
+    },
+    {
+      "description": "宣稱每個波峰波谷都抓得到的人，通常都是騙人的。",
+      "eps": [
+        "EP266"
+      ],
+      "first_ep": "EP266",
+      "id": "ep266-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "宣稱每個波峰波谷都抓得到的人，通常都是騙人的",
+      "notion_id": "432b9258820781d995f3eb3b843ffbcb",
+      "type": "🧠心法"
+    },
+    {
+      "description": "一千個人去找他學，總會有一兩個成功的，那只是常態分佈。",
+      "eps": [
+        "EP266"
+      ],
+      "first_ep": "EP266",
+      "id": "ep266-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "一千個人去學，總會有一兩個成功：那只是常態分佈",
+      "notion_id": "432b92588207812fb38bc3a76033242d",
+      "type": "🧠心法"
+    },
+    {
+      "description": "庫存修正重災區在 PCNB，再來是手機。",
+      "eps": [
+        "EP266"
+      ],
+      "first_ep": "EP266",
+      "id": "ep266-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "庫存修正重災區在 PC/NB，再來是手機",
+      "notion_id": "432b925882078142b251f06124322427",
+      "type": "🧠心法"
+    },
+    {
+      "description": "經濟衰退劇本下二線廠打擊最大，一線大哥會比較快站起來。",
+      "eps": [
+        "EP266"
+      ],
+      "first_ep": "EP266",
+      "id": "ep266-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "衰退劇本下二線廠打擊最大，一線大哥會比較快站起來",
+      "notion_id": "432b9258820781df84a1f29d9a47b27f",
+      "type": "🧠心法"
+    },
+    {
+      "description": "手機供應鏈唯一真的要閃開的是 PA，庫存狀況非常嚴峻。",
+      "eps": [
+        "EP266"
+      ],
+      "first_ep": "EP266",
+      "id": "ep266-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "手機供應鏈唯一真的要閃開的是 PA",
+      "notion_id": "432b92588207810ca378c3713d516e89",
+      "type": "🧠心法"
+    },
+    {
+      "description": "從來沒有一個低點回頭看時，做多的人是被人讚美的。",
+      "eps": [
+        "EP266"
+      ],
+      "first_ep": "EP266",
+      "id": "ep266-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "從來沒有一個低點回頭看時，做多的人是被人讚美的",
+      "notion_id": "432b925882078104a41acb3f18065b66",
+      "type": "🧠心法"
+    },
+    {
+      "code": "2454",
+      "description": "主持人說他本來當然就知道聯發科這家公司、也有投他，這是直接的當前多頭曝險；同一段對天璣9000、庫存調整與 Smart Edge／PMIC 的看法偏正面。不確定性邊界：他沒有揭露股數、成本、比重與投入金額，且對手機業務與高通競爭仍有保留，不能讀成現在應買進或加碼聯發科的建議。",
+      "eps": [
+        "EP266"
+      ],
+      "first_ep": "EP266",
+      "id": "ep266-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "聯發科 MediaTek（當前持股）",
+      "notion_id": "432b92588207813ab390caabb4ece05b",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "IFNNY",
+      "description": "主持人說英飛凌也是不錯、也是有投，這是車用半導體段落裡的直接當前多頭曝險。不確定性邊界：他沒有揭露股數、成本、比重與投入金額，且英飛凌是 OTCQX 標的、聽眾也提到交易量偏少，不能讀成現在應買進英飛凌的建議。",
+      "eps": [
+        "EP266"
+      ],
+      "first_ep": "EP266",
+      "id": "ep266-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "英飛凌 Infineon（當前持股）",
+      "notion_id": "432b92588207815aa716cb33d1989115",
+      "type": "🏢公司/標的"
     }
   ]
 }
