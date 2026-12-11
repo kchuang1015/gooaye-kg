@@ -18946,9 +18946,9 @@
     "last_update": "2026-12-11",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP268 分析報告",
+    "source": "EP1-EP269 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2548,
+    "total_entities": 2561,
     "total_relations": 911
   },
   "nodes": [
@@ -51176,6 +51176,169 @@
       "name": "Fake it till you make it 是模仿生活方式，不是裝逼做假人",
       "notion_id": "433b9258820781cd9548efc41dadbc3d",
       "type": "🧠心法"
+    },
+    {
+      "description": "網通與 IPC 是缺貨受害股，供貨順序排在後面。",
+      "eps": [
+        "EP269"
+      ],
+      "first_ep": "EP269",
+      "id": "ep269-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "網通與 IPC 是缺貨受害股，供貨順序排在後面",
+      "notion_id": "433b925882078197ad60ed0af063dd0e",
+      "type": "🧠心法"
+    },
+    {
+      "description": "他推測去庫存會發生在 22Q4 與 23Q1。",
+      "eps": [
+        "EP269"
+      ],
+      "first_ep": "EP269",
+      "id": "ep269-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "他推測去庫存會發生在 22Q4 與 23Q1",
+      "notion_id": "433b925882078178a7b1e161b6c5bdf2",
+      "type": "🧠心法"
+    },
+    {
+      "description": "供貨順了之後可能出現砍單。",
+      "eps": [
+        "EP269"
+      ],
+      "first_ep": "EP269",
+      "id": "ep269-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "供貨順了之後可能出現砍單",
+      "notion_id": "433b9258820781e6bc31e2314d1ee1b2",
+      "type": "🧠心法"
+    },
+    {
+      "description": "港股部位負四十幾%，留一單做紀念。",
+      "eps": [
+        "EP269"
+      ],
+      "first_ep": "EP269",
+      "id": "ep269-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "港股部位負四十幾%，留一單做紀念",
+      "notion_id": "433b925882078197b4b1d476d7dc9018",
+      "type": "🧠心法"
+    },
+    {
+      "description": "槓桿 ETF 每日再平衡，連續下跌段破壞大。",
+      "eps": [
+        "EP269"
+      ],
+      "first_ep": "EP269",
+      "id": "ep269-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "槓桿 ETF 每日再平衡，連續下跌段破壞大",
+      "notion_id": "433b925882078124872cda6b6af26568",
+      "type": "🧠心法"
+    },
+    {
+      "description": "QQQM 被認為是 QQQ 的客家版本。",
+      "eps": [
+        "EP269"
+      ],
+      "first_ep": "EP269",
+      "id": "ep269-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "QQQM 被認為是 QQQ 的客家版本",
+      "notion_id": "433b9258820781aca46dfc37bcd572a7",
+      "type": "🧠心法"
+    },
+    {
+      "code": "CRWD",
+      "description": "主持人在美股資安 SaaS 段落直接說 CrowdStrike 是他的持股之一，並說因此看好資安與安控；這是明確的當前多頭曝險（explicit_current_long → 做多）。不確定性邊界：他沒有揭露股數、成本、比重與投入金額，也沒有說現在要加碼，不能讀成買進 CrowdStrike 的建議。",
+      "eps": [
+        "EP269"
+      ],
+      "first_ep": "EP269",
+      "id": "ep269-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "CrowdStrike（資安 SaaS 當前持股）",
+      "notion_id": "433b9258820781f59ca6cb523b9a3f42",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "QQQM",
+      "description": "主持人說他後來買 QQQ 系列時都買 QQQM，因為費用少 0.05%，並說他的量在 QQQM 流動性上沒有問題；這是明確的當前多頭曝險（explicit_current_long → 做多）。不確定性邊界：他沒有揭露持有比重、成本與金額，且明說 QQQ 與 QQQM 的費差小到可忽略，不能讀成現在應買 QQQM 的建議。",
+      "eps": [
+        "EP269"
+      ],
+      "first_ep": "EP269",
+      "id": "ep269-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "QQQM（納斯達克100 ETF 持續買進）",
+      "notion_id": "433b92588207813d8263fb7952b61299",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "5388",
+      "description": "主持人說中磊是他自己盯的網通廠重點之一，並用中磊法說會代表整個網通產業現況；這是明確的主動研究／追蹤立場（explicit_watchlist_or_research → 觀望）。不確定性邊界：他同時說網通可能有庫存修正、對後市有隱憂，追蹤不等於看多或持有。",
+      "eps": [
+        "EP269"
+      ],
+      "first_ep": "EP269",
+      "id": "ep269-holding-3",
+      "importance": "⭐⭐⭐⭐",
+      "name": "中磊（網通追蹤重點）",
+      "notion_id": "433b9258820781d5bbc7e3230b8eeae9",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "6285",
+      "description": "主持人把啓碁列為他會看的網通四大天王之一，說它的強項在車用；這是明確的主動研究／追蹤立場（explicit_watchlist_or_research → 觀望）。不確定性邊界：他只是說會看，沒有說持有、也沒有給目標價或買賣建議。",
+      "eps": [
+        "EP269"
+      ],
+      "first_ep": "EP269",
+      "id": "ep269-holding-4",
+      "importance": "⭐⭐⭐⭐",
+      "name": "啓碁（網通四大天王）",
+      "notion_id": "433b92588207811197d9f0cb767b9c32",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "2345",
+      "description": "主持人把智邦列為他會看的網通四大天王之一，說它的強項是 server switch；這是明確的主動研究／追蹤立場（explicit_watchlist_or_research → 觀望）。不確定性邊界：他只是說會看，沒有說持有，且整體網通段落偏保守。",
+      "eps": [
+        "EP269"
+      ],
+      "first_ep": "EP269",
+      "id": "ep269-holding-5",
+      "importance": "⭐⭐⭐⭐",
+      "name": "智邦（網通四大天王）",
+      "notion_id": "433b9258820781bba5e7c9ff4c476a7d",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "3596",
+      "description": "主持人把智易列為他會看的網通四大天王之一，說它的強項是機上盒與 Wi-Fi 機；這是明確的主動研究／追蹤立場（explicit_watchlist_or_research → 觀望）。不確定性邊界：他只是說會看，沒有說持有，且整體網通段落偏保守。",
+      "eps": [
+        "EP269"
+      ],
+      "first_ep": "EP269",
+      "id": "ep269-holding-6",
+      "importance": "⭐⭐⭐⭐",
+      "name": "智易（網通四大天王）",
+      "notion_id": "433b9258820781ec98fef826cca3ad03",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "3081",
+      "description": "主持人說聯亞可能會放進他會看的網通名單，屬於明確的主動研究／追蹤立場（explicit_watchlist_or_research → 觀望）。不確定性邊界：他用「可能會」保留彈性，沒有說持有或看好股價。",
+      "eps": [
+        "EP269"
+      ],
+      "first_ep": "EP269",
+      "id": "ep269-holding-7",
+      "importance": "⭐⭐⭐⭐",
+      "name": "聯亞（網通觀察名單）",
+      "notion_id": "433b9258820781d1ace9c3d2562efe08",
+      "type": "🏢公司/標的"
     }
   ]
 }
