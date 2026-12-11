@@ -18941,14 +18941,14 @@
   "metadata": {
     "apply_authorized": false,
     "created": "2026-02-24",
-    "lastUpdated": "2026-12-10",
+    "lastUpdated": "2026-12-11",
     "last_repair": "2026-02-28",
-    "last_update": "2026-12-10",
+    "last_update": "2026-12-11",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP267 分析報告",
+    "source": "EP1-EP268 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2542,
+    "total_entities": 2548,
     "total_relations": 911
   },
   "nodes": [
@@ -51103,6 +51103,78 @@
       "importance": "⭐⭐⭐",
       "name": "看到別人都在實習而焦慮時，就去做當下能解決焦慮的事",
       "notion_id": "432b92588207817e9009fc95cecd87bf",
+      "type": "🧠心法"
+    },
+    {
+      "description": "尖牙股中 Facebook 與 Netflix 的牙齒已經斷掉。",
+      "eps": [
+        "EP268"
+      ],
+      "first_ep": "EP268",
+      "id": "ep268-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "尖牙股中 Facebook 與 Netflix 的牙齒已經斷掉",
+      "notion_id": "433b9258820781be910ffdf3d971eaab",
+      "type": "🧠心法"
+    },
+    {
+      "description": "第二層思考不是單純跟大家對做。",
+      "eps": [
+        "EP268"
+      ],
+      "first_ep": "EP268",
+      "id": "ep268-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "第二層思考不是單純跟大家對做",
+      "notion_id": "433b92588207818e9990cd8fa71c5c0d",
+      "type": "🧠心法"
+    },
+    {
+      "description": "判斷共識要在多重平台都看到類似說法。",
+      "eps": [
+        "EP268"
+      ],
+      "first_ep": "EP268",
+      "id": "ep268-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "判斷共識要在多重平台都看到類似說法",
+      "notion_id": "433b925882078192a74ddf1183fe9acd",
+      "type": "🧠心法"
+    },
+    {
+      "description": "回購可能讓淨值掉入負值，使本淨比在美國不太準。",
+      "eps": [
+        "EP268"
+      ],
+      "first_ep": "EP268",
+      "id": "ep268-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "回購可能讓淨值掉入負值，使本淨比在美國不太準",
+      "notion_id": "433b9258820781169000ffb6265e356f",
+      "type": "🧠心法"
+    },
+    {
+      "description": "對大多數人 CP 值最好的方式是全市場或大盤 ETF 配置。",
+      "eps": [
+        "EP268"
+      ],
+      "first_ep": "EP268",
+      "id": "ep268-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "對大多數人 CP 值最好是全市場或大盤 ETF 配置",
+      "notion_id": "433b9258820781d9845cecb5674c714f",
+      "type": "🧠心法"
+    },
+    {
+      "description": "Fake it till you make it 是模仿生活方式，不是裝逼做假人。",
+      "eps": [
+        "EP268"
+      ],
+      "first_ep": "EP268",
+      "id": "ep268-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "Fake it till you make it 是模仿生活方式，不是裝逼做假人",
+      "notion_id": "433b9258820781cd9548efc41dadbc3d",
       "type": "🧠心法"
     }
   ]
