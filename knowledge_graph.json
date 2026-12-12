@@ -18946,9 +18946,9 @@
     "last_update": "2026-12-12",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP270 分析報告",
+    "source": "EP1-EP271 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2572,
+    "total_entities": 2578,
     "total_relations": 911
   },
   "nodes": [
@@ -51476,6 +51476,78 @@
       "name": "通用汽車 GM（少量收藏部位）",
       "notion_id": "434b925882078195b5e6e98a57d00b3e",
       "type": "🏢公司/標的"
+    },
+    {
+      "description": "這個禮拜股票市場還是只會漲，已經瘋狂上漲兩個月。",
+      "eps": [
+        "EP271"
+      ],
+      "first_ep": "EP271",
+      "id": "ep271-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "這個禮拜股票市場還是只會漲，已經瘋狂上漲兩個月",
+      "notion_id": "434b925882078155bc81c86a32bda478",
+      "type": "🧠心法"
+    },
+    {
+      "description": "低點常常出現在大家心灰意冷的時候。",
+      "eps": [
+        "EP271"
+      ],
+      "first_ep": "EP271",
+      "id": "ep271-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "低點常常出現在大家心灰意冷的時候",
+      "notion_id": "434b92588207817a90ebf6e0ba3f58dc",
+      "type": "🧠心法"
+    },
+    {
+      "description": "做長線的人，狂跌時不要失去信心，狂漲時也不要膨脹。",
+      "eps": [
+        "EP271"
+      ],
+      "first_ep": "EP271",
+      "id": "ep271-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "做長線的人，狂跌時不要失去信心，狂漲時也不要膨脹",
+      "notion_id": "434b9258820781f4aea9fa38fbdd0216",
+      "type": "🧠心法"
+    },
+    {
+      "description": "要避免被騙，最好的方式就是不要相信天上會掉下白吃的午餐。",
+      "eps": [
+        "EP271"
+      ],
+      "first_ep": "EP271",
+      "id": "ep271-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "不要相信天上會掉下白吃的午餐",
+      "notion_id": "434b92588207815bbe0fc1dae732aada",
+      "type": "🧠心法"
+    },
+    {
+      "description": "他的目標以兩三年為一個 checkpoint，希望資產持續增加。",
+      "eps": [
+        "EP271"
+      ],
+      "first_ep": "EP271",
+      "id": "ep271-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "他的目標以兩三年為一個 checkpoint，希望資產持續增加",
+      "notion_id": "434b9258820781e583b3e8c64e38054e",
+      "type": "🧠心法"
+    },
+    {
+      "description": "就算 Burry 攤牌滿手空單，他也不會撤掉自己的多單部位。",
+      "eps": [
+        "EP271"
+      ],
+      "first_ep": "EP271",
+      "id": "ep271-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "就算 Burry 攤牌滿手空單，他也不會撤掉自己的多單部位",
+      "notion_id": "434b9258820781d8b838fb27e17175c2",
+      "type": "🧠心法"
     }
   ]
 }
