@@ -18941,14 +18941,14 @@
   "metadata": {
     "apply_authorized": false,
     "created": "2026-02-24",
-    "lastUpdated": "2026-12-11",
+    "lastUpdated": "2026-12-12",
     "last_repair": "2026-02-28",
-    "last_update": "2026-12-11",
+    "last_update": "2026-12-12",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP269 分析報告",
+    "source": "EP1-EP270 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2561,
+    "total_entities": 2572,
     "total_relations": 911
   },
   "nodes": [
@@ -51338,6 +51338,143 @@
       "importance": "⭐⭐⭐⭐",
       "name": "聯亞（網通觀察名單）",
       "notion_id": "433b9258820781d1ace9c3d2562efe08",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "做空被嘎會出人命，因為空軍常用大量槓桿。",
+      "eps": [
+        "EP270"
+      ],
+      "first_ep": "EP270",
+      "id": "ep270-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "做空被嘎會出人命，因為空軍常用大量槓桿",
+      "notion_id": "434b925882078187a0efca3d11b4642e",
+      "type": "🧠心法"
+    },
+    {
+      "description": "他仍傾向會再有一隻腳，不會一波上去。",
+      "eps": [
+        "EP270"
+      ],
+      "first_ep": "EP270",
+      "id": "ep270-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "他仍傾向會再有一隻腳，不會一波上去",
+      "notion_id": "434b92588207815fac46d1d51a4d225c",
+      "type": "🧠心法"
+    },
+    {
+      "description": "做投資的人面對挫折時會有自我懷疑。",
+      "eps": [
+        "EP270"
+      ],
+      "first_ep": "EP270",
+      "id": "ep270-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "做投資的人面對挫折時會有自我懷疑",
+      "notion_id": "434b9258820781898825f6bf8086aa08",
+      "type": "🧠心法"
+    },
+    {
+      "description": "很多空手仔一輩子都不會買。",
+      "eps": [
+        "EP270"
+      ],
+      "first_ep": "EP270",
+      "id": "ep270-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "很多空手仔一輩子都不會買",
+      "notion_id": "434b9258820781cdb4c4d9fbf5cdbc1d",
+      "type": "🧠心法"
+    },
+    {
+      "description": "隨時要有部位在股市暴險很重要。",
+      "eps": [
+        "EP270"
+      ],
+      "first_ep": "EP270",
+      "id": "ep270-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "隨時要有部位在股市暴險很重要",
+      "notion_id": "434b9258820781308f8ac5d3406bc714",
+      "type": "🧠心法"
+    },
+    {
+      "description": "他不會再額外加碼特斯拉，會維持原本部位。",
+      "eps": [
+        "EP270"
+      ],
+      "first_ep": "EP270",
+      "id": "ep270-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "他不會再額外加碼特斯拉，會維持原本部位",
+      "notion_id": "434b9258820781daa158f5dacdbe3736",
+      "type": "🧠心法"
+    },
+    {
+      "code": "ON",
+      "description": "主持人在車用半導體段落直接說安森美是他的一個核心持股，並說五大 IDM 中安森美的表現最好、幫部位滋補很多、已經創新高；這是明確的當前多頭曝險（explicit_current_long → 做多）。不確定性邊界：他沒有揭露持股比重、成本與加碼計畫，且同時提醒車用已開始出現砍單利空，不能讀成現在應買安森美的建議。",
+      "eps": [
+        "EP270"
+      ],
+      "first_ep": "EP270",
+      "id": "ep270-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "安森美（車用半導體核心持股）",
+      "notion_id": "434b9258820781a5b0c7ce85283e18be",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "STM",
+      "description": "主持人說在車用半導體五大 IDM 中「STM 我壓最多」，也就是 STMicroelectronics 是他投入最多的部位；這是明確的當前多頭曝險（explicit_current_long → 做多）。不確定性邊界：他沒有揭露實際比重、成本與是否加碼，只說長期看好車用半導體，不能讀成買進建議。",
+      "eps": [
+        "EP270"
+      ],
+      "first_ep": "EP270",
+      "id": "ep270-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "STMicroelectronics（車用半導體最大部位）",
+      "notion_id": "434b9258820781fab8a0fcfb75300797",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "TSLA",
+      "description": "主持人說特斯拉是他在車用品牌裡面唯一的一個投資，後段又說自己仍有特斯拉部位、會保持本來部位並在擴張時再平衡；這是明確的當前多頭曝險（explicit_current_long → 做多）。不確定性邊界：他明說不會再額外加碼、擔心比亞迪與歐洲車廠競爭殺估值，且未揭露比重與成本，不能讀成看多目標價。",
+      "eps": [
+        "EP270"
+      ],
+      "first_ep": "EP270",
+      "id": "ep270-holding-3",
+      "importance": "⭐⭐⭐⭐",
+      "name": "特斯拉（車用品牌唯一投資）",
+      "notion_id": "434b9258820781c3912af761102c2ac9",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "F",
+      "description": "主持人說自己持有少量的福特，屬於車用品牌的小額當前曝險（explicit_current_long → 做多）。不確定性邊界：他明說那是零用錢的買、像收集圖鑑、在他而言不算投資，也沒有揭露比重與成本，不能讀成看好福特或建議買進。",
+      "eps": [
+        "EP270"
+      ],
+      "first_ep": "EP270",
+      "id": "ep270-holding-4",
+      "importance": "⭐⭐⭐⭐",
+      "name": "福特（少量收藏部位）",
+      "notion_id": "434b92588207810d97dac56dffe6661e",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "GM",
+      "description": "主持人在同一句說自己持有少量的 GM（通用汽車），屬於車用品牌的小額當前曝險（explicit_current_long → 做多）。不確定性邊界：他明說那是零用錢的買、像收集圖鑑、不算投資，沒有揭露比重與成本，不能讀成看好 GM 或建議買進。",
+      "eps": [
+        "EP270"
+      ],
+      "first_ep": "EP270",
+      "id": "ep270-holding-5",
+      "importance": "⭐⭐⭐⭐",
+      "name": "通用汽車 GM（少量收藏部位）",
+      "notion_id": "434b925882078195b5e6e98a57d00b3e",
       "type": "🏢公司/標的"
     }
   ]
