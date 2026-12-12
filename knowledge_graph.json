@@ -18946,9 +18946,9 @@
     "last_update": "2026-12-12",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP272 分析報告",
+    "source": "EP1-EP273 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2588,
+    "total_entities": 2594,
     "total_relations": 911
   },
   "nodes": [
@@ -51672,6 +51672,78 @@
       "name": "騰訊（中國科技巨頭）",
       "notion_id": "434b9258820781e58ff7c90859909d08",
       "type": "🏢公司/標的"
+    },
+    {
+      "description": "生命真的很短，所以想幹什麼就幹什麼。",
+      "eps": [
+        "EP273"
+      ],
+      "first_ep": "EP273",
+      "id": "ep273-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "生命真的很短，所以想幹什麼就幹什麼",
+      "notion_id": "434b92588207817fbb6fc1470725d609",
+      "type": "🧠心法"
+    },
+    {
+      "description": "大多數的事情還是要先做下去，做了之後就有方向。",
+      "eps": [
+        "EP273"
+      ],
+      "first_ep": "EP273",
+      "id": "ep273-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "大多數的事情還是要先做下去，做了之後就有方向",
+      "notion_id": "434b9258820781a1bf15dcb33ef82326",
+      "type": "🧠心法"
+    },
+    {
+      "description": "發現這件事是對的就重複去做，做到不能賺錢或不喜歡為止。",
+      "eps": [
+        "EP273"
+      ],
+      "first_ep": "EP273",
+      "id": "ep273-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "發現這件事是對的就重複去做，做到不能賺錢或不喜歡為止",
+      "notion_id": "434b9258820781aba4d0df7c24a41fbf",
+      "type": "🧠心法"
+    },
+    {
+      "description": "驗證公司是軟體還是傳產，最好的方式就是看它的有機成長性。",
+      "eps": [
+        "EP273"
+      ],
+      "first_ep": "EP273",
+      "id": "ep273-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "驗證公司是軟體還是傳產，最好的方式就是看它的有機成長性",
+      "notion_id": "434b9258820781bb8070dda1b6143cf2",
+      "type": "🧠心法"
+    },
+    {
+      "description": "蒙格說過：如果一個人真的找到聖杯，怎麼會叫你花 200 塊買他的秘密。",
+      "eps": [
+        "EP273"
+      ],
+      "first_ep": "EP273",
+      "id": "ep273-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "如果一個人真的找到聖杯，怎麼會叫你花 200 塊買他的秘密",
+      "notion_id": "434b9258820781059422f598aa489e97",
+      "type": "🧠心法"
+    },
+    {
+      "description": "他分享自己的停損點：連續幾季一兩年打不贏大盤，就全部買大盤。",
+      "eps": [
+        "EP273"
+      ],
+      "first_ep": "EP273",
+      "id": "ep273-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "連續幾季一兩年打不贏大盤，就全部買大盤",
+      "notion_id": "434b92588207819d9327d78571f606a9",
+      "type": "🧠心法"
     }
   ]
 }
