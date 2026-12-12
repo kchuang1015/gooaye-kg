@@ -18946,9 +18946,9 @@
     "last_update": "2026-12-12",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP271 分析報告",
+    "source": "EP1-EP272 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2578,
+    "total_entities": 2588,
     "total_relations": 911
   },
   "nodes": [
@@ -51548,6 +51548,130 @@
       "name": "就算 Burry 攤牌滿手空單，他也不會撤掉自己的多單部位",
       "notion_id": "434b9258820781d8b838fb27e17175c2",
       "type": "🧠心法"
+    },
+    {
+      "description": "散戶是一盤散沙，不要相信散戶可以大團結把機構幹在牆上。",
+      "eps": [
+        "EP272"
+      ],
+      "first_ep": "EP272",
+      "id": "ep272-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "散戶是一盤散沙，不要相信散戶可以大團結把機構幹在牆上",
+      "notion_id": "434b9258820781cdb06fffad476841cc",
+      "type": "🧠心法"
+    },
+    {
+      "description": "小鬼股噴上來不是基本面改變，完全是資金面的遊戲。",
+      "eps": [
+        "EP272"
+      ],
+      "first_ep": "EP272",
+      "id": "ep272-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "小鬼股噴上來不是基本面改變，完全是資金面的遊戲",
+      "notion_id": "434b9258820781e083f5d40f4fa96713",
+      "type": "🧠心法"
+    },
+    {
+      "description": "最大的虧損往往來自聽朋友的牌，忘記自己該有的警覺。",
+      "eps": [
+        "EP272"
+      ],
+      "first_ep": "EP272",
+      "id": "ep272-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "最大的虧損往往來自聽朋友的牌，忘記自己該有的警覺",
+      "notion_id": "434b9258820781cebcedf35b2d967eaa",
+      "type": "🧠心法"
+    },
+    {
+      "description": "大家都會看的指標（KD、RSI、MACD）基本上就已經沒有用了。",
+      "eps": [
+        "EP272"
+      ],
+      "first_ep": "EP272",
+      "id": "ep272-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "大家都會看的指標（KD、RSI、MACD）基本上就已經沒有用了",
+      "notion_id": "434b92588207816584aad83b0dd567fb",
+      "type": "🧠心法"
+    },
+    {
+      "description": "就算指標本來有用，拿出來賣的那一瞬間就沒有用了。",
+      "eps": [
+        "EP272"
+      ],
+      "first_ep": "EP272",
+      "id": "ep272-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "就算指標本來有用，拿出來賣的那一瞬間就沒有用了",
+      "notion_id": "434b92588207815181aff3802cc0f8d2",
+      "type": "🧠心法"
+    },
+    {
+      "description": "他認為渣男是同時騙兩個人的感情，不是無縫接軌。",
+      "eps": [
+        "EP272"
+      ],
+      "first_ep": "EP272",
+      "id": "ep272-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "渣男是同時騙兩個人的感情，不是無縫接軌",
+      "notion_id": "434b925882078124b5dadcee8189c13d",
+      "type": "🧠心法"
+    },
+    {
+      "code": "GME",
+      "description": "主持人說自己在 GME 之亂時買進，現在「那倒下都還放著，我就是幾股放在那邊做紀念」，這是明確的當前多頭曝險（explicit_current_long → 做多）。不確定性邊界：他明說自己沒有在炒這類股票、只是幾股做紀念，沒有揭露成本、比重與加碼計畫，不能讀成看好 GME 或建議買進。",
+      "eps": [
+        "EP272"
+      ],
+      "first_ep": "EP272",
+      "id": "ep272-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "GameStop（迷因股紀念持股）",
+      "notion_id": "434b9258820781d1981ff75cf379673d",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "HKD",
+      "description": "主持人說「那HKD呢也有買了一股」，把 HKD 當作收集標的，這是明確的當前多頭曝險（explicit_current_long → 做多）。不確定性邊界：只有一股、屬於收藏心態，他同時說 HKD 是炒作與炒仙股案例、後來回到原點，不能讀成看好或建議買進。",
+      "eps": [
+        "EP272"
+      ],
+      "first_ep": "EP272",
+      "id": "ep272-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "AMTD Digital 尚乘數科（收藏持股）",
+      "notion_id": "434b9258820781078d0cf9cf2c85e3a9",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "WOLF",
+      "description": "主持人在碳化矽基板段落說「一般我們在看碳化矽的基板的時候，就是直接看Wolfspeed」，稱其處於類似壟斷地位，並說這方面題材「應該可以持續去觀察」，屬於明確的研究觀察立場（explicit_watchlist_or_research → 觀望）。不確定性邊界：他同時說 Wolfspeed 是本夢比股票、估值偏高、投資難度高，沒有說自己持有或要買，不能讀成做多建議。",
+      "eps": [
+        "EP272"
+      ],
+      "first_ep": "EP272",
+      "id": "ep272-holding-3",
+      "importance": "⭐⭐⭐⭐",
+      "name": "Wolfspeed（碳化矽基板龍頭）",
+      "notion_id": "434b9258820781f0b73cf236d7f208fc",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "0700.HK",
+      "description": "主持人拆解騰訊 Q2 時說「我可能看好騰訊的一些業務」、「我相信這邊可能是騰訊的一個谷底了」，但隨即說「那我會在規劃部位丟進去港股裡面嗎？我不敢了」，基本面看好但明確拒絕港股部位，屬於有持續追蹤的平衡立場（balanced_stance_with_active_tracking → 觀望）。不確定性邊界：他明說中國政策風險難以判斷、不敢把部位丟進港股，不能讀成做多或建議買進。",
+      "eps": [
+        "EP272"
+      ],
+      "first_ep": "EP272",
+      "id": "ep272-holding-4",
+      "importance": "⭐⭐⭐⭐",
+      "name": "騰訊（中國科技巨頭）",
+      "notion_id": "434b9258820781e58ff7c90859909d08",
+      "type": "🏢公司/標的"
     }
   ]
 }
