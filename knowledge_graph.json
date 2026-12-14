@@ -18941,14 +18941,14 @@
   "metadata": {
     "apply_authorized": false,
     "created": "2026-02-24",
-    "lastUpdated": "2026-12-13",
+    "lastUpdated": "2026-12-14",
     "last_repair": "2026-02-28",
-    "last_update": "2026-12-13",
+    "last_update": "2026-12-14",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP276 分析報告",
+    "source": "EP1-EP277 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2616,
+    "total_entities": 2622,
     "total_relations": 911
   },
   "nodes": [
@@ -52014,6 +52014,78 @@
       "importance": "⭐⭐⭐",
       "name": "重壓單一標的遇到政府利空，可能一次就被抬出場",
       "notion_id": "435b9258820781649d9dfcb6f96ee349",
+      "type": "🧠心法"
+    },
+    {
+      "description": "若2020年就開空會被軋兩年，時間點比方向更重要。",
+      "eps": [
+        "EP277"
+      ],
+      "first_ep": "EP277",
+      "id": "ep277-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "時間點比方向更重要，錯的時間做對的事一樣會賠錢",
+      "notion_id": "436b9258820781d8828effbc90248604",
+      "type": "🧠心法"
+    },
+    {
+      "description": "指數有均值回歸特性，很差的年後面常是不錯的年。",
+      "eps": [
+        "EP277"
+      ],
+      "first_ep": "EP277",
+      "id": "ep277-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "指數有均值回歸特性，很差的年後面常是不錯的年",
+      "notion_id": "436b9258820781e48b3ccbf43dacf3e6",
+      "type": "🧠心法"
+    },
+    {
+      "description": "不要在行情不好時放棄配置。",
+      "eps": [
+        "EP277"
+      ],
+      "first_ep": "EP277",
+      "id": "ep277-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "行情不好時更不該放棄配置，崩盤往往伴隨滿地壞消息",
+      "notion_id": "436b925882078169aa86d009699d71b0",
+      "type": "🧠心法"
+    },
+    {
+      "description": "小型鬼谷要小壓、當樂透玩，中壓保證出事情。",
+      "eps": [
+        "EP277"
+      ],
+      "first_ep": "EP277",
+      "id": "ep277-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "小型鬼谷只能小壓當樂透玩，中壓保證會出事情",
+      "notion_id": "436b9258820781f6972dfec103d85326",
+      "type": "🧠心法"
+    },
+    {
+      "description": "停損決心是受過重傷後練出來的肌肉記憶。",
+      "eps": [
+        "EP277"
+      ],
+      "first_ep": "EP277",
+      "id": "ep277-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "停損決心是受過重傷後練出來的肌肉記憶",
+      "notion_id": "436b92588207812e8d89d5d72b1e5a33",
+      "type": "🧠心法"
+    },
+    {
+      "description": "坦白承認今年操作不好，反而獲得更多肯定。",
+      "eps": [
+        "EP277"
+      ],
+      "first_ep": "EP277",
+      "id": "ep277-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "坦白承認今年操作不好，反而獲得更多肯定",
+      "notion_id": "436b9258820781c2a368eb2a25870317",
       "type": "🧠心法"
     }
   ]
