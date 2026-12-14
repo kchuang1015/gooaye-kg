@@ -18946,9 +18946,9 @@
     "last_update": "2026-12-14",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP277 分析報告",
+    "source": "EP1-EP278 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2622,
+    "total_entities": 2636,
     "total_relations": 911
   },
   "nodes": [
@@ -52087,6 +52087,182 @@
       "name": "坦白承認今年操作不好，反而獲得更多肯定",
       "notion_id": "436b9258820781c2a368eb2a25870317",
       "type": "🧠心法"
+    },
+    {
+      "description": "高估值公司容錯率極低，只要miss guidance或衰退就會被市場屌殺。",
+      "eps": [
+        "EP278"
+      ],
+      "first_ep": "EP278",
+      "id": "ep278-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "估值越高容錯率越低，miss guidance 就會被市場屌殺",
+      "notion_id": "436b92588207819083f6c9b28a5297e8",
+      "type": "🧠心法"
+    },
+    {
+      "description": "VR/AR與衛星成長性漂亮但量少，主持人只當次題材、資金配置小一點。",
+      "eps": [
+        "EP278"
+      ],
+      "first_ep": "EP278",
+      "id": "ep278-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "成長性漂亮但量少的題材只當次題材，資金配置要小一點",
+      "notion_id": "436b92588207810c8ba7f97b4dc4bd7d",
+      "type": "🧠心法"
+    },
+    {
+      "description": "對年輕人和高中生最重要的建議是存錢，存錢被嚴重低估。",
+      "eps": [
+        "EP278"
+      ],
+      "first_ep": "EP278",
+      "id": "ep278-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "存錢被嚴重低估，本金累積是投資的第一步",
+      "notion_id": "436b925882078163b787fe773bd64e87",
+      "type": "🧠心法"
+    },
+    {
+      "description": "主持人認為算命仙與股票分析師只一線之隔，多數話都不說死。",
+      "eps": [
+        "EP278"
+      ],
+      "first_ep": "EP278",
+      "id": "ep278-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "算命仙與股票分析師一線之隔，不說死的預測沒有價值",
+      "notion_id": "436b9258820781569e4cdb2ed66f7547",
+      "type": "🧠心法"
+    },
+    {
+      "description": "環境重要，但要跟聰明、打不死的人混在一起，而非硬擠進差距太大的圈子。",
+      "eps": [
+        "EP278"
+      ],
+      "first_ep": "EP278",
+      "id": "ep278-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "環境重要，但要跟聰明且打不死的人混在一起",
+      "notion_id": "436b92588207818280fee728b51d0555",
+      "type": "🧠心法"
+    },
+    {
+      "description": "很多人拿安卓整體去對比iOS，是拿各家特長打一家，比較偏誤。",
+      "eps": [
+        "EP278"
+      ],
+      "first_ep": "EP278",
+      "id": "ep278-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "拿安卓整體去對比 iOS 是比較偏誤",
+      "notion_id": "436b92588207814cadeccad7e4a1dbdb",
+      "type": "🧠心法"
+    },
+    {
+      "code": "GSAT",
+      "description": "主持人說 GlobalStar 的高點出現之後，後面再進攻不會像之前這麼凌厲，因為蘋果一定會扶 second source（One Web／Starlink），屬於明確的看空動能表態（explicit_bearish_stance → 做空）。不確定性邊界：他沒有說會跌到哪裡，也強調衛星長期用量變大、零組件受惠，這是對 GSat 股價再攻的保留，不是放空建議或目標價。",
+      "eps": [
+        "EP278"
+      ],
+      "first_ep": "EP278",
+      "id": "ep278-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "GlobalStar（衛星救援供應商）",
+      "notion_id": "436b925882078126a69dc0ba7cbef92a",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "3406.TW",
+      "description": "主持人說華為退出鏡頭軍備競賽後，二線廠玉晶光有機會上來，並形成強大的 second source，屬於明確的看多表態（explicit_bullish_stance → 做多）。不確定性邊界：他同時說大立光狀況還是比較好、玉晶光會被蘋果用來殺價，這是對玉晶光地位的看多，不是保證上漲或建議買進。",
+      "eps": [
+        "EP278"
+      ],
+      "first_ep": "EP278",
+      "id": "ep278-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "玉晶光（蘋果鏡頭 second source）",
+      "notion_id": "436b9258820781a1ad29faddaa92cbf6",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "3008.TW",
+      "description": "主持人明確說大立光很難回到前面那種很光輝的時候，因為蘋果會扶植玉晶光當 second source 來收斂價格，屬於明確的看空表態（explicit_bearish_stance → 做空）。不確定性邊界：他仍說大立光東西比較先進、毛利漂亮，這是對股價光輝歲月的保留，不是放空建議或目標價。",
+      "eps": [
+        "EP278"
+      ],
+      "first_ep": "EP278",
+      "id": "ep278-holding-3",
+      "importance": "⭐⭐⭐⭐",
+      "name": "大立光（蘋果鏡頭供應商）",
+      "notion_id": "436b9258820781d08098d593d369b381",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "2367.TW",
+      "description": "主持人點名耀華（2367）與華通（2313）在做衛星 PCB／載板，並說「在PCB上面,我相信是會獲利啦」，屬於明確的看多表態（explicit_bullish_stance → 做多）。不確定性邊界：他講的是蘋果採用後衛星板變成標配的產業邏輯，沒有揭露自己的持股、成本或建議買進，不能讀成個股買進建議。",
+      "eps": [
+        "EP278"
+      ],
+      "first_ep": "EP278",
+      "id": "ep278-holding-4",
+      "importance": "⭐⭐⭐⭐",
+      "name": "耀華（衛星 PCB）",
+      "notion_id": "436b92588207815f8192f3ce719af50a",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "2313.TW",
+      "description": "主持人點名華通（2313）與耀華（2367）在做衛星 PCB／載板，並說「在PCB上面,我相信是會獲利啦」，屬於明確的看多表態（explicit_bullish_stance → 做多）。不確定性邊界：他講的是蘋果採用後衛星板變成標配的產業邏輯，沒有揭露自己的持股、成本或建議買進，不能讀成個股買進建議。",
+      "eps": [
+        "EP278"
+      ],
+      "first_ep": "EP278",
+      "id": "ep278-holding-5",
+      "importance": "⭐⭐⭐⭐",
+      "name": "華通（衛星 PCB）",
+      "notion_id": "436b9258820781f4a100eb614f9bc1bd",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "TSLA",
+      "description": "主持人說特斯拉以後可能還是很好，但有競爭者出來，所以估值就是沒有辦法給到那樣、會給你一半的估值，屬於明確的估值看空表態（explicit_bearish_stance → 做空）。不確定性邊界：他強調公司還是好、還有成長，只是估值壓縮；這是他看過尖牙股殺估值後的判斷，不是放空建議或目標價。",
+      "eps": [
+        "EP278"
+      ],
+      "first_ep": "EP278",
+      "id": "ep278-holding-6",
+      "importance": "⭐⭐⭐⭐",
+      "name": "特斯拉 Tesla（尖牙股估值）",
+      "notion_id": "436b9258820781408b06c0e020eeea4a",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "NVDA",
+      "description": "主持人在談尖牙股殺估值時把「特斯拉、老黃（輝達）」並列，並說尖牙股斷掉的這兩支回到前面的高點機率偏小，屬於明確的看空表態（explicit_bearish_stance → 做空）。不確定性邊界：這是對回到前高的機率判斷，不是說股價會跌到哪裡；他也說不回去前高不代表是垃圾公司，沒有放空部位揭露。",
+      "eps": [
+        "EP278"
+      ],
+      "first_ep": "EP278",
+      "id": "ep278-holding-7",
+      "importance": "⭐⭐⭐⭐",
+      "name": "輝達 NVIDIA（老黃，尖牙股估值）",
+      "notion_id": "436b92588207812f873edbe59789dc4e",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "VT",
+      "description": "聽眾問 VT 與 VTI 怎麼選，主持人明確說「我就是買VT」，屬於他自己的當前部位選擇（explicit_current_long → 做多）。不確定性邊界：他沒有揭露比重、成本或加碼計畫，也說這是個人選擇、要看對美國市場的信仰，不能讀成全體讀者的買進建議。",
+      "eps": [
+        "EP278"
+      ],
+      "first_ep": "EP278",
+      "id": "ep278-holding-8",
+      "importance": "⭐⭐⭐⭐",
+      "name": "VT（全球市場 ETF）",
+      "notion_id": "436b92588207814ea79dda7e479f6f8b",
+      "type": "🏢公司/標的"
     }
   ]
 }
