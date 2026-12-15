@@ -18941,14 +18941,14 @@
   "metadata": {
     "apply_authorized": false,
     "created": "2026-02-24",
-    "lastUpdated": "2026-12-14",
+    "lastUpdated": "2026-12-15",
     "last_repair": "2026-02-28",
-    "last_update": "2026-12-14",
+    "last_update": "2026-12-15",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP279 分析報告",
+    "source": "EP1-EP280 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2645,
+    "total_entities": 2654,
     "total_relations": 911
   },
   "nodes": [
@@ -41624,10 +41624,11 @@
     },
     {
       "code": "NVDA",
-      "description": "主持人明確說輝達是他的一個重大持股，而且已經買第五年，屬於明確的當前多頭曝險（explicit_current_long → 做多）。不確定性邊界：他說股價已經快要崩回成本、這波回檔很大，並沒有說會加碼或建議買進，不能讀成買進建議。",
+      "description": "主持人在比較 AIB／AIC 與上游時明確說「長期來看，輝達它是站在一個利多面」，屬於對輝達的明確看多表態（explicit_bullish_stance → 做多）。不確定性邊界：這是產業結構與毛利談話中的長期觀點，他沒有揭露任何輝達部位、成本或目標價，也不是買進建議。",
       "eps": [
         "EP177",
-        "EP276"
+        "EP276",
+        "EP280"
       ],
       "first_ep": "EP177",
       "id": "ep177-holding-1",
@@ -52374,6 +52375,117 @@
       "importance": "⭐⭐⭐⭐",
       "name": "特斯拉 Tesla",
       "notion_id": "436b925882078119b8b4d3dea6deeccc",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "市場報酬是一個定值，輸家的錢分到贏家手上。",
+      "eps": [
+        "EP280"
+      ],
+      "first_ep": "EP280",
+      "id": "ep280-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "市場報酬是一個定值，輸家的錢分到贏家手上",
+      "notion_id": "437b9258820781aeaff3d9c8ec639a6f",
+      "type": "🧠心法"
+    },
+    {
+      "description": "毛利數字代表可取代性，毛利越高代表可取代性越低。",
+      "eps": [
+        "EP280"
+      ],
+      "first_ep": "EP280",
+      "id": "ep280-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "毛利數字代表可取代性，毛利越高可取代性越低",
+      "notion_id": "437b9258820781fd9beae4bf096c9291",
+      "type": "🧠心法"
+    },
+    {
+      "description": "現在經濟狀況明顯不好，已進入衰退期。",
+      "eps": [
+        "EP280"
+      ],
+      "first_ep": "EP280",
+      "id": "ep280-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "經濟已進入衰退期，市場預期明年第二季打底",
+      "notion_id": "437b92588207810aaf70db7822d36c8d",
+      "type": "🧠心法"
+    },
+    {
+      "description": "避險部位是一個成本，沒崩掉保費就丟到水裡。",
+      "eps": [
+        "EP280"
+      ],
+      "first_ep": "EP280",
+      "id": "ep280-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "避險部位是成本，沒崩掉保費就丟到水裡",
+      "notion_id": "437b9258820781e4b7f2dc9c3d7e4ff9",
+      "type": "🧠心法"
+    },
+    {
+      "description": "加減碼最基本原則：進入加碼後第一個部位不要再讓他賠錢。",
+      "eps": [
+        "EP280"
+      ],
+      "first_ep": "EP280",
+      "id": "ep280-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "加碼後第一個部位不要再讓他賠錢",
+      "notion_id": "437b9258820781d48f02d8f3a76fb888",
+      "type": "🧠心法"
+    },
+    {
+      "description": "找不到興趣當工作時，先找錢多的東西，錢會開啟可能性。",
+      "eps": [
+        "EP280"
+      ],
+      "first_ep": "EP280",
+      "id": "ep280-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "找不到興趣當工作時，先找錢多的東西",
+      "notion_id": "437b9258820781e0b7a3d53980d4fafd",
+      "type": "🧠心法"
+    },
+    {
+      "code": "2357.TW/2377.TW/2376.TW",
+      "description": "主持人在同一段產業分析中明確說「AIB跟AIC呢，我覺得它是站在一個比較偏利空的層面上啦」，並在別列點名華碩、微星、技嘉是台灣的 AMG 板卡廠、說他不覺得它們會直接受惠 EVGA 退出（explicit_bearish_stance → 做空）。不確定性邊界：這是對板卡業務的產業看法，不是放空建議；他也說過長期可能受惠，沒有揭露任何個股部位、成本或目標價。",
+      "eps": [
+        "EP280"
+      ],
+      "first_ep": "EP280",
+      "id": "ep280-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "AIB／AIC 顯示卡板卡廠（華碩、微星、技嘉）",
+      "notion_id": "437b9258820781c4a15ade324e745c20",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "006208.TW",
+      "description": "主持人在回答定期定額 ETF 選擇時明確說「6208比0050好」，後面又說兩者追蹤同一指數、6208 費用顯著較低、溢價長期攤下來差距不大，屬於對 6208 的明確看多表態（explicit_bullish_stance → 做多）。不確定性邊界：這是 ETF 工具比較與費用觀點，他沒有揭露自己的 6208 部位、成本或目標價，也不是個人買進建議。",
+      "eps": [
+        "EP280"
+      ],
+      "first_ep": "EP280",
+      "id": "ep280-holding-3",
+      "importance": "⭐⭐⭐⭐",
+      "name": "富邦台50（006208，俗稱 6208）",
+      "notion_id": "437b92588207816a9cbbce0201a9fe7f",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "3533.TW",
+      "description": "主持人在示範加碼方法時點名嘉澤（前兩列：我覺得來說像是嘉澤／3533這種）是「長多標的」，並說這種長多股票在盤整時他會把第二批資金丟進去，屬於對嘉澤的明確看多表態（explicit_bullish_stance → 做多）。不確定性邊界：這是加碼方法教學中的舉例，他沒有揭露嘉澤部位、成本或目標價，也不是買進建議。",
+      "eps": [
+        "EP280"
+      ],
+      "first_ep": "EP280",
+      "id": "ep280-holding-4",
+      "importance": "⭐⭐⭐⭐",
+      "name": "嘉澤端子（3533）",
+      "notion_id": "437b92588207816aa09be6107a44a5e0",
       "type": "🏢公司/標的"
     }
   ]
