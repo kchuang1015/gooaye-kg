@@ -18941,14 +18941,14 @@
   "metadata": {
     "apply_authorized": false,
     "created": "2026-02-24",
-    "lastUpdated": "2026-12-15",
+    "lastUpdated": "2026-12-16",
     "last_repair": "2026-02-28",
-    "last_update": "2026-12-15",
+    "last_update": "2026-12-16",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP281 分析報告",
+    "source": "EP1-EP282 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2661,
+    "total_entities": 2667,
     "total_relations": 911
   },
   "nodes": [
@@ -52572,6 +52572,78 @@
       "name": "ARK Genomic Revolution ETF（ARKG）",
       "notion_id": "437b92588207818a88d6d1d270fc94ef",
       "type": "🏢公司/標的"
+    },
+    {
+      "description": "要看含息總報酬率，不是只看配息高低。",
+      "eps": [
+        "EP282"
+      ],
+      "first_ep": "EP282",
+      "id": "ep282-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "總報酬率才是重點，配息高低不是",
+      "notion_id": "438b925882078178ada2e23628bcbc2e",
+      "type": "🧠心法"
+    },
+    {
+      "description": "做好基礎分散後交給大數法則。",
+      "eps": [
+        "EP282"
+      ],
+      "first_ep": "EP282",
+      "id": "ep282-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "做好基礎分散，不要 all in",
+      "notion_id": "438b925882078117aaf9e38585fe078f",
+      "type": "🧠心法"
+    },
+    {
+      "description": "在科技業工作，資產應配置在相關性低的產業。",
+      "eps": [
+        "EP282"
+      ],
+      "first_ep": "EP282",
+      "id": "ep282-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "在科技業工作，資產要配在相關性低的產業",
+      "notion_id": "438b9258820781a3b991fb6581e1a18c",
+      "type": "🧠心法"
+    },
+    {
+      "description": "專注 bottom-up 個股分析比較踏實。",
+      "eps": [
+        "EP282"
+      ],
+      "first_ep": "EP282",
+      "id": "ep282-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "總經太難預期，專注 bottom-up 個股",
+      "notion_id": "438b9258820781bbbafae5f120cbc5b5",
+      "type": "🧠心法"
+    },
+    {
+      "description": "美國股市現在是政策市，莊家喊什麼市場就怎麼做。",
+      "eps": [
+        "EP282"
+      ],
+      "first_ep": "EP282",
+      "id": "ep282-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "美國股市是政策市，莊家喊什麼市場就怎麼做",
+      "notion_id": "438b92588207811eaaf2e0fcfa086799",
+      "type": "🧠心法"
+    },
+    {
+      "description": "要知道自己的特長在哪裡，往那邊鑽研。",
+      "eps": [
+        "EP282"
+      ],
+      "first_ep": "EP282",
+      "id": "ep282-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "要知道自己的特長，往那邊鑽研",
+      "notion_id": "438b9258820781c8a4bee460c378ee1e",
+      "type": "🧠心法"
     }
   ]
 }
