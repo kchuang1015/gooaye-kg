@@ -18946,9 +18946,9 @@
     "last_update": "2026-12-16",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP283 分析報告",
+    "source": "EP1-EP284 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2675,
+    "total_entities": 2685,
     "total_relations": 911
   },
   "nodes": [
@@ -52741,6 +52741,130 @@
       "importance": "⭐⭐⭐⭐",
       "name": "美國債券 ETF（BND／TLT）",
       "notion_id": "438b925882078182874bdafd32abe508",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "今年很多東西跌回十年均價以下，是財富重分配的時間點。",
+      "eps": [
+        "EP284"
+      ],
+      "first_ep": "EP284",
+      "id": "ep284-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "財富重分配的時間點：很多東西跌回十年均價以下",
+      "notion_id": "438b925882078181bca0c70944a8d5dd",
+      "type": "🧠心法"
+    },
+    {
+      "description": "長線投資逢低買不叫凹單。",
+      "eps": [
+        "EP284"
+      ],
+      "first_ep": "EP284",
+      "id": "ep284-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "長線逢低買不叫凹單",
+      "notion_id": "438b925882078124aa78e0058482a830",
+      "type": "🧠心法"
+    },
+    {
+      "description": "機器人已預約未來十年的一個新題材。",
+      "eps": [
+        "EP284"
+      ],
+      "first_ep": "EP284",
+      "id": "ep284-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "機器人已預約未來十年的一個新題材",
+      "notion_id": "438b925882078100a100ef7c11e3be08",
+      "type": "🧠心法"
+    },
+    {
+      "description": "記憶體落底時間會比原估的 2023 Q4 大幅提前。",
+      "eps": [
+        "EP284"
+      ],
+      "first_ep": "EP284",
+      "id": "ep284-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "記憶體落底會比原估的 2023 Q4 大幅提前",
+      "notion_id": "438b9258820781b19ce9eb2f71b4a9d2",
+      "type": "🧠心法"
+    },
+    {
+      "description": "慾望高低直接決定是否財富自由。",
+      "eps": [
+        "EP284"
+      ],
+      "first_ep": "EP284",
+      "id": "ep284-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "慾望高低直接決定是否財富自由",
+      "notion_id": "438b9258820781428846d76f155fd9db",
+      "type": "🧠心法"
+    },
+    {
+      "description": "會問別人要不要買賣的人應該退出股市。",
+      "eps": [
+        "EP284"
+      ],
+      "first_ep": "EP284",
+      "id": "ep284-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "會問別人要不要買賣的人應該退出股市",
+      "notion_id": "438b9258820781c18ae0f205a8b48b37",
+      "type": "🧠心法"
+    },
+    {
+      "code": "MU",
+      "description": "主持人明確說觀察要點還是放在美光上面、已多次把美光當 reference point，這是主動追蹤的研究觀察立場（explicit_watchlist_or_research → 觀望）。不確定性邊界：美光是景氣與消費電子的參考指標，不是買進建議；他沒有揭露美光部位、成本或目標價。",
+      "eps": [
+        "EP284"
+      ],
+      "first_ep": "EP284",
+      "id": "ep284-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "美光 Micron",
+      "notion_id": "438b9258820781db8fc8f05879110d35",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "CASH-EQUITY",
+      "description": "主持人說這一波進去抄底、現股部分抄了 3T、今年打 3T 且都套住，這是直接揭露的現行現股多單部位（explicit_current_long → 做多）。不確定性邊界：他只說現股抄底且套住，沒有點名個股、股數、成本或停損；「3T」是節目中的口語金額，解讀需保留。",
+      "eps": [
+        "EP284"
+      ],
+      "first_ep": "EP284",
+      "id": "ep284-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "現股（抄底部位，未具名）",
+      "notion_id": "438b9258820781c4a9b9ce31a46af289",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "TSLA/NVDA",
+      "description": "聽眾問最大持股是否還是 TSLA 跟 NVIDIA，主持人回答「這兩次還是我的主力持股沒錯」，並說美股是進多單、今年損益回吐約 38–39%，這是直接揭露的現行主力多單部位（explicit_current_long → 做多）。不確定性邊界：他只確認兩檔仍是主力持股與約當回吐幅度，沒有揭露股數、成本或加減碼計畫；這是他的部位，不是給讀者的建議。",
+      "eps": [
+        "EP284"
+      ],
+      "first_ep": "EP284",
+      "id": "ep284-holding-3",
+      "importance": "⭐⭐⭐⭐",
+      "name": "特斯拉與輝達（主力持股）",
+      "notion_id": "438b9258820781ab82b0dc727005b2f2",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "BND/TLT",
+      "description": "主持人延續上一集說機會會出現在債券上面、債券還蠻有空間，並回答聽眾的債券部位問題，這是對債券資產的明確看多表態（explicit_bullish_stance → 做多）。不確定性邊界：這是資產類別與利率預期的評論，不是買進建議；他提到借貸買債、債券 ETF 衍生品與利率期貨等槓桿方法但明說不推薦，也沒有揭露自己的債券部位、成本或目標價。",
+      "eps": [
+        "EP284"
+      ],
+      "first_ep": "EP284",
+      "id": "ep284-holding-4",
+      "importance": "⭐⭐⭐⭐",
+      "name": "美國債券（BND／TLT 觀點延續）",
+      "notion_id": "438b92588207817dace1c5376609bead",
       "type": "🏢公司/標的"
     }
   ]
