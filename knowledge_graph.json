@@ -18946,9 +18946,9 @@
     "last_update": "2026-12-16",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP284 分析報告",
+    "source": "EP1-EP285 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2685,
+    "total_entities": 2694,
     "total_relations": 911
   },
   "nodes": [
@@ -52865,6 +52865,117 @@
       "importance": "⭐⭐⭐⭐",
       "name": "美國債券（BND／TLT 觀點延續）",
       "notion_id": "438b92588207817dace1c5376609bead",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "凹單成功其實是一種僥倖。",
+      "eps": [
+        "EP285"
+      ],
+      "first_ep": "EP285",
+      "id": "ep285-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "凹單成功是僥倖，維持機率操作才可控",
+      "notion_id": "438b9258820781caad44d708276a9a89",
+      "type": "🧠心法"
+    },
+    {
+      "description": "配息若沒花掉應再投入以享複利。",
+      "eps": [
+        "EP285"
+      ],
+      "first_ep": "EP285",
+      "id": "ep285-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "配息沒有花掉就再投入，讓複利滾起來",
+      "notion_id": "438b92588207815d82a0cd1e8ff2a118",
+      "type": "🧠心法"
+    },
+    {
+      "description": "每次大股災常殺回十年均線。",
+      "eps": [
+        "EP285"
+      ],
+      "first_ep": "EP285",
+      "id": "ep285-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "大股災常殺回十年均線：信仰值決定能不能撐住",
+      "notion_id": "438b925882078116ade2e34d974271be",
+      "type": "🧠心法"
+    },
+    {
+      "description": "不要想抓絕對低點，差不多就可以佈局。",
+      "eps": [
+        "EP285"
+      ],
+      "first_ep": "EP285",
+      "id": "ep285-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "不要想抓絕對低點，差不多就可以佈局",
+      "notion_id": "438b92588207818aa15dd0660bb3a991",
+      "type": "🧠心法"
+    },
+    {
+      "description": "投資沒有無腦這回事。",
+      "eps": [
+        "EP285"
+      ],
+      "first_ep": "EP285",
+      "id": "ep285-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "投資沒有無腦這回事：連債券都可能翻臉",
+      "notion_id": "438b9258820781f48355ef37b0bfe406",
+      "type": "🧠心法"
+    },
+    {
+      "description": "相較投資朋友生意，股票市場其實最保守。",
+      "eps": [
+        "EP285"
+      ],
+      "first_ep": "EP285",
+      "id": "ep285-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "股票市場其實是最保守的選擇",
+      "notion_id": "438b925882078112b53fd629326602e3",
+      "type": "🧠心法"
+    },
+    {
+      "code": "TSM/TSLA",
+      "description": "主持人談特斯拉 AI as a Service 時說這會增加自己持股的信心，並以「不管是台積電還是特斯拉」帶出兩檔都在自己的持股裡；這是直接揭露的現行多單部位（explicit_current_long → 做多）。不確定性邊界：他只說持股信心與長期看法，沒有揭露股數、成本、權重或加減碼計畫；這是他的部位，不是給讀者的建議。",
+      "eps": [
+        "EP285"
+      ],
+      "first_ep": "EP285",
+      "id": "ep285-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "台積電與特斯拉（主持人持股）",
+      "notion_id": "438b9258820781739edef8441d00b77e",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "SEMICONDUCTORS",
+      "description": "主持人說今年最慘的地方是債、半導體也是重災區，接著說「因為我他媽的持股都是半導體」，並認為半導體可能是之後反彈最兇的地方；這是直接揭露的現行半導體多單部位與明確看多表態（explicit_current_long → 做多）。不確定性邊界：這是產業層級的持股描述，沒有點名個股、股數、成本或停損；「都是半導體」是節目中的口語強調，解讀需保留。",
+      "eps": [
+        "EP285"
+      ],
+      "first_ep": "EP285",
+      "id": "ep285-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "半導體（主持人現行持股）",
+      "notion_id": "438b92588207811d8df1fc88c68463e2",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "BND/TLT",
+      "description": "主持人說自己沒有在買房子、把錢放在股票市場，接著說「現在看到債嘛，就放了一些進去債」，並在前面說債是機會、債可以看；這是直接揭露的現行債券多單部位與明確看多表態（explicit_current_long → 做多）。不確定性邊界：他只說放了一些進去債，沒有揭露標的、金額、成本或存續期間；債是資產類別，不是單一證券，也不是買進建議。",
+      "eps": [
+        "EP285"
+      ],
+      "first_ep": "EP285",
+      "id": "ep285-holding-3",
+      "importance": "⭐⭐⭐⭐",
+      "name": "債券（主持人現行部位）",
+      "notion_id": "438b9258820781acbfb2d5f73103b98e",
       "type": "🏢公司/標的"
     }
   ]
