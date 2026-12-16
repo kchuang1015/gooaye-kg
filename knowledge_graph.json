@@ -18946,9 +18946,9 @@
     "last_update": "2026-12-16",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP282 分析報告",
+    "source": "EP1-EP283 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2667,
+    "total_entities": 2675,
     "total_relations": 911
   },
   "nodes": [
@@ -52644,6 +52644,104 @@
       "name": "要知道自己的特長，往那邊鑽研",
       "notion_id": "438b9258820781c8a4bee460c378ee1e",
       "type": "🧠心法"
+    },
+    {
+      "description": "競爭永遠是無止境的。",
+      "eps": [
+        "EP283"
+      ],
+      "first_ep": "EP283",
+      "id": "ep283-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "競爭永遠是無止境的",
+      "notion_id": "438b9258820781da87efe01c5163f4da",
+      "type": "🧠心法"
+    },
+    {
+      "description": "作者認同運氣是最重要的事之一。",
+      "eps": [
+        "EP283"
+      ],
+      "first_ep": "EP283",
+      "id": "ep283-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "運氣是人生最重要的事之一",
+      "notion_id": "438b925882078165816eecbbb1b7ab62",
+      "type": "🧠心法"
+    },
+    {
+      "description": "Life's for the living，人生要生活。",
+      "eps": [
+        "EP283"
+      ],
+      "first_ep": "EP283",
+      "id": "ep283-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "Life's for the living，人生要生活",
+      "notion_id": "438b925882078190b510f36de3a064f7",
+      "type": "🧠心法"
+    },
+    {
+      "description": "Google 第一頁就找得到的分析已被 pricing 進市場。",
+      "eps": [
+        "EP283"
+      ],
+      "first_ep": "EP283",
+      "id": "ep283-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "Google 第一頁就找得到的分析已被定價",
+      "notion_id": "438b92588207819086abf82cd30d4a04",
+      "type": "🧠心法"
+    },
+    {
+      "description": "Long-Short 是今年的 MVP 策略。",
+      "eps": [
+        "EP283"
+      ],
+      "first_ep": "EP283",
+      "id": "ep283-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "Long-Short 是今年的 MVP 策略",
+      "notion_id": "438b92588207810f8e2dffa9fe31fdfd",
+      "type": "🧠心法"
+    },
+    {
+      "description": "最穩健的機會在債券。",
+      "eps": [
+        "EP283"
+      ],
+      "first_ep": "EP283",
+      "id": "ep283-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "最穩健的機會在債券",
+      "notion_id": "438b9258820781dd9ac1fbea3330e904",
+      "type": "🧠心法"
+    },
+    {
+      "code": "TX",
+      "description": "主持人明確說自己以買進近月台指期為主、按月轉倉，有時一部分放次月，近遠月併持但不持有超過半年；這是直接揭露的現行台指期多單部位（explicit_current_long → 做多）。不確定性邊界：這是他的期貨轉倉與流動性經驗，不是給讀者的下單建議，也沒有揭露口數、成本或目標點位。",
+      "eps": [
+        "EP283"
+      ],
+      "first_ep": "EP283",
+      "id": "ep283-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "台指期（近月／次月）",
+      "notion_id": "438b9258820781e69318f8ec3f0a7910",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "BND/TLT",
+      "description": "主持人在股債匯三殺後說市場最大且最穩健的機會在債券、最甜的東西會在債券這邊，並點名 BND、TLT 已跌回娘胎，屬於對債券資產的明確看多表態（explicit_bullish_stance → 做多）。不確定性邊界：這是資產類別與均值回歸的評論，不是買進建議；他也說美國國債、公司債對一般投資人較複雜，沒有揭露任何債券部位、成本或目標價。",
+      "eps": [
+        "EP283"
+      ],
+      "first_ep": "EP283",
+      "id": "ep283-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "美國債券 ETF（BND／TLT）",
+      "notion_id": "438b925882078182874bdafd32abe508",
+      "type": "🏢公司/標的"
     }
   ]
 }
