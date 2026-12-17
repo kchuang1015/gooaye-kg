@@ -18941,14 +18941,14 @@
   "metadata": {
     "apply_authorized": false,
     "created": "2026-02-24",
-    "lastUpdated": "2026-12-16",
+    "lastUpdated": "2026-12-17",
     "last_repair": "2026-02-28",
-    "last_update": "2026-12-16",
+    "last_update": "2026-12-17",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP285 分析報告",
+    "source": "EP1-EP286 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2694,
+    "total_entities": 2704,
     "total_relations": 911
   },
   "nodes": [
@@ -52976,6 +52976,130 @@
       "importance": "⭐⭐⭐⭐",
       "name": "債券（主持人現行部位）",
       "notion_id": "438b9258820781acbfb2d5f73103b98e",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "今年策略是反彈就空、壞消息也空。",
+      "eps": [
+        "EP286"
+      ],
+      "first_ep": "EP286",
+      "id": "ep286-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "今年是反彈就空、壞消息也空：市場不再提前反應",
+      "notion_id": "439b925882078177a5d0e5989ac81ca0",
+      "type": "🧠心法"
+    },
+    {
+      "description": "敢承擔極端風險的人今年賺最多。",
+      "eps": [
+        "EP286"
+      ],
+      "first_ep": "EP286",
+      "id": "ep286-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "敢承擔極端風險的人，今年賺最多",
+      "notion_id": "439b9258820781298745d8480c1dabed",
+      "type": "🧠心法"
+    },
+    {
+      "description": "期貨交易應只出金、不要一直入金。",
+      "eps": [
+        "EP286"
+      ],
+      "first_ep": "EP286",
+      "id": "ep286-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "期貨只出金不一直入金：保證金一直消失就是做錯了",
+      "notion_id": "439b9258820781b4bc95e52a84e13205",
+      "type": "🧠心法"
+    },
+    {
+      "description": "期貨交易必須有非常明確的停損。",
+      "eps": [
+        "EP286"
+      ],
+      "first_ep": "EP286",
+      "id": "ep286-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "期貨必須有明確停損，不要拿錢去補錢坑",
+      "notion_id": "439b9258820781ada62eeff459d75083",
+      "type": "🧠心法"
+    },
+    {
+      "description": "直投債券放到到期可穩賺約定利率。",
+      "eps": [
+        "EP286"
+      ],
+      "first_ep": "EP286",
+      "id": "ep286-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "直投債券放到到期，穩賺約定利率",
+      "notion_id": "439b9258820781f1ba15d91d5f2901fd",
+      "type": "🧠心法"
+    },
+    {
+      "description": "作者不相信大盤有所謂主力。",
+      "eps": [
+        "EP286"
+      ],
+      "first_ep": "EP286",
+      "id": "ep286-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "大盤沒有主力，個股才有",
+      "notion_id": "439b9258820781e8b6a3f651a2984e2d",
+      "type": "🧠心法"
+    },
+    {
+      "code": "INTC",
+      "description": "主持人說「我毛江一直以來都在唱衰Intel」，並提醒 Intel 股東要小心、預期 PC 段表現不好（Sapphire Rapids 已開始出貨、DCIA 可能不會太差是他自己補上的平衡觀察）。這是明確的看空表態（explicit_bearish_stance → 做空）。不確定性邊界：這是評論語氣上的長期看衰，沒有揭露任何放空部位、股數、成本或時間點；他同時點出潛在機會，解讀需保留兩面性。",
+      "eps": [
+        "EP286"
+      ],
+      "first_ep": "EP286",
+      "id": "ep286-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "英特爾（主持人長期唱衰）",
+      "notion_id": "439b9258820781438f8ceb62a8bcad13",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "US-EQUITIES",
+      "description": "主持人回答聽眾提問時直接說「我在美股的投資都是以純多單為主」，不會因為市場鬼故事去砍，套牢就給它套（2018 也套過 -50%）。這是直接揭露的現行美股多單部位（explicit_current_long → 做多）。不確定性邊界：這是市場層級的純多單描述，沒有揭露標的、權重、成本或加減碼時點；純多單不等於推薦買進。",
+      "eps": [
+        "EP286"
+      ],
+      "first_ep": "EP286",
+      "id": "ep286-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "美股（主持人純多單）",
+      "notion_id": "439b9258820781c69d9bce6c9815d134",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "TW-EQUITIES",
+      "description": "主持人說「我在台股的部分是有配多空的配置，多單跟空單都有」，若繼續破底會放大空單、空單有賺就持續加碼，邏輯跟多單一樣是看對就加碼。這是直接揭露的現行台股雙向部位（balanced_stance_with_active_tracking → 觀望）。不確定性邊界：多空並存代表沒有單一淨方向，他也沒有揭露個股、權重或比例；觀望只描述雙向配置，並非未判讀的填充值。",
+      "eps": [
+        "EP286"
+      ],
+      "first_ep": "EP286",
+      "id": "ep286-holding-3",
+      "importance": "⭐⭐⭐⭐",
+      "name": "台股（主持人多空雙向配置）",
+      "notion_id": "439b9258820781179254c8785945273a",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "SEMICONDUCTORS",
+      "description": "主持人說「特別我持股是以科技股半導體為主的」，並說這種持股在破底時就是要忍耐的痛苦。這是直接揭露的現行科技股／半導體多單部位（explicit_current_long → 做多）。不確定性邊界：這是產業層級的持股描述，沒有點名個股、股數、成本或停損；與同集美股純多單、台股多空配置互為補充，不重複認列個股。",
+      "eps": [
+        "EP286"
+      ],
+      "first_ep": "EP286",
+      "id": "ep286-holding-4",
+      "importance": "⭐⭐⭐⭐",
+      "name": "科技股／半導體（主持人主要持股）",
+      "notion_id": "439b92588207814383cddf08d14f16b4",
       "type": "🏢公司/標的"
     }
   ]
