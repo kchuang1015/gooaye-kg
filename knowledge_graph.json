@@ -18946,9 +18946,9 @@
     "last_update": "2026-12-17",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP287 分析報告",
+    "source": "EP1-EP288 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2712,
+    "total_entities": 2719,
     "total_relations": 911
   },
   "nodes": [
@@ -53198,6 +53198,91 @@
       "importance": "⭐⭐⭐⭐",
       "name": "台股（主持人現行多空配置部位）",
       "notion_id": "439b9258820781609fbcd67486c83a39",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "撐過去的關鍵是不擴張信用。",
+      "eps": [
+        "EP288"
+      ],
+      "first_ep": "EP288",
+      "id": "ep288-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "撐過去的關鍵是不擴張信用",
+      "notion_id": "439b92588207818a85afdc68f4306b85",
+      "type": "🧠心法"
+    },
+    {
+      "description": "不要用信貸房貸押注。",
+      "eps": [
+        "EP288"
+      ],
+      "first_ep": "EP288",
+      "id": "ep288-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "不要用信貸房貸押注：槓桿的誘惑要忍住",
+      "notion_id": "439b925882078149bdb7f4a0d83efda1",
+      "type": "🧠心法"
+    },
+    {
+      "description": "便宜還可以更便宜。",
+      "eps": [
+        "EP288"
+      ],
+      "first_ep": "EP288",
+      "id": "ep288-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "便宜還可以更便宜：不要因為便宜就重壓",
+      "notion_id": "439b9258820781d19609d5ce528c1d1f",
+      "type": "🧠心法"
+    },
+    {
+      "description": "撐過去後回頭看是超經典的戰役。",
+      "eps": [
+        "EP288"
+      ],
+      "first_ep": "EP288",
+      "id": "ep288-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "撐過去後回頭看是超經典的戰役",
+      "notion_id": "439b9258820781f1b59dc60b0ca06d8a",
+      "type": "🧠心法"
+    },
+    {
+      "description": "擇時要有 70% 勝率才贏過定期定額。",
+      "eps": [
+        "EP288"
+      ],
+      "first_ep": "EP288",
+      "id": "ep288-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "擇時要有 70% 勝率才贏過定期定額",
+      "notion_id": "439b925882078136a73bc577213ba81c",
+      "type": "🧠心法"
+    },
+    {
+      "description": "最重要是看總報酬率。",
+      "eps": [
+        "EP288"
+      ],
+      "first_ep": "EP288",
+      "id": "ep288-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "配息不該是投資重點：最重要是看總報酬率",
+      "notion_id": "439b92588207817081fcda438da3f834",
+      "type": "🧠心法"
+    },
+    {
+      "code": "BOND",
+      "description": "主持人直接揭露現行部位與操作：今年他跟大家說債券有機會，但 4% 對他來說太少，所以「我會去借錢,然後去買債券,所以我自己在場外開槓桿進去買」。這是對債券資產的直接現行多單部位（借錢放大、場外槓桿買進），不是單純的看好評論，故接受為做多。不確定性邊界：這是資產類別層級的槓桿多單揭露，沒有揭露標的、存續期間、權重或進出時點；同一段他也說自己不喜歡債券配置、偏好股現配，代表這是戰術性槓桿交易而非長期配置建議。",
+      "eps": [
+        "EP288"
+      ],
+      "first_ep": "EP288",
+      "id": "ep288-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "債券（場外槓桿買進）",
+      "notion_id": "439b9258820781cab22ddd89de26fbbe",
       "type": "🏢公司/標的"
     }
   ]
