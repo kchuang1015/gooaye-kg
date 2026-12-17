@@ -18946,9 +18946,9 @@
     "last_update": "2026-12-17",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP286 分析報告",
+    "source": "EP1-EP287 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2704,
+    "total_entities": 2712,
     "total_relations": 911
   },
   "nodes": [
@@ -53100,6 +53100,104 @@
       "importance": "⭐⭐⭐⭐",
       "name": "科技股／半導體（主持人主要持股）",
       "notion_id": "439b92588207814383cddf08d14f16b4",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "戲棚下站久了就是你的。",
+      "eps": [
+        "EP287"
+      ],
+      "first_ep": "EP287",
+      "id": "ep287-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "戲棚下站久了就是你的：策略要堅持，總有一天會輪到你",
+      "notion_id": "439b92588207817ea35ee3313564bd2f",
+      "type": "🧠心法"
+    },
+    {
+      "description": "大哥建議第一點：人多的地方千萬不要去。",
+      "eps": [
+        "EP287"
+      ],
+      "first_ep": "EP287",
+      "id": "ep287-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "人多的地方千萬不要去；真的要去，紀律一定要守好",
+      "notion_id": "439b9258820781998f04d3112694d887",
+      "type": "🧠心法"
+    },
+    {
+      "description": "破成本價、理由不見就要砍。",
+      "eps": [
+        "EP287"
+      ],
+      "first_ep": "EP287",
+      "id": "ep287-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "破成本價、理由不見就要砍",
+      "notion_id": "439b92588207816e8d22d147cc3e6b0b",
+      "type": "🧠心法"
+    },
+    {
+      "description": "慢慢來比較快。",
+      "eps": [
+        "EP287"
+      ],
+      "first_ep": "EP287",
+      "id": "ep287-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "慢慢來比較快：聚沙成塔，長期累積效果卓越",
+      "notion_id": "439b92588207814993f8c48407869580",
+      "type": "🧠心法"
+    },
+    {
+      "description": "現在建議買 index、不要 all in。",
+      "eps": [
+        "EP287"
+      ],
+      "first_ep": "EP287",
+      "id": "ep287-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "錢變多後不需要再喊打喊殺：以前 250% 槓桿，現在建議買 index、不要 all in",
+      "notion_id": "439b925882078130b609e634d7eb0e68",
+      "type": "🧠心法"
+    },
+    {
+      "description": "退休配置可用股三成、債四成、現金三成。",
+      "eps": [
+        "EP287"
+      ],
+      "first_ep": "EP287",
+      "id": "ep287-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "退休時槓桿要降到零：股三成、債四成、現金三成",
+      "notion_id": "439b92588207819596b9e351f1386fc8",
+      "type": "🧠心法"
+    },
+    {
+      "code": "US-EQUITY",
+      "description": "主持人開場自述「我的美股是大翻船,回吐非常的大,是純多單」，直接揭露自己目前的美股部位是純多單、且正在承受大幅回吐。這是明確的現行做多部位（explicit_current_long → 做多）。不確定性邊界：他只說純多單與回吐很大，沒有揭露持股明細、股數、成本、槓桿或是否已調整；這是部位方向的陳述，不是對後市的預測或加碼建議。",
+      "eps": [
+        "EP287"
+      ],
+      "first_ep": "EP287",
+      "id": "ep287-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "美股（主持人現行純多單部位）",
+      "notion_id": "439b9258820781d38ea2f79c3d2f32c3",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "TW-EQUITY",
+      "description": "同一段主持人說「台股這邊呢,多空配置竟然開始倒賺了,這個是很意外的事情」，直接揭露他在台股同時持有多單與空單的多空配置，且該配置由虧轉盈。這是現行雙向部位（balanced_stance_with_active_tracking → 觀望：此處的觀望代表多空並存、淨方向未揭露，不是沒有部位）。不確定性邊界：他沒有揭露多空各自的金額、標的、比例或淨曝險，也沒有說會維持或調整；「倒賺」是相對美股回吐的敘述。",
+      "eps": [
+        "EP287"
+      ],
+      "first_ep": "EP287",
+      "id": "ep287-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "台股（主持人現行多空配置部位）",
+      "notion_id": "439b9258820781609fbcd67486c83a39",
       "type": "🏢公司/標的"
     }
   ]
