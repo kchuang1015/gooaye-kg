@@ -18941,14 +18941,14 @@
   "metadata": {
     "apply_authorized": false,
     "created": "2026-02-24",
-    "lastUpdated": "2026-12-17",
+    "lastUpdated": "2026-12-18",
     "last_repair": "2026-02-28",
-    "last_update": "2026-12-17",
+    "last_update": "2026-12-18",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP288 分析報告",
+    "source": "EP1-EP289 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2719,
+    "total_entities": 2729,
     "total_relations": 911
   },
   "nodes": [
@@ -53283,6 +53283,130 @@
       "importance": "⭐⭐⭐⭐",
       "name": "債券（場外槓桿買進）",
       "notion_id": "439b9258820781cab22ddd89de26fbbe",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "部位不要太大。",
+      "eps": [
+        "EP289"
+      ],
+      "first_ep": "EP289",
+      "id": "ep289-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "部位不要太大：被尬是正常的，撐得住才活得久",
+      "notion_id": "43ab92588207812388e6cc8cdf9d9f64",
+      "type": "🧠心法"
+    },
+    {
+      "description": "重點是你要活下來。",
+      "eps": [
+        "EP289"
+      ],
+      "first_ep": "EP289",
+      "id": "ep289-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "重點是你要活下來：資金控管比看對更重要",
+      "notion_id": "43ab92588207810fb57fc0067a388a32",
+      "type": "🧠心法"
+    },
+    {
+      "description": "借錢投資先問能否扛住。",
+      "eps": [
+        "EP289"
+      ],
+      "first_ep": "EP289",
+      "id": "ep289-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "借錢投資先問能不能扛住：極端狀況撐不撐得住",
+      "notion_id": "43ab9258820781fe9e10efc5b3483303",
+      "type": "🧠心法"
+    },
+    {
+      "description": "機會財股最終都要回到原點。",
+      "eps": [
+        "EP289"
+      ],
+      "first_ep": "EP289",
+      "id": "ep289-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "機會財股最終都要回到原點：不要相信這次不一樣",
+      "notion_id": "43ab925882078164a8b4db0cf209ffd7",
+      "type": "🧠心法"
+    },
+    {
+      "description": "散戶跟著極端情緒跑。",
+      "eps": [
+        "EP289"
+      ],
+      "first_ep": "EP289",
+      "id": "ep289-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "散戶跟著極端情緒跑：樂觀追高、悲觀放空最容易受傷",
+      "notion_id": "43ab925882078170bcc8c2cd0c60e8d9",
+      "type": "🧠心法"
+    },
+    {
+      "description": "瘋狗流今年會死掉。",
+      "eps": [
+        "EP289"
+      ],
+      "first_ep": "EP289",
+      "id": "ep289-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "瘋狗流今年會死掉：短線策略每年都不一樣",
+      "notion_id": "43ab9258820781629532fbe0eb68a130",
+      "type": "🧠心法"
+    },
+    {
+      "code": "US-LNG",
+      "description": "主持人把天然氣相關股票列為下一個要反轉的觀察標的：歐洲與美國報價做了第二座山、約五到六美元，戰爭結束與冬天過去後才可能回到三到四美元。他沒有揭露任何天然氣股票或期貨部位，這是明確的觀察／研究清單表態，故接受為觀望。不確定性邊界：只有觀察與方向性推論，沒有部位、沒有進出時點，也不是給讀者的買賣建議。",
+      "eps": [
+        "EP289"
+      ],
+      "first_ep": "EP289",
+      "id": "ep289-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "天然氣相關股票（Chevron／Cheniere／ExxonMobil）",
+      "notion_id": "43ab92588207817ba7fbcf8dea5341d7",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "TWSE",
+      "description": "主持人直接揭露自己的台股配置：多單比例大約 70%，用配置的角度持有、沒有停損、被嘎也放著。這是現行多單部位的直接自述，故接受為做多。不確定性邊界：沒有揭露標的、個股權重或進出時點，且同一段還有 50–60% 的空單避險，整體是多空並存的配置，不是單純的全力做多。",
+      "eps": [
+        "EP289"
+      ],
+      "first_ep": "EP289",
+      "id": "ep289-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "台股多單（配置約 70%）",
+      "notion_id": "43ab925882078195b95ace22ff9d9e03",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "TWSE-SHORT",
+      "description": "主持人直接揭露台股空單大約 50–60%，目的是鎖住下檔風險，讓整體變成「一點點的槓桿」；他也說現在是補空單的位置、要加空會等反彈到大的均線。這是現行空單部位的直接自述，故接受為做空。不確定性邊界：沒有揭露空單標的、工具或到期，且空單是避險性質，會隨盤勢調節。",
+      "eps": [
+        "EP289"
+      ],
+      "first_ep": "EP289",
+      "id": "ep289-holding-3",
+      "importance": "⭐⭐⭐⭐",
+      "name": "台股空單（避險約 50–60%）",
+      "notion_id": "43ab92588207818c8feaded7dd68eda2",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "TWSE-NOAH-INDEX",
+      "description": "主持人直接說明為諾亞存的指數部位：目前以台指與半導體為主，選擇台灣指數是因為諾亞在台灣生活、台指有逆價差、長期報酬不輸美國指數。這是主持人管理中的現行長期多單部位，故接受為做多。不確定性邊界：沒有揭露權重、成本或調整時點，且部位登記在小孩帳戶，屬於長期配置而非短線交易。",
+      "eps": [
+        "EP289"
+      ],
+      "first_ep": "EP289",
+      "id": "ep289-holding-4",
+      "importance": "⭐⭐⭐⭐",
+      "name": "台指＋半導體指數（諾亞帳戶）",
+      "notion_id": "43ab925882078172b13fd2537fb49e8c",
       "type": "🏢公司/標的"
     }
   ]
