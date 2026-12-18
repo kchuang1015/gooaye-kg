@@ -18946,9 +18946,9 @@
     "last_update": "2026-12-18",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP289 分析報告",
+    "source": "EP1-EP290 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2729,
+    "total_entities": 2736,
     "total_relations": 911
   },
   "nodes": [
@@ -53407,6 +53407,91 @@
       "importance": "⭐⭐⭐⭐",
       "name": "台指＋半導體指數（諾亞帳戶）",
       "notion_id": "43ab925882078172b13fd2537fb49e8c",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "財富是睡覺時也能賺錢的資產。",
+      "eps": [
+        "EP290"
+      ],
+      "first_ep": "EP290",
+      "id": "ep290-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "財富是睡覺時也能賺錢的資產：先分清資產與地位",
+      "notion_id": "43ab9258820781d298d4c9352949db20",
+      "type": "🧠心法"
+    },
+    {
+      "description": "必須擁有股權與生意。",
+      "eps": [
+        "EP290"
+      ],
+      "first_ep": "EP290",
+      "id": "ep290-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "必須擁有股權：出租時間很難變有錢",
+      "notion_id": "43ab9258820781b7ba06d6da55f3cb09",
+      "type": "🧠心法"
+    },
+    {
+      "description": "程式與媒體是不需要許可的槓桿。",
+      "eps": [
+        "EP290"
+      ],
+      "first_ep": "EP290",
+      "id": "ep290-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "程式與媒體是不需要許可的槓桿：不會寫程式就去寫書與 Podcast",
+      "notion_id": "43ab92588207814ebea0c53ef69d6aa0",
+      "type": "🧠心法"
+    },
+    {
+      "description": "特殊知識來自內心真實的好奇與熱情。",
+      "eps": [
+        "EP290"
+      ],
+      "first_ep": "EP290",
+      "id": "ep290-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "特殊知識來自真實好奇：對你是玩，對別人是工作",
+      "notion_id": "43ab9258820781b48678dc14987867d0",
+      "type": "🧠心法"
+    },
+    {
+      "description": "槓桿是雙面刃，判斷不好會加速失敗。",
+      "eps": [
+        "EP290"
+      ],
+      "first_ep": "EP290",
+      "id": "ep290-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "槓桿是雙面刃：判斷不好會加速失敗",
+      "notion_id": "43ab9258820781d1ad35e9521df8f1c0",
+      "type": "🧠心法"
+    },
+    {
+      "description": "沒有快速致富的方法，那些是別人在你身上致富。",
+      "eps": [
+        "EP290"
+      ],
+      "first_ep": "EP290",
+      "id": "ep290-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "沒有快速致富的方法：那些是別人在你身上致富",
+      "notion_id": "43ab9258820781e6b429e51923929e3f",
+      "type": "🧠心法"
+    },
+    {
+      "code": "EQUITY",
+      "description": "主持人計算自己的目標時薪時，把 podcast 收入與股票收入併入業外收入，並直接說今年時薪偏低「因為股票在賠錢」。這是對現行股票部位的直接自述：他持有股票且今年處於虧損，故接受為做多。不確定性邊界：只揭露持有股票與年度損益方向，沒有揭露標的、市場、權重、成本或進出時點，也不是給讀者的買賣建議。",
+      "eps": [
+        "EP290"
+      ],
+      "first_ep": "EP290",
+      "id": "ep290-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "個人股票部位（今年虧損）",
+      "notion_id": "43ab925882078195a46fd78a69036dd0",
       "type": "🏢公司/標的"
     }
   ]
