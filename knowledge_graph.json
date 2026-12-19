@@ -18941,14 +18941,14 @@
   "metadata": {
     "apply_authorized": false,
     "created": "2026-02-24",
-    "lastUpdated": "2026-12-18",
+    "lastUpdated": "2026-12-19",
     "last_repair": "2026-02-28",
-    "last_update": "2026-12-18",
+    "last_update": "2026-12-19",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP290 分析報告",
+    "source": "EP1-EP291 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2736,
+    "total_entities": 2743,
     "total_relations": 911
   },
   "nodes": [
@@ -53492,6 +53492,91 @@
       "importance": "⭐⭐⭐⭐",
       "name": "個人股票部位（今年虧損）",
       "notion_id": "43ab925882078195a46fd78a69036dd0",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "交易圈在討論把資產轉去海外。",
+      "eps": [
+        "EP291"
+      ],
+      "first_ep": "EP291",
+      "id": "ep291-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "把資產轉去海外之前：先想清楚自己的條件與選擇",
+      "notion_id": "43bb9258820781b28d92c896a3274ae1",
+      "type": "🧠心法"
+    },
+    {
+      "description": "一定要有自己的思考能力。",
+      "eps": [
+        "EP291"
+      ],
+      "first_ep": "EP291",
+      "id": "ep291-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "一定要有自己的思考能力：人云亦云一定會死",
+      "notion_id": "43bb9258820781b19018fb3cb59be832",
+      "type": "🧠心法"
+    },
+    {
+      "description": "要找好流動的通貨。",
+      "eps": [
+        "EP291"
+      ],
+      "first_ep": "EP291",
+      "id": "ep291-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "要找好流動的通貨：黃金、美金與冷錢包",
+      "notion_id": "43bb925882078168bebed64c4d8813eb",
+      "type": "🧠心法"
+    },
+    {
+      "description": "選股指標都是過去數據。",
+      "eps": [
+        "EP291"
+      ],
+      "first_ep": "EP291",
+      "id": "ep291-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "選股指標都是過去數據：要看未來 12 個月",
+      "notion_id": "43bb9258820781648a5fc0a2037a3eef",
+      "type": "🧠心法"
+    },
+    {
+      "description": "打不贏就買大盤。",
+      "eps": [
+        "EP291"
+      ],
+      "first_ep": "EP291",
+      "id": "ep291-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "打不贏就買大盤：小部位再做主動選股",
+      "notion_id": "43bb925882078109a7a5ca322a9de0f1",
+      "type": "🧠心法"
+    },
+    {
+      "description": "要學就學巴菲特與蒙格。",
+      "eps": [
+        "EP291"
+      ],
+      "first_ep": "EP291",
+      "id": "ep291-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "要學就學巴菲特與蒙格：不要亂看新興粉專",
+      "notion_id": "43bb92588207816e96d3eeb975cb4b13",
+      "type": "🧠心法"
+    },
+    {
+      "code": "US-EQUITY",
+      "description": "主持人在談資產規劃時直接說「其實像我們自己平常在丟美股的時候，那個錢就是有一部分是在海外」，同一段又提到「我的海外券商」與「你是有美元部位的」。這是對現行美股部位的直接自述：他持有美股，且部分資金放在海外，故接受為做多。不確定性邊界：只揭露持有美股與資金放在海外，沒有揭露標的、權重、成本、進出時點或是否使用槓桿，也不是給讀者的買賣建議。",
+      "eps": [
+        "EP291"
+      ],
+      "first_ep": "EP291",
+      "id": "ep291-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "美股部位（海外）",
+      "notion_id": "43bb92588207811c9296c653587812ba",
       "type": "🏢公司/標的"
     }
   ]
