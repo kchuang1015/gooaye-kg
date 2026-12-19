@@ -18946,9 +18946,9 @@
     "last_update": "2026-12-19",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP293 分析報告",
+    "source": "EP1-EP294 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2766,
+    "total_entities": 2775,
     "total_relations": 911
   },
   "nodes": [
@@ -53868,6 +53868,117 @@
       "importance": "⭐⭐⭐⭐",
       "name": "台達電",
       "notion_id": "43bb9258820781f2b7c4ef98dbb775c5",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "最難的是堅持下去。",
+      "eps": [
+        "EP294"
+      ],
+      "first_ep": "EP294",
+      "id": "ep294-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "最難的是堅持下去",
+      "notion_id": "43bb9258820781308576d562e7c8b9e4",
+      "type": "🧠心法"
+    },
+    {
+      "description": "死忠仔對你壞也一樣愛，超蠢。",
+      "eps": [
+        "EP294"
+      ],
+      "first_ep": "EP294",
+      "id": "ep294-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "死忠仔對你壞也一樣愛，超蠢",
+      "notion_id": "43bb92588207818b8d57fd86d38876cd",
+      "type": "🧠心法"
+    },
+    {
+      "description": "存款不夠兩年在家就別 GAP。",
+      "eps": [
+        "EP294"
+      ],
+      "first_ep": "EP294",
+      "id": "ep294-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "存款不夠兩年在家就別 GAP",
+      "notion_id": "43bb92588207816680a2c010c7a9eb66",
+      "type": "🧠心法"
+    },
+    {
+      "description": "賣壓竭盡會出現破底翻。",
+      "eps": [
+        "EP294"
+      ],
+      "first_ep": "EP294",
+      "id": "ep294-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "賣壓竭盡會出現破底翻",
+      "notion_id": "43bb9258820781ae815cf3b613a08beb",
+      "type": "🧠心法"
+    },
+    {
+      "description": "大家講的共識通常不會照時間發生。",
+      "eps": [
+        "EP294"
+      ],
+      "first_ep": "EP294",
+      "id": "ep294-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "大家講的共識通常不會照時間發生",
+      "notion_id": "43bb9258820781e887b4d4b96bede0fb",
+      "type": "🧠心法"
+    },
+    {
+      "description": "用「存」這個字就是在害你。",
+      "eps": [
+        "EP294"
+      ],
+      "first_ep": "EP294",
+      "id": "ep294-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "用「存」這個字就是在害你",
+      "notion_id": "43bb92588207819898b2ccbe3e0b2e27",
+      "type": "🧠心法"
+    },
+    {
+      "code": "US-PI",
+      "description": "主持人花了一段介紹 Impinj（Ticker 是 PI），說它是元太上游、做 RFID 晶片，最近大暴漲「看到大暴漲才要去追高的，我覺得自己要小心」，暴漲後可能隨時暴跌，「但有可能就是趨勢的一個新的展開」；後面又說 RFID 這個新篇章「可以稍微注意一下他後續的變化」。這是帶風險提醒的主動研究與追蹤，故接受為觀望。不確定性邊界：他只說這家公司值得稍微注意後續變化、可能是新趨勢，同時警告追高風險，沒有揭露自身持股、成本或部位大小，也不是買進建議或目標價。",
+      "eps": [
+        "EP294"
+      ],
+      "first_ep": "EP294",
+      "id": "ep294-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "Impinj",
+      "notion_id": "43bb9258820781b4b16bcb02710993dd",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "US-QCOM",
+      "description": "主持人承接上一集說要把高通買回來，本集說前一秒不要他、後一秒又要他了，「還把我跌了7%嘛，反而我就想要撿他了」；之前因蘋果 modem 流失而賣出，但看完車用資料「那個理由又回來了」，並說「會選擇勇敢的把他幹回來」，車用是公司強力動能。這是他把高通撿回、現行做多的直接表態，故接受為做多。不確定性邊界：他只說要把高通撿回來、看好車用動能，沒有揭露成交張數、成本、權重或進出時點；手機明年大抵 flat，部分只是跌深估值修復，也不是給讀者的買進建議。",
+      "eps": [
+        "EP294"
+      ],
+      "first_ep": "EP294",
+      "id": "ep294-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "高通 QCOM",
+      "notion_id": "43bb925882078119a451fa3b7e573881",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "US-TREASURY",
+      "description": "聽眾問美債怎麼買，主持人回答銀行與國外券商都可直接買美債、想賺配息最好直接買債並持有到到期，並說「投資美債這件事情我覺得可以做，只是就是說，我們可能就是以美元本位，我持有美元的資產我去買」，同時警告用台幣換美元買債可能賺息賠匯差。這是對美債資產的明確看多表態，故接受為做多。不確定性邊界：這是資產類別與操作方式的評論，沒有揭露他自身的實際美債部位、金額、天期或成本；他強調以既有美元部位操作、不建議換幣追買，也不是買進建議。",
+      "eps": [
+        "EP294"
+      ],
+      "first_ep": "EP294",
+      "id": "ep294-holding-3",
+      "importance": "⭐⭐⭐⭐",
+      "name": "美國公債（直接買債）",
+      "notion_id": "43bb9258820781058620f25d8bd24459",
       "type": "🏢公司/標的"
     }
   ]
