@@ -18946,9 +18946,9 @@
     "last_update": "2026-12-19",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP291 分析報告",
+    "source": "EP1-EP292 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2743,
+    "total_entities": 2751,
     "total_relations": 911
   },
   "nodes": [
@@ -35527,14 +35527,15 @@
     },
     {
       "code": "TSLA",
-      "description": "主持人以第一人稱明示即使特斯拉只賣 Tesla Bot 也會「繼續力挺」，並於後文「非常樂觀看待特斯拉這次的發展」，屬明示看多立場（非僅轉述公司或第三人稱）。",
+      "description": "主持人直接說「我自己身為一個特斯拉多年的股東」，並說現在不會再加大部位、若繼續上漲會減碼，把曝險壓在約 20% 甚至更低；同一段也以「我手上特斯拉持股」描述假設情境。這是對現行特斯拉持股的直接自述，故接受為做多。不確定性邊界：只揭露多年持股與不再加碼、可能減碼的意向，沒有揭露實際股數、成本、權重或減碼時點，也不是給讀者的買賣建議。",
       "eps": [
         "EP122",
         "EP123",
         "EP146",
         "EP148",
         "EP166",
-        "EP168"
+        "EP168",
+        "EP292"
       ],
       "first_ep": "EP122",
       "id": "ep122-holding-2",
@@ -53568,15 +53569,114 @@
     },
     {
       "code": "US-EQUITY",
-      "description": "主持人在談資產規劃時直接說「其實像我們自己平常在丟美股的時候，那個錢就是有一部分是在海外」，同一段又提到「我的海外券商」與「你是有美元部位的」。這是對現行美股部位的直接自述：他持有美股，且部分資金放在海外，故接受為做多。不確定性邊界：只揭露持有美股與資金放在海外，沒有揭露標的、權重、成本、進出時點或是否使用槓桿，也不是給讀者的買賣建議。",
+      "description": "主持人在談海外資產準備時直接說「那我自己是開在Charles Schwab,Firstrade也有啦」，並在下一段以「我自己實測」描述 Schwab 提款卡的匯率與手續費；同一段又說一般投資美股的人「就是有一些資產是放在海外」。這是對現行美股部位與海外券商帳戶的直接自述，故接受為做多。不確定性邊界：只揭露自己在 Charles Schwab 與 Firstrade 有帳戶、部分資產放在海外，沒有揭露標的、權重、成本、進出時點或是否使用槓桿，也不是給讀者的買賣建議。",
       "eps": [
-        "EP291"
+        "EP291",
+        "EP292"
       ],
       "first_ep": "EP291",
       "id": "ep291-holding-1",
       "importance": "⭐⭐⭐⭐",
       "name": "美股部位（海外）",
       "notion_id": "43bb92588207811c9296c653587812ba",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "不能決定就好好享受生活。",
+      "eps": [
+        "EP292"
+      ],
+      "first_ep": "EP292",
+      "id": "ep292-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "未來不能決定：做好準備、好好享受生活",
+      "notion_id": "43bb92588207818799acc104076db873",
+      "type": "🧠心法"
+    },
+    {
+      "description": "提款卡等於緊急預備金。",
+      "eps": [
+        "EP292"
+      ],
+      "first_ep": "EP292",
+      "id": "ep292-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "海外提款卡就是緊急預備金",
+      "notion_id": "43bb92588207812e9207f2b20b9696be",
+      "type": "🧠心法"
+    },
+    {
+      "description": "看漲說漲、看跌說跌沒有意義。",
+      "eps": [
+        "EP292"
+      ],
+      "first_ep": "EP292",
+      "id": "ep292-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "看漲說漲、看跌說跌沒有意義",
+      "notion_id": "43bb9258820781e4b444dce5d2d9597c",
+      "type": "🧠心法"
+    },
+    {
+      "description": "買供應鏈比買 Intel 有效率。",
+      "eps": [
+        "EP292"
+      ],
+      "first_ep": "EP292",
+      "id": "ep292-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "買供應鏈比買 Intel 更有效率",
+      "notion_id": "43bb92588207816bb024cf9ad40122a2",
+      "type": "🧠心法"
+    },
+    {
+      "description": "我不會再加大 Tesla 部位。",
+      "eps": [
+        "EP292"
+      ],
+      "first_ep": "EP292",
+      "id": "ep292-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "不要在單一持股上曝險過高",
+      "notion_id": "43bb9258820781faa44ffe9fdaf30de4",
+      "type": "🧠心法"
+    },
+    {
+      "description": "配息商品直接看總報酬率。",
+      "eps": [
+        "EP292"
+      ],
+      "first_ep": "EP292",
+      "id": "ep292-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "配息商品直接看總報酬率",
+      "notion_id": "43bb92588207810aae07e6b80b276f7f",
+      "type": "🧠心法"
+    },
+    {
+      "code": "US-NFLX",
+      "description": "主持人在談單一持股集中度時直接說「網飛,雖然網飛我自己沒有壓到真的超大,但是也是個五六%以上的資金在上面嘛」，並描述 Netflix 曾直接跌掉六七成帶來的震撼教育。這是對現行 Netflix 部位的直接自述，故接受為做多。不確定性邊界：只揭露約五六%以上的資金比重與曾經歷大幅回檔，沒有揭露實際股數、成本、加減碼時點或是否使用槓桿，也不是給讀者的買賣建議。",
+      "eps": [
+        "EP292"
+      ],
+      "first_ep": "EP292",
+      "id": "ep292-holding-3",
+      "importance": "⭐⭐⭐⭐",
+      "name": "網飛",
+      "notion_id": "43bb92588207815ca3b5e85e670a58b3",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "TWSE-00685L",
+      "description": "主持人直接說「因為群益685你去看過去一季買最多的人就是我」，並說「這個東西只是我配置了一小環」、「留給兒子的其中一小部分」，還提醒聽眾不要因為他買就 all in。這是對現行 00685L 部位的直接自述，故接受為做多。不確定性邊界：只揭露他是過去一季買最多的人、屬於配置的一小環，沒有揭露實際張數、成本、權重或加減碼時點，也不是給讀者的 all-in 建議。",
+      "eps": [
+        "EP292"
+      ],
+      "first_ep": "EP292",
+      "id": "ep292-holding-4",
+      "importance": "⭐⭐⭐⭐",
+      "name": "00685L 群益台灣加權正2",
+      "notion_id": "43bb9258820781c4b951e21497aeee11",
       "type": "🏢公司/標的"
     }
   ]
