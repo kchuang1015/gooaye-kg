@@ -18946,9 +18946,9 @@
     "last_update": "2026-12-20",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP295 分析報告",
+    "source": "EP1-EP296 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2784,
+    "total_entities": 2794,
     "total_relations": 911
   },
   "nodes": [
@@ -54090,6 +54090,130 @@
       "importance": "⭐⭐⭐⭐",
       "name": "台股（台灣股市部位）",
       "notion_id": "43cb9258820781c88971ce224d62e1b3",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "趨勢強勁難 A 轉，要小心回馬槍。",
+      "eps": [
+        "EP296"
+      ],
+      "first_ep": "EP296",
+      "id": "ep296-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "趨勢強勁難 A 轉，要小心回馬槍",
+      "notion_id": "43cb9258820781ccb6bfd1f513d570ee",
+      "type": "🧠心法"
+    },
+    {
+      "description": "被升息嚇到可能錯過三年大牛市。",
+      "eps": [
+        "EP296"
+      ],
+      "first_ep": "EP296",
+      "id": "ep296-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "被升息嚇到可能錯過三年大牛市",
+      "notion_id": "43cb9258820781358021ce47205c1d41",
+      "type": "🧠心法"
+    },
+    {
+      "description": "賭慣性不變、借錢重壓的人會出事。",
+      "eps": [
+        "EP296"
+      ],
+      "first_ep": "EP296",
+      "id": "ep296-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "賭慣性不變、借錢重壓的人會出事",
+      "notion_id": "43cb9258820781a299b2ff8d61f00825",
+      "type": "🧠心法"
+    },
+    {
+      "description": "預備金一般建議六個月，現在可再拉高。",
+      "eps": [
+        "EP296"
+      ],
+      "first_ep": "EP296",
+      "id": "ep296-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "預備金建議六個月，現在可再拉高",
+      "notion_id": "43cb9258820781cbbcbee2859be992a8",
+      "type": "🧠心法"
+    },
+    {
+      "description": "半導體長多，但要避開消費性 MCU。",
+      "eps": [
+        "EP296"
+      ],
+      "first_ep": "EP296",
+      "id": "ep296-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "半導體長多，但要避開消費性 MCU",
+      "notion_id": "43cb9258820781bab99ede3beedc684a",
+      "type": "🧠心法"
+    },
+    {
+      "description": "買股要看當下淨值與機會成本。",
+      "eps": [
+        "EP296"
+      ],
+      "first_ep": "EP296",
+      "id": "ep296-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "買股要看當下淨值與機會成本",
+      "notion_id": "43cb9258820781c9b015c3824491d44d",
+      "type": "🧠心法"
+    },
+    {
+      "code": "INDUSTRY-SEMI",
+      "description": "聽眾問航運、半導體與面板股三到五年觀點，主持人先說半導體是他看最多、對科技股有偏好，並在區分 MCU、DDI、IC 設計、Foundry、EDA、設備等次產業後總結：若是「as a whole, as an index」，「那我當然覺得半導體是大長多，沒有什麼問題」。這是對整體半導體產業／指數的明確看多表態，故接受為做多。不確定性邊界：他強調必須區分次產業（消費性 MCU 要避開、手機中性），沒有指名任何個股、ETF、權重或成本，也沒有揭露自身半導體部位；這是產業展望，不是給讀者的買進建議。",
+      "eps": [
+        "EP296"
+      ],
+      "first_ep": "EP296",
+      "id": "ep296-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "半導體（產業／指數）",
+      "notion_id": "43cb92588207810291ebc77c3ba058bb",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "INDUSTRY-MCU-CONSUMER",
+      "description": "主持人把半導體拆成消費性 MCU、工控 MCU、DDI、IC Chips 等類別，直接說「有消費性的MCU,有工控的MCU,這兩個就有差啦,你絕對是要避開消費性的啊」，並說一般消費性看得比較差、可能打底反彈。這是對消費性 MCU／消費性 IC 的明確看空迴避表態，故接受為做空。不確定性邊界：這是次產業分類中的口頭評論，沒有指名任何公司、產品線或交易工具，也沒有揭露自身空單、成本或部位大小；他也說消費性可能打底反彈，不是放空建議。",
+      "eps": [
+        "EP296"
+      ],
+      "first_ep": "EP296",
+      "id": "ep296-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "消費性 MCU／消費性 IC",
+      "notion_id": "43cb9258820781f7937ec69dabb341dd",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "INDUSTRY-SHIPPING",
+      "description": "聽眾詢問航運股，主持人說「我自己看的比較空一點」，認為海運是缺貨塞港造成的一期一會，運價會回到原點、「還有long way down」，「反正這種東西我就絕對避開啦」。這是對航運／海運的明確看空與迴避表態，故接受為做空。不確定性邊界：他沒有指名個股、目標價，也沒有揭露自身空單、成本或部位大小；這是產業判斷，不是給讀者的放空建議。",
+      "eps": [
+        "EP296"
+      ],
+      "first_ep": "EP296",
+      "id": "ep296-holding-3",
+      "importance": "⭐⭐⭐⭐",
+      "name": "航運（海運）",
+      "notion_id": "43cb925882078183bdfddc9ad9dbb4ef",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "TWSE-EQUITY",
+      "description": "主持人談戰爭情境與資產配置時說，如果確定沒事會全力抄底，並在結尾自述「我自己是持續的都有在購買台灣的股票資產」。這是對台灣股票資產的現行直接買進自述，故接受為做多。不確定性邊界：他只說持續購買台灣股票資產，沒有揭露買了哪些個股、ETF、金額、權重、成本或進出時點；語境是戰爭情境的回應，不是給讀者的買進建議。",
+      "eps": [
+        "EP296"
+      ],
+      "first_ep": "EP296",
+      "id": "ep296-holding-4",
+      "importance": "⭐⭐⭐⭐",
+      "name": "台股（台灣股票資產）",
+      "notion_id": "43cb9258820781209b92e9e25b85067a",
       "type": "🏢公司/標的"
     }
   ]
