@@ -18946,9 +18946,9 @@
     "last_update": "2026-12-20",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP297 分析報告",
+    "source": "EP1-EP298 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2806,
+    "total_entities": 2814,
     "total_relations": 911
   },
   "nodes": [
@@ -54365,6 +54365,104 @@
       "importance": "⭐⭐⭐⭐",
       "name": "00685L（群益台灣加權正2）",
       "notion_id": "43cb925882078166bea3f1d130dc7614",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "短期題材先抓到催化劑。",
+      "eps": [
+        "EP298"
+      ],
+      "first_ep": "EP298",
+      "id": "ep298-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "短期題材先抓到催化劑",
+      "notion_id": "43cb92588207818bbe7efbbcd80aa953",
+      "type": "🧠心法"
+    },
+    {
+      "description": "選股混用架頭觀念抓安全邊際。",
+      "eps": [
+        "EP298"
+      ],
+      "first_ep": "EP298",
+      "id": "ep298-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "選股混用架頭觀念抓安全邊際",
+      "notion_id": "43cb925882078118affac8cca859dcac",
+      "type": "🧠心法"
+    },
+    {
+      "description": "只有第一單會停損，234 單停利。",
+      "eps": [
+        "EP298"
+      ],
+      "first_ep": "EP298",
+      "id": "ep298-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "第一單才停損，加碼單只停利",
+      "notion_id": "43cb9258820781cd84d7f9c2be30e987",
+      "type": "🧠心法"
+    },
+    {
+      "description": "進場理由不見就要清掉部位。",
+      "eps": [
+        "EP298"
+      ],
+      "first_ep": "EP298",
+      "id": "ep298-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "進場理由不見就清掉部位",
+      "notion_id": "43cb92588207818db096ce735ef82ac1",
+      "type": "🧠心法"
+    },
+    {
+      "description": "不要把雞蛋放同一個籃子。",
+      "eps": [
+        "EP298"
+      ],
+      "first_ep": "EP298",
+      "id": "ep298-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "不要把雞蛋放同一個籃子",
+      "notion_id": "43cb9258820781a88afbf662ad2d3fdf",
+      "type": "🧠心法"
+    },
+    {
+      "description": "沒有穩賺不賠的投資方式。",
+      "eps": [
+        "EP298"
+      ],
+      "first_ep": "EP298",
+      "id": "ep298-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "沒有穩賺不賠的投資方式",
+      "notion_id": "43cb9258820781e09c2be34876d749e6",
+      "type": "🧠心法"
+    },
+    {
+      "code": "ETF-MKTCAP",
+      "description": "主持人回應聽眾轉述「指數型ETF是騙人的」，明確反駁並稱市值型這個因子是市場上最保守、經過長期驗證的因子，說它是 fact 不是騙局。這是對市值型／指數型 ETF 的明確正面表態，故接受為做多。不確定性邊界：他沒有指名任何一檔 ETF、沒有揭露自身配置、成本或進出時點，並自承「你可以嫌他慢」；這是對因子有效性的辯護，不是買進建議。",
+      "eps": [
+        "EP298"
+      ],
+      "first_ep": "EP298",
+      "id": "ep298-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "市值型 ETF（指數型 ETF）",
+      "notion_id": "43cb9258820781f4bd38c9eaefa1311a",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "TWSE-LEVERAGED2X",
+      "description": "聽眾問富邦加權正2與「艾大的群益」，主持人在回答「正2」時自述「我自己是有沒錯」，並提醒不能把全部錢放在上面、極端事件下槓桿 ETF 可能重傷。這是對台股指數正2 的現行直接持有自述，故接受為做多。不確定性邊界：他未指明持有的是哪一檔（富邦或群益）、張數、成本或比重，並強調僅適合 10–15% 的小部位、不建議全押。",
+      "eps": [
+        "EP298"
+      ],
+      "first_ep": "EP298",
+      "id": "ep298-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "正2（台股指數槓桿型 ETF）",
+      "notion_id": "43cb9258820781d48142cbe62f2d7254",
       "type": "🏢公司/標的"
     }
   ]
