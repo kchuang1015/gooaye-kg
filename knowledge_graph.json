@@ -18946,9 +18946,9 @@
     "last_update": "2026-12-21",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP299 分析報告",
+    "source": "EP1-EP300 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2831,
+    "total_entities": 2842,
     "total_relations": 911
   },
   "nodes": [
@@ -54680,6 +54680,143 @@
       "importance": "⭐⭐⭐⭐",
       "name": "天然氣 LNG（Cheniere Energy）",
       "notion_id": "43db925882078122a197c37c9ed17dde",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "被社會需要是重要的事。",
+      "eps": [
+        "EP300"
+      ],
+      "first_ep": "EP300",
+      "id": "ep300-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "被社會需要是重要的事",
+      "notion_id": "43db925882078123b0f0c15c0a408b9d",
+      "type": "🧠心法"
+    },
+    {
+      "description": "崩跌對場外人是機會。",
+      "eps": [
+        "EP300"
+      ],
+      "first_ep": "EP300",
+      "id": "ep300-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "崩跌是場外人的機會",
+      "notion_id": "43db925882078195867be3367a033ab0",
+      "type": "🧠心法"
+    },
+    {
+      "description": "不想買在半山腰。",
+      "eps": [
+        "EP300"
+      ],
+      "first_ep": "EP300",
+      "id": "ep300-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "不要買在半山腰",
+      "notion_id": "43db9258820781e9bf94deb84750dc5d",
+      "type": "🧠心法"
+    },
+    {
+      "description": "打不贏就乖乖加入指數。",
+      "eps": [
+        "EP300"
+      ],
+      "first_ep": "EP300",
+      "id": "ep300-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "打不贏就加入指數",
+      "notion_id": "43db9258820781a9aeaff2ca9ec06454",
+      "type": "🧠心法"
+    },
+    {
+      "description": "200MA 以下大買、以上調節。",
+      "eps": [
+        "EP300"
+      ],
+      "first_ep": "EP300",
+      "id": "ep300-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "200MA 以下大買、以上調節",
+      "notion_id": "43db9258820781718a75f136af6eab76",
+      "type": "🧠心法"
+    },
+    {
+      "description": "小心「我們都是一家人」的職場話術。",
+      "eps": [
+        "EP300"
+      ],
+      "first_ep": "EP300",
+      "id": "ep300-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "小心「我們都是一家人」的職場話術",
+      "notion_id": "43db92588207818f9e60e9a631ff3a71",
+      "type": "🧠心法"
+    },
+    {
+      "code": "INDEX-TWSE",
+      "description": "主持人說通膨潮過去後指數可能到大家不敢想像的位置，接著明確表示台股加權指數之後上兩萬、三萬「我覺得都是會的」（rows 507–508）；屬對台股大盤的長線看多表態。不確定性邊界：他沒有給時間表、目標估值或持有工具，也承認過程可能先有超大型衰退與大跌，並非短線買點或保證。",
+      "eps": [
+        "EP300"
+      ],
+      "first_ep": "EP300",
+      "id": "ep300-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "台股加權指數（大盤）",
+      "notion_id": "43db9258820781fa905efce06c8ad956",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "INDEX-JAPAN",
+      "description": "主持人比較各國貶值與通膨後，認為日本體質最穩、指數表現相對安全，接著說「應該會在日本這邊去做一些配置吧」，並自承在日本還沒有投資、會再稍微看一下（rows 591–596）；屬明確的觀察研究與配置準備表態，而非已持有。不確定性邊界：他未決定標的、ETF、金額或時點，語氣是「應該」與「試看看」，且提醒自己可能只是後面進來喝湯的人。",
+      "eps": [
+        "EP300"
+      ],
+      "first_ep": "EP300",
+      "id": "ep300-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "日本股市（日股配置）",
+      "notion_id": "43db9258820781b88f2ad068e9028037",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "US-TLT",
+      "description": "主持人明確說「債券的部分我自己是有持有TLT」，並回顧第一次進場在半山腰、這波反彈有吃到，但不會再放大部位（rows 801–818）；屬 TLT 現行持有自述。不確定性邊界：他未揭露張數、成本或目前權重，只說不會加碼且是小幅抗衰退調整，不是買進建議。",
+      "eps": [
+        "EP300"
+      ],
+      "first_ep": "EP300",
+      "id": "ep300-holding-3",
+      "importance": "⭐⭐⭐⭐",
+      "name": "TLT（iShares 20年期以上美國公債ETF）",
+      "notion_id": "43db9258820781509dd5c2796f986aa3",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "US-QQQM",
+      "description": "主持人說「我配QQM加TLT當成一個組合」作為抗衰退組合（row 814），與前後文 TLT 持倉相連；屬現行組合持有表態。不確定性邊界：轉錄寫作 QQM、未正名 QQQM，且未揭露權重、成本或再平衡時點，只是小打小鬧的調整，不是買進建議。",
+      "eps": [
+        "EP300"
+      ],
+      "first_ep": "EP300",
+      "id": "ep300-holding-4",
+      "importance": "⭐⭐⭐⭐",
+      "name": "QQM（納斯達克100 ETF，對應 QQQM）",
+      "notion_id": "43db92588207810581ddcd894f24dbc7",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "US-TSLA",
+      "description": "主持人談主管與馬斯克管理風格時說「因為特斯拉讓我們賺錢」，並以股東角度表示欣賞馬斯克（rows 1574–1588）；屬特斯拉現行股東持倉自述。不確定性邊界：他未揭露張數、成本或目前權重，且同時批評馬斯克對 Twitter 員工的管理方式，屬經驗評論而非買進建議。",
+      "eps": [
+        "EP300"
+      ],
+      "first_ep": "EP300",
+      "id": "ep300-holding-5",
+      "importance": "⭐⭐⭐⭐",
+      "name": "特斯拉（TSLA）",
+      "notion_id": "43db925882078140bee5d8811588c41a",
       "type": "🏢公司/標的"
     }
   ]
