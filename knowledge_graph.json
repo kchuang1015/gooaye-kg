@@ -18941,14 +18941,14 @@
   "metadata": {
     "apply_authorized": false,
     "created": "2026-02-24",
-    "lastUpdated": "2026-12-21",
+    "lastUpdated": "2026-12-24",
     "last_repair": "2026-02-28",
-    "last_update": "2026-12-21",
+    "last_update": "2026-12-24",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP300 分析報告",
+    "source": "EP1-EP301 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2842,
+    "total_entities": 2854,
     "total_relations": 911
   },
   "nodes": [
@@ -54632,9 +54632,10 @@
     },
     {
       "code": "INDUSTRY-SEMI",
-      "description": "主持人明確表示半導體這邊機會還是很多、對半導體絕對比較寬容正面、科技是未來主軸（rows 348–351）；屬對半導體產業的正面表態。不確定性邊界：他未指名個別半導體公司或 ETF、未揭露單一部位比重；同段也強調庫存能見度不足，僅為產業方向看法不是買進建議。",
+      "description": "主持人回答光通產業問題時明確說「就是我對半導體科技相關的」「你問我都只會看多啦」（rows 1519–1520），並在供應鏈更新指出 2024 年 CAPEX 可望不輸 2022、2023 見谷底、2024 可能高雙位數成長與 V 型反轉（rows 388–499）；屬對半導體產業的明確看多表態。不確定性邊界：他未指名個別半導體公司或 ETF、未揭露部位與比重，且提醒庫存與世界大戰等突發變數可能打亂推論，並非買進建議。",
       "eps": [
-        "EP299"
+        "EP299",
+        "EP301"
       ],
       "first_ep": "EP299",
       "id": "ep299-holding-8",
@@ -54817,6 +54818,156 @@
       "importance": "⭐⭐⭐⭐",
       "name": "特斯拉（TSLA）",
       "notion_id": "43db925882078140bee5d8811588c41a",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "原地盤整可以化解乖離。",
+      "eps": [
+        "EP301"
+      ],
+      "first_ep": "EP301",
+      "id": "ep301-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "盤整化解月線乖離",
+      "notion_id": "440b9258820781ffb03cc3c1d7f762ca",
+      "type": "🧠心法"
+    },
+    {
+      "description": "半導體庫存底部的國內共識是 23Q2。",
+      "eps": [
+        "EP301"
+      ],
+      "first_ep": "EP301",
+      "id": "ep301-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "半導體庫存底部在 23Q2",
+      "notion_id": "440b9258820781eba05bfd6ac5767203",
+      "type": "🧠心法"
+    },
+    {
+      "description": "金融股的債券認損可能只是暫時現象。",
+      "eps": [
+        "EP301"
+      ],
+      "first_ep": "EP301",
+      "id": "ep301-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "金融股債券認損可能只是暫時",
+      "notion_id": "440b9258820781cc960cdb541f5a7e67",
+      "type": "🧠心法"
+    },
+    {
+      "description": "概念股要看營收佔比與純度。",
+      "eps": [
+        "EP301"
+      ],
+      "first_ep": "EP301",
+      "id": "ep301-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "題材股要看營收佔比與純度",
+      "notion_id": "440b92588207813d895ede056dd46e1d",
+      "type": "🧠心法"
+    },
+    {
+      "description": "零槓買台指期是為了長期持有。",
+      "eps": [
+        "EP301"
+      ],
+      "first_ep": "EP301",
+      "id": "ep301-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "零槓買台指期是為了長期持有",
+      "notion_id": "440b92588207811b89fbf390531e04a1",
+      "type": "🧠心法"
+    },
+    {
+      "description": "失去信心時先縮小部位重建。",
+      "eps": [
+        "EP301"
+      ],
+      "first_ep": "EP301",
+      "id": "ep301-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "失去信心先縮小部位重建",
+      "notion_id": "440b9258820781c89968d6830ce51842",
+      "type": "🧠心法"
+    },
+    {
+      "code": "SECTOR-PANEL",
+      "description": "主持人談面板庫存改善、降價拋售到尾聲，認為明年 Q1「可能可以注意到面板的一個打底」，並說 TV 先、Monitor／NB 在後（rows 417–444）；屬明確的觀察研究表態。不確定性邊界：他同時質疑稼動率偏低、廠商未必大幅減產，價格可能只有打底而漲不上去，未指名個股也未揭露部位。",
+      "eps": [
+        "EP301"
+      ],
+      "first_ep": "EP301",
+      "id": "ep301-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "面板（產業）",
+      "notion_id": "440b9258820781e294c2c02ef1ffb6b8",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "SECTOR-FIN-BOND",
+      "description": "主持人說過去已講很多跟債券相關的金融股，「我覺得他們都是很有機會的」，並解釋帳上認損可能是暫時、降息後可回衝（rows 501–514）；屬對債券相關金融股族群的明確看多表態。不確定性邊界：他未指名個股、未揭露自身部位與比重，前提是降息與債券價格回升，且同段提醒 BNPL 可能踩雷、金融危機雖不預期但無法保證。",
+      "eps": [
+        "EP301"
+      ],
+      "first_ep": "EP301",
+      "id": "ep301-holding-3",
+      "importance": "⭐⭐⭐⭐",
+      "name": "債券相關金融股（金融股族群）",
+      "notion_id": "440b92588207818786f8e2db58dc9034",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "SECTOR-BNPL",
+      "description": "主持人說 BNPL（Buy now pay later）產業「我覺得有機會還是會踩到雷，會炸」，理由是它們的債券可能不是好東西（rows 529–534）；屬對 BNPL 產業的明確看空表態。不確定性邊界：他未指名具體 BNPL 公司或放空工具、未揭露部位，並以「有機會」表述機率性而非保證。",
+      "eps": [
+        "EP301"
+      ],
+      "first_ep": "EP301",
+      "id": "ep301-holding-4",
+      "importance": "⭐⭐⭐⭐",
+      "name": "BNPL（先買後付產業）",
+      "notion_id": "440b925882078143819cfc286053f94d",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "SECTOR-CEMENT-STEEL",
+      "description": "主持人說若中國以「精神勝利法」解封，「可以注意到一些，除了油之外的一些原物料，像水泥鋼鐵等等的都有機會」，可能在 Q2 跟半導體一起打底（rows 606–618）；屬有條件的觀察名單表態。不確定性邊界：一切以中國解封為前提，若沒有中國助攻他認為基建不用期待，二線廠 guidance 偏弱，未指名個股或揭露部位。",
+      "eps": [
+        "EP301"
+      ],
+      "first_ep": "EP301",
+      "id": "ep301-holding-5",
+      "importance": "⭐⭐⭐⭐",
+      "name": "水泥鋼鐵（原物料）",
+      "notion_id": "440b9258820781ddab3ccdd348fe25cf",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "SECTOR-CIS",
+      "description": "主持人談鏡頭廠之外「我會看CIS，就是一個鏡頭配一個CIS」，並說「CIS 我自己會覺得，可能機會會更多一些」（rows 1068–1072）；屬明確的觀察研究方向表態。不確定性邊界：他未指名 CIS 公司、未揭露部位或比重，只用「可能機會更多一些」表述，且前文提醒手機明年沒題材、VR 總量小。",
+      "eps": [
+        "EP301"
+      ],
+      "first_ep": "EP301",
+      "id": "ep301-holding-6",
+      "importance": "⭐⭐⭐⭐",
+      "name": "CIS（CMOS 影像感測器）",
+      "notion_id": "440b92588207810cb961c6e40384a786",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "SECTOR-OPTICAL-COMM",
+      "description": "主持人先說光通產業太廣、要問明確一點，接著說若指通訊相關「那當然是看多啊」（rows 1512–1520），與半導體科技同調；屬對通訊／光通相關的明確看多表態。不確定性邊界：他強調此產業範圍太大、未指名任何個股或光模組標的，也未揭露部位或比重，只給大方向看法，不是買進建議。",
+      "eps": [
+        "EP301"
+      ],
+      "first_ep": "EP301",
+      "id": "ep301-holding-7",
+      "importance": "⭐⭐⭐⭐",
+      "name": "光通訊（通訊相關）",
+      "notion_id": "440b9258820781ea94b7c4ecf30345d2",
       "type": "🏢公司/標的"
     }
   ]
