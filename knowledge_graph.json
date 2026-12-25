@@ -18946,9 +18946,9 @@
     "last_update": "2026-12-25",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP303 分析報告",
+    "source": "EP1-EP304 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2871,
+    "total_entities": 2882,
     "total_relations": 911
   },
   "nodes": [
@@ -55179,6 +55179,143 @@
       "importance": "⭐⭐⭐⭐",
       "name": "金融股（金融類股）",
       "notion_id": "441b9258820781fa93bbe4b33071139b",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "快樂是相對值",
+      "eps": [
+        "EP304"
+      ],
+      "first_ep": "EP304",
+      "id": "ep304-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "快樂是相對值",
+      "notion_id": "441b925882078183a55cdc2cb13a9fad",
+      "type": "🧠心法"
+    },
+    {
+      "description": "ChatGPT 商用是 AI 領域的催化劑",
+      "eps": [
+        "EP304"
+      ],
+      "first_ep": "EP304",
+      "id": "ep304-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "ChatGPT 是 AI 領域催化劑",
+      "notion_id": "441b92588207814eb2b2e12c74404dd4",
+      "type": "🧠心法"
+    },
+    {
+      "description": "AI 可能是第二個工業革命",
+      "eps": [
+        "EP304"
+      ],
+      "first_ep": "EP304",
+      "id": "ep304-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "AI 可能是第二個工業革命",
+      "notion_id": "441b92588207814891a9f2087b4f0418",
+      "type": "🧠心法"
+    },
+    {
+      "description": "U Pro 是大盤槓桿、TNF 是槓桿債",
+      "eps": [
+        "EP304"
+      ],
+      "first_ep": "EP304",
+      "id": "ep304-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "槓桿配置大好大壞",
+      "notion_id": "441b925882078103aeeee41b1bfc23c9",
+      "type": "🧠心法"
+    },
+    {
+      "description": "再生能源綠能絕對大看多",
+      "eps": [
+        "EP304"
+      ],
+      "first_ep": "EP304",
+      "id": "ep304-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "再生能源綠能絕對大看多",
+      "notion_id": "441b925882078131934ad9660f0b8d33",
+      "type": "🧠心法"
+    },
+    {
+      "description": "過度超前部署是壞習慣",
+      "eps": [
+        "EP304"
+      ],
+      "first_ep": "EP304",
+      "id": "ep304-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "過度超前部署是壞習慣",
+      "notion_id": "441b9258820781c8a9f2ec7f1eaf478a",
+      "type": "🧠心法"
+    },
+    {
+      "code": "THEME-AI",
+      "description": "主持人談 ChatGPT 與 AI 時明說「我覺得現在我們已經看到一個新的投資契機默默的展開」（row 238）、「我認為它是一個很大的對於AI領域來說的催化劑」（row 242），並總結 AI 是「非常大的趨勢」「不容忽視的一個重大機會」（rows 839–914）；屬對 AI 領域的明確看多表態。不確定性邊界：他未指名 AI 主題 ETF、未揭露自身部位與比重，只點名輝達是最相關標的且說估值偏高，並把 AI 視為長期趨勢，不是買進建議。",
+      "eps": [
+        "EP304"
+      ],
+      "first_ep": "EP304",
+      "id": "ep304-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "AI（人工智慧／AI 運算）",
+      "notion_id": "441b9258820781218c89f1e78d342b8a",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "US-NVDA",
+      "description": "主持人說「跟AI最相關的東西就是輝達...所以直接買NVIDIA。這個可能就是你對AI領域看好就這樣做」（rows 774–784），並在回答聽眾配置時說「輝達AMD STM 易發半導體 這都是好東西 這都是我喜歡的東西」（rows 932–938）；屬對輝達的明確正向表態。不確定性邊界：他同時提醒輝達估值偏高、只說對 AI 看好才這樣做，未揭露自身 NVIDIA 部位、金額或比重，不是買進建議。",
+      "eps": [
+        "EP304"
+      ],
+      "first_ep": "EP304",
+      "id": "ep304-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "輝達（NVIDIA，NVDA）",
+      "notion_id": "441b9258820781cc9dace06d0486f969",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "US-MSFT",
+      "description": "主持人列 AI 相關可投資標的時說「再來可能就是微軟。因為微軟跟OpenAI的合作算是非常密切的」（rows 785–807），並說明 Word／PowerPoint 導入 AI 的想像；屬把微軟列為明確研究／觀察對象的表態。不確定性邊界：他說的是「可能就是」，未明確看多、未揭露微軟部位或比重，並說 ChatGPT 回答投資問題仍不夠、要看 Earnings Call，不是買進建議。",
+      "eps": [
+        "EP304"
+      ],
+      "first_ep": "EP304",
+      "id": "ep304-holding-3",
+      "importance": "⭐⭐⭐⭐",
+      "name": "微軟（Microsoft，MSFT）",
+      "notion_id": "441b9258820781529a52faf9f17b234d",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "SECTOR-RENEWABLE",
+      "description": "主持人回答聽眾再生能源條例問題時直說「那這個絕對是大看多 再生能源綠能都是大看多」（rows 1588–1589），理由是蘋果等客戶要求供應鏈使用再生能源、台積電也要用綠電，並說產業與趨勢是對的（rows 1590–1626）；屬對再生能源／綠能產業的明確看多表態。不確定性邊界：他提醒有些風電公司帳戶有問題要小心、未指名個股或 ETF、未揭露部位與比重，且夾雜政策做多與全球趨勢的判斷，不是買進建議。",
+      "eps": [
+        "EP304"
+      ],
+      "first_ep": "EP304",
+      "id": "ep304-holding-4",
+      "importance": "⭐⭐⭐⭐",
+      "name": "再生能源／綠能（太陽能、風電）",
+      "notion_id": "441b9258820781f8b505fa789f1ce222",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "TWSE-1519-1513",
+      "description": "主持人說再生能源最近蠻多人在看，「像是華城、中興電都有相關的報告發出來，可以稍微的注意一下」（rows 1598–1600）；屬把華城／中興電列為明確觀察研究對象的表態。不確定性邊界：他只是說有報告、可以稍微注意，沒有揭露部位、價位或比重，也未明確看多，並提醒部分風電公司帳務有問題，不是買進建議。",
+      "eps": [
+        "EP304"
+      ],
+      "first_ep": "EP304",
+      "id": "ep304-holding-5",
+      "importance": "⭐⭐⭐⭐",
+      "name": "華城／中興電（再生能源供應鏈）",
+      "notion_id": "441b92588207810a9af2f9935871b4d1",
       "type": "🏢公司/標的"
     }
   ]
