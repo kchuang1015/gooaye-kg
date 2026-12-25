@@ -18946,9 +18946,9 @@
     "last_update": "2026-12-25",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP302 分析報告",
+    "source": "EP1-EP303 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2862,
+    "total_entities": 2871,
     "total_relations": 911
   },
   "nodes": [
@@ -53770,9 +53770,10 @@
     },
     {
       "code": "EQUITY",
-      "description": "主持人回答股票與債券的取捨時直接說「那我自己是選擇股票的部位還是會大一點」。這是對現行整體股票部位的直接自述，故接受為做多。不確定性邊界：只揭露股票部位仍大於債券、且相信指數長期向上，沒有揭露市場別、標的、權重、成本或進出時點，也不是給讀者的買賣建議。",
+      "description": "主持人說面對可能的狀況「我去做這樣的一個佈局」，要「加去多單」、把空單稍微撤掉一點，不要這麼多空單（rows 953–980）；屬對整體股票部位的現行做多自述。不確定性邊界：他沒說明加碼的市場別、標的、金額或比重，只說透過債券與金融類股保護下檔，且承認沒人可預測後面會否有壞事、看錯會停損。",
       "eps": [
-        "EP293"
+        "EP293",
+        "EP303"
       ],
       "first_ep": "EP293",
       "id": "ep293-holding-2",
@@ -55067,6 +55068,117 @@
       "importance": "⭐⭐⭐⭐",
       "name": "航運股（貨櫃航運）",
       "notion_id": "441b925882078108b7bfc9f2956c2cf3",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "黑天鵝你知道的話就不叫黑天鵝。",
+      "eps": [
+        "EP303"
+      ],
+      "first_ep": "EP303",
+      "id": "ep303-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "黑天鵝知道就不叫黑天鵝",
+      "notion_id": "441b92588207816e9f35f58b8f289bb3",
+      "type": "🧠心法"
+    },
+    {
+      "description": "美林鐘把投資與經濟週期分成四階段。",
+      "eps": [
+        "EP303"
+      ],
+      "first_ep": "EP303",
+      "id": "ep303-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "美林鐘四階段配置",
+      "notion_id": "441b92588207818a9361df6ffb1df992",
+      "type": "🧠心法"
+    },
+    {
+      "description": "金融族群可以挑 XLF ETF。",
+      "eps": [
+        "EP303"
+      ],
+      "first_ep": "EP303",
+      "id": "ep303-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "金融族群可以挑 XLF ETF",
+      "notion_id": "441b9258820781158468f849f5c536b6",
+      "type": "🧠心法"
+    },
+    {
+      "description": "把空單稍微撤掉一點。",
+      "eps": [
+        "EP303"
+      ],
+      "first_ep": "EP303",
+      "id": "ep303-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "把空單稍微撤掉一點",
+      "notion_id": "441b92588207812393a1ec291c2f88e6",
+      "type": "🧠心法"
+    },
+    {
+      "description": "定期定額直接硬幹過四個週期。",
+      "eps": [
+        "EP303"
+      ],
+      "first_ep": "EP303",
+      "id": "ep303-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "定期定額直接硬幹過四個週期",
+      "notion_id": "441b9258820781d8ba6eef54bd4ca726",
+      "type": "🧠心法"
+    },
+    {
+      "description": "溝通是有效的。",
+      "eps": [
+        "EP303"
+      ],
+      "first_ep": "EP303",
+      "id": "ep303-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "溝通是有效的",
+      "notion_id": "441b9258820781a9bbbdefe6d7bdb78b",
+      "type": "🧠心法"
+    },
+    {
+      "code": "ASSET-BOND",
+      "description": "主持人談債券配置時自述「我去壓債券」，並說無論衰退與否降息機率都高、覺得壓債券的勝率很高（rows 776–794），後續又說目前金融股跟債券本來不買的有買（rows 953–955）；屬對債券的現行做多部位自述。不確定性邊界：他未指名債券 ETF、天期、金額或比重，並說看錯會停損、不要把節目當報牌台，且提到身邊一位大哥已下車、債券與股票吸引力見仁見智。",
+      "eps": [
+        "EP303"
+      ],
+      "first_ep": "EP303",
+      "id": "ep303-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "債券（債券資產）",
+      "notion_id": "441b9258820781f1b282e91c691c7582",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "US-XLF",
+      "description": "主持人說不知道怎麼挑金融股可用 ETF，點名 XLF 是銀行金融相關的財經 ETF，「可以當成是一個參考指標」，最近在盤整末端、若突破可能真的要走進這個階段（rows 819–828）；屬明確的觀察研究表態。不確定性邊界：他強調只是參考指標、突破才確認，未揭露任何 XLF 部位，也不建議追價。",
+      "eps": [
+        "EP303"
+      ],
+      "first_ep": "EP303",
+      "id": "ep303-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "XLF（美國金融類股 ETF）",
+      "notion_id": "441b9258820781f987dee3aa72536d94",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "SECTOR-FINANCIALS",
+      "description": "主持人談目前部位時自述「除了金融股跟債券，本來不買的有買之外」，並說現在確實要壓 Financials、金融 ETF 若突破就有進攻意願，還用債券跟金融類股保護下檔（rows 811–980）；屬對金融股族群的現行做多部位自述。不確定性邊界：他未指名個股、未揭露金額與比重；金融 ETF 尚未突破，他說看錯會停損，且平常不喜歡金融股、只在有利可圖時配置。",
+      "eps": [
+        "EP303"
+      ],
+      "first_ep": "EP303",
+      "id": "ep303-holding-3",
+      "importance": "⭐⭐⭐⭐",
+      "name": "金融股（金融類股）",
+      "notion_id": "441b9258820781fa93bbe4b33071139b",
       "type": "🏢公司/標的"
     }
   ]
