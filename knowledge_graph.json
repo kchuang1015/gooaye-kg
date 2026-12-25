@@ -18941,14 +18941,14 @@
   "metadata": {
     "apply_authorized": false,
     "created": "2026-02-24",
-    "lastUpdated": "2026-12-24",
+    "lastUpdated": "2026-12-25",
     "last_repair": "2026-02-28",
-    "last_update": "2026-12-24",
+    "last_update": "2026-12-25",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP301 分析報告",
+    "source": "EP1-EP302 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2854,
+    "total_entities": 2862,
     "total_relations": 911
   },
   "nodes": [
@@ -54757,9 +54757,10 @@
     },
     {
       "code": "INDEX-TWSE",
-      "description": "主持人說通膨潮過去後指數可能到大家不敢想像的位置，接著明確表示台股加權指數之後上兩萬、三萬「我覺得都是會的」（rows 507–508）；屬對台股大盤的長線看多表態。不確定性邊界：他沒有給時間表、目標估值或持有工具，也承認過程可能先有超大型衰退與大跌，並非短線買點或保證。",
+      "description": "主持人在整理融資餘額（約 1600 億）與壽險買盤後說「我們目前看到的台股大盤，其實我覺得空間還很大的」，並認為壽險、外資等買盤尚未回補、後續仍有機會（rows 496–559）；屬對台股大盤的明確看多表態。不確定性邊界：他同時說聯準會與衰退嚴重度看不懂、後面可能還有一次回調，也沒給指數目標、工具或自身部位，不是買進建議。",
       "eps": [
-        "EP300"
+        "EP300",
+        "EP302"
       ],
       "first_ep": "EP300",
       "id": "ep300-holding-1",
@@ -54968,6 +54969,104 @@
       "importance": "⭐⭐⭐⭐",
       "name": "光通訊（通訊相關）",
       "notion_id": "440b9258820781ea94b7c4ecf30345d2",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "偏長線要盡量站在多方。",
+      "eps": [
+        "EP302"
+      ],
+      "first_ep": "EP302",
+      "id": "ep302-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "偏長線要盡量站在多方",
+      "notion_id": "441b9258820781138d0af72e8b578629",
+      "type": "🧠心法"
+    },
+    {
+      "description": "台股兩大買盤是融資與壽險。",
+      "eps": [
+        "EP302"
+      ],
+      "first_ep": "EP302",
+      "id": "ep302-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "台股兩大買盤是融資與壽險",
+      "notion_id": "441b9258820781c391abeba8a5cafe75",
+      "type": "🧠心法"
+    },
+    {
+      "description": "債券放到到期，有機會認列回沖。",
+      "eps": [
+        "EP302"
+      ],
+      "first_ep": "EP302",
+      "id": "ep302-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "債券放到到期有機會認列回沖",
+      "notion_id": "441b92588207819bacd6ffbdcba2adf1",
+      "type": "🧠心法"
+    },
+    {
+      "description": "這可能是很難得的財富重分配機會。",
+      "eps": [
+        "EP302"
+      ],
+      "first_ep": "EP302",
+      "id": "ep302-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "月K大回吐是財富重分配機會",
+      "notion_id": "441b92588207812497baf191ce9506bd",
+      "type": "🧠心法"
+    },
+    {
+      "description": "受 PTP 稅影響的人要趕快在今年賣掉。",
+      "eps": [
+        "EP302"
+      ],
+      "first_ep": "EP302",
+      "id": "ep302-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "PTP 稅要趕快在今年賣掉",
+      "notion_id": "441b9258820781d5b4d9e90fb6a06d33",
+      "type": "🧠心法"
+    },
+    {
+      "description": "聽巴菲特與 Peter Lynch 的，別太花心思在總經。",
+      "eps": [
+        "EP302"
+      ],
+      "first_ep": "EP302",
+      "id": "ep302-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "別太花心思在總經上面",
+      "notion_id": "441b925882078145b65ff1ec607c1b98",
+      "type": "🧠心法"
+    },
+    {
+      "code": "INDEX-US",
+      "description": "主持人接續台股大盤說「美股其實也差不多」，並以長期月線指出這是十二十年來少見的大幅回吐、若是有信仰的公司回檔是財富重分配機會（rows 560–594）；屬對美股大盤的明確看多表態。不確定性邊界：沒有指名 ETF、指數目標或自身部位，且他承認不知道股市會跌到什麼時候、也不知道 Fed 會怎麼做。",
+      "eps": [
+        "EP302"
+      ],
+      "first_ep": "EP302",
+      "id": "ep302-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "美股大盤（標普500／納斯達克）",
+      "notion_id": "441b9258820781ecb4b3ce7441257234",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "SECTOR-SHIPPING",
+      "description": "聽眾問航運股五年內還有沒有希望；主持人明說「航運就是一個，我一直都不太看好的東西啊」，認為它沒有特別技術含量、大航商與新船供給多，除非再遇到全球供應鏈緊急斷鏈，否則很難收復前高，「我自己猜測這個機率是很低」（rows 831–860）；屬對航運股的明確看空表態。不確定性邊界：他未指名任何航運公司或 ETF、未揭露放空部位，並自嘲 2021 年被當反指標；若出現新的全球斷鏈事件，論點可能失效。",
+      "eps": [
+        "EP302"
+      ],
+      "first_ep": "EP302",
+      "id": "ep302-holding-3",
+      "importance": "⭐⭐⭐⭐",
+      "name": "航運股（貨櫃航運）",
+      "notion_id": "441b925882078108b7bfc9f2956c2cf3",
       "type": "🏢公司/標的"
     }
   ]
