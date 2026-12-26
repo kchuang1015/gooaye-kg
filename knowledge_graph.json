@@ -18941,14 +18941,14 @@
   "metadata": {
     "apply_authorized": false,
     "created": "2026-02-24",
-    "lastUpdated": "2026-12-25",
+    "lastUpdated": "2026-12-26",
     "last_repair": "2026-02-28",
-    "last_update": "2026-12-25",
+    "last_update": "2026-12-26",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP304 分析報告",
+    "source": "EP1-EP305 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2882,
+    "total_entities": 2891,
     "total_relations": 911
   },
   "nodes": [
@@ -55316,6 +55316,117 @@
       "importance": "⭐⭐⭐⭐",
       "name": "華城／中興電（再生能源供應鏈）",
       "notion_id": "441b92588207810a9af2f9935871b4d1",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "均線只是參考基準",
+      "eps": [
+        "EP305"
+      ],
+      "first_ep": "EP305",
+      "id": "ep305-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "均線只是參考基準",
+      "notion_id": "442b92588207812bb55ce7945025ec6c",
+      "type": "🧠心法"
+    },
+    {
+      "description": "上帝視角事後論無意義",
+      "eps": [
+        "EP305"
+      ],
+      "first_ep": "EP305",
+      "id": "ep305-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "上帝視角的事後論沒有意義",
+      "notion_id": "442b9258820781f48ba6cf3653c7c4b2",
+      "type": "🧠心法"
+    },
+    {
+      "description": "通膨轉衰退論述展開",
+      "eps": [
+        "EP305"
+      ],
+      "first_ep": "EP305",
+      "id": "ep305-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "通膨轉衰退論述正式展開",
+      "notion_id": "442b9258820781c4b85de1b2f57e0dee",
+      "type": "🧠心法"
+    },
+    {
+      "description": "成長股殺到超便宜",
+      "eps": [
+        "EP305"
+      ],
+      "first_ep": "EP305",
+      "id": "ep305-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "成長股已殺到超級便宜",
+      "notion_id": "442b9258820781fda774e489f42416f7",
+      "type": "🧠心法"
+    },
+    {
+      "description": "黑天鵝在風平浪靜時出現",
+      "eps": [
+        "EP305"
+      ],
+      "first_ep": "EP305",
+      "id": "ep305-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "黑天鵝總在風平浪靜時出現",
+      "notion_id": "442b9258820781beb205de2f03a5c447",
+      "type": "🧠心法"
+    },
+    {
+      "description": "建議七三配",
+      "eps": [
+        "EP305"
+      ],
+      "first_ep": "EP305",
+      "id": "ep305-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "兩億資產建議七三配",
+      "notion_id": "442b925882078102bb38daccacab323f",
+      "type": "🧠心法"
+    },
+    {
+      "code": "TWSE-9921",
+      "description": "主持人以巨大為傳產庫存與票期展延 45 天的案例，明說它可以「當成是觀察指標」（rows 403–414），並下結論「我認為是不會的」——巨大不會因這次現金流卡住（row 624），且是「業界之王」（row 707）；屬明確的觀察研究表態。不確定性邊界：他明說「也不是鼓勵你說一定要抄底」（row 749）、「這不是我很熟悉的產業」（row 750），未揭露部位、價位或比重，不是買進建議。",
+      "eps": [
+        "EP305"
+      ],
+      "first_ep": "EP305",
+      "id": "ep305-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "巨大機械（Giant，9921）",
+      "notion_id": "442b925882078173bb05c8e233b7d080",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "STYLE-GROWTH",
+      "description": "主持人說高利率之下「成長股現在都會被殺到 Dirt Cheap 的價格」，量化看「成長股是殺到超級便宜的水位了」，並相信「未來有朝一日」成長股會再起（rows 1166–1184）；屬對成長股群體的明確看多表態。不確定性邊界：他強調「只是不會是在短期內」，前提是聯準會不再鎖太久或開始降息，並說新創、未獲利公司壓力仍大，未指名個股或 ETF，也未揭露部位。",
+      "eps": [
+        "EP305"
+      ],
+      "first_ep": "EP305",
+      "id": "ep305-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "成長股（Growth Stocks）",
+      "notion_id": "442b9258820781c3a86fd1da9732155b",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "SECTOR-MEMORY",
+      "description": "主持人回答記憶體廠與設備商差異時直說「記憶體就是他媽一片血海」，並把原因歸於中國競爭者大量切入（rows 1263–1276）；屬對記憶體產業的明確看空表態。不確定性邊界：他同時說「後面局勢很難講」，未指名個股或放空工具，也未揭露部位，並說記憶體與設備商同為寡佔，不是買賣建議。",
+      "eps": [
+        "EP305"
+      ],
+      "first_ep": "EP305",
+      "id": "ep305-holding-3",
+      "importance": "⭐⭐⭐⭐",
+      "name": "記憶體（DRAM／NAND）",
+      "notion_id": "442b925882078158abeee34e893dd498",
       "type": "🏢公司/標的"
     }
   ]
