@@ -18946,9 +18946,9 @@
     "last_update": "2026-12-26",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP305 分析報告",
+    "source": "EP1-EP306 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2891,
+    "total_entities": 2899,
     "total_relations": 911
   },
   "nodes": [
@@ -55427,6 +55427,104 @@
       "importance": "⭐⭐⭐⭐",
       "name": "記憶體（DRAM／NAND）",
       "notion_id": "442b925882078158abeee34e893dd498",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "部位不應持續加大",
+      "eps": [
+        "EP306"
+      ],
+      "first_ep": "EP306",
+      "id": "ep306-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "不要再把部位加大",
+      "notion_id": "442b9258820781449b66d32e12749fa6",
+      "type": "🧠心法"
+    },
+    {
+      "description": "誠信問題來自火燒屁股",
+      "eps": [
+        "EP306"
+      ],
+      "first_ep": "EP306",
+      "id": "ep306-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "火燒屁股的誠信問題",
+      "notion_id": "442b92588207815b80d2f9c8459f99a8",
+      "type": "🧠心法"
+    },
+    {
+      "description": "現在不要亂開槓桿",
+      "eps": [
+        "EP306"
+      ],
+      "first_ep": "EP306",
+      "id": "ep306-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "現在不要亂開槓桿",
+      "notion_id": "442b9258820781239546cb3633c5057d",
+      "type": "🧠心法"
+    },
+    {
+      "description": "市場效率比你想得快",
+      "eps": [
+        "EP306"
+      ],
+      "first_ep": "EP306",
+      "id": "ep306-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "市場效率比你想得快",
+      "notion_id": "442b92588207811c813bec4bd7eae305",
+      "type": "🧠心法"
+    },
+    {
+      "description": "社群只展示高光時刻",
+      "eps": [
+        "EP306"
+      ],
+      "first_ep": "EP306",
+      "id": "ep306-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "社群只展示高光時刻",
+      "notion_id": "442b9258820781e4aa4bfd8f25681756",
+      "type": "🧠心法"
+    },
+    {
+      "description": "AI 可能取代研究員與經理人",
+      "eps": [
+        "EP306"
+      ],
+      "first_ep": "EP306",
+      "id": "ep306-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "AI 取代不了眼光",
+      "notion_id": "442b925882078172811cd23f64050403",
+      "type": "🧠心法"
+    },
+    {
+      "code": "US-TSLA",
+      "description": "主持人談馬斯克賣股與特斯拉股價（rows 71–91），在 row 89 明說自己「身為股東」，並在 row 90 說對特斯拉「我就選擇不要去碰他，就放著啦」，屬直接現有持股（current long exposure）表態。不確定性邊界：他同時說馬斯克持續賣股是「目前可能市場上最大的一個利空」、可能出現「甜甜價」，並說自己不會再持續加大部位（row 90）；未揭露持股比重、成本或賣出計畫，不是買進建議。",
+      "eps": [
+        "EP306"
+      ],
+      "first_ep": "EP306",
+      "id": "ep306-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "特斯拉（Tesla，TSLA）",
+      "notion_id": "442b9258820781e28ab9d741e4145275",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "SECTOR-CEMENT",
+      "description": "主持人說台泥與亞泥有很多直接出貨中國、占比高，「接下來可以去看說，有沒有機會去受惠到中國的這一段」，並說第一季會把焦點放在原物料、希望找短線機會（rows 112–114）；屬明確的觀察研究表態。不確定性邊界：他用「可以去看說」「希望可以找一些」的試探語氣，並提醒中國救市題材很多已先反應（散裝已漲一兩週，row 110）、鋼鐵要看全球擴大投資才有機會（row 112），未揭露部位、價位或比重，不是買進建議。",
+      "eps": [
+        "EP306"
+      ],
+      "first_ep": "EP306",
+      "id": "ep306-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "水泥（台泥／亞泥）",
+      "notion_id": "442b925882078125b403f32b45242715",
       "type": "🏢公司/標的"
     }
   ]
