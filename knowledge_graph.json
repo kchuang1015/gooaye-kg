@@ -18946,9 +18946,9 @@
     "last_update": "2026-12-26",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP307 分析報告",
+    "source": "EP1-EP308 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2905,
+    "total_entities": 2925,
     "total_relations": 911
   },
   "nodes": [
@@ -55600,6 +55600,260 @@
       "name": "拉高緊急預備金",
       "notion_id": "442b92588207811d919ce67ee6bafd14",
       "type": "🧠心法"
+    },
+    {
+      "description": "短線題材不是長期投資",
+      "eps": [
+        "EP308"
+      ],
+      "first_ep": "EP308",
+      "id": "ep308-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "短線題材不是長期投資",
+      "notion_id": "442b925882078188a311e032b8e13a4e",
+      "type": "🧠心法"
+    },
+    {
+      "description": "成長股轉價值股邏輯",
+      "eps": [
+        "EP308"
+      ],
+      "first_ep": "EP308",
+      "id": "ep308-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "成長股轉價值股邏輯",
+      "notion_id": "442b9258820781b6b992e415a6d0e464",
+      "type": "🧠心法"
+    },
+    {
+      "description": "不要跟股票談戀愛",
+      "eps": [
+        "EP308"
+      ],
+      "first_ep": "EP308",
+      "id": "ep308-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "不要跟股票談戀愛",
+      "notion_id": "442b9258820781dda53ee576524c4b15",
+      "type": "🧠心法"
+    },
+    {
+      "description": "資金控管鎖住部位",
+      "eps": [
+        "EP308"
+      ],
+      "first_ep": "EP308",
+      "id": "ep308-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "資金控管鎖住部位",
+      "notion_id": "442b92588207815f97ddc7c1dd6fac59",
+      "type": "🧠心法"
+    },
+    {
+      "description": "投資是多因子疊加",
+      "eps": [
+        "EP308"
+      ],
+      "first_ep": "EP308",
+      "id": "ep308-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "投資是多因子疊加",
+      "notion_id": "442b925882078172ad81c44ad903d346",
+      "type": "🧠心法"
+    },
+    {
+      "description": "凱因斯選美理論",
+      "eps": [
+        "EP308"
+      ],
+      "first_ep": "EP308",
+      "id": "ep308-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "凱因斯選美理論",
+      "notion_id": "442b92588207815fac91c284f2dba4ff",
+      "type": "🧠心法"
+    },
+    {
+      "code": "SECTOR-RAW-MATERIALS",
+      "description": "主持人說「我現在手上自己在弄的東西,就是原物料啦,中國解封的東西」，並點名散裝、水泥鋼鐵已有動靜（rows 30–31）；屬現行做多部位自述。不確定性邊界：他明說這是短期題材、「不是什麼長期投資」、不認為會過前高，且「這種東西我是不可能常抱的」；未揭露個股、價位或比重，不是買進建議。",
+      "eps": [
+        "EP308"
+      ],
+      "first_ep": "EP308",
+      "id": "ep308-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "原物料（散裝／水泥鋼鐵）",
+      "notion_id": "442b92588207814a8e22ed047bcd5b3e",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "THEME-CHINA-REOPENING",
+      "description": "主持人說「我現在手上自己在弄的東西,就是原物料啦,中國解封的東西」，並在 rows 44–51 談中國解封節奏與消費復甦；屬現行做多部位自述。不確定性邊界：他明說短線題材、不認為會過前高、不可能常抱，且中國解封後消費可能不如預期；未揭露個股、價位或比重，不是買進建議。",
+      "eps": [
+        "EP308"
+      ],
+      "first_ep": "EP308",
+      "id": "ep308-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "中國解封（短期題材）",
+      "notion_id": "442b925882078156bf5ced514f8a259c",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "SECTOR-RECLAIMED-WAFER",
+      "description": "主持人談明年機會時說「目前就是看到,再生晶圓可能有些機會」，並說三奈米廠啟用後用量可能放量（rows 31–32）；屬明確觀察研究表態。不確定性邊界：中砂法說與市場預期有落差、市場開始懷疑成長幅度，現價是否已反映不確定；未揭露部位，不是買進建議。",
+      "eps": [
+        "EP308"
+      ],
+      "first_ep": "EP308",
+      "id": "ep308-holding-3",
+      "importance": "⭐⭐⭐⭐",
+      "name": "再生晶圓（中砂）",
+      "notion_id": "442b9258820781149686f6530678e733",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "SECTOR-SERVER-AUTO",
+      "description": "主持人說「有些東西是會長多啦,伺服器跟車用是長多,沒有問題」，但短期找不到刺激股價的理由（row 36）；屬對伺服器與車用需求的明確長期看多表態。不確定性邊界：他強調短期無催化劑、未來不確定性太高，未指名個股或 ETF，也未揭露部位，不是買進建議。",
+      "eps": [
+        "EP308"
+      ],
+      "first_ep": "EP308",
+      "id": "ep308-holding-4",
+      "importance": "⭐⭐⭐⭐",
+      "name": "伺服器與車用（長多）",
+      "notion_id": "442b9258820781f5b77edcd591feaf6b",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "THEME-CHINA-CONSUMPTION",
+      "description": "主持人說若中國政府大量補貼消費電子、降準放流動性，有可能拉一波，「接下來可能就看中國這邊,有沒有機會,帶動一下消費」（rows 49–51）；屬明確觀察研究表態。不確定性邊界：他先說中國人沒錢、短期可能看不到報復性消費，補貼仍是假設；未指名標的或揭露部位，不是買進建議。",
+      "eps": [
+        "EP308"
+      ],
+      "first_ep": "EP308",
+      "id": "ep308-holding-5",
+      "importance": "⭐⭐⭐⭐",
+      "name": "中國消費（解封後消費復甦）",
+      "notion_id": "442b9258820781d19192c7ea9800006f",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "FR-CA",
+      "description": "主持人說太太選股第一檔挑家樂福、可能要在歐股買，並說已為太太開戶、將照其指示以一千萬元買入一籃子（rows 52–54）；屬現行做多部位（家戶帳戶）表態。不確定性邊界：這是太太的選股實驗、部分標的可能買不到，未揭露實際成交、比重與成本，不是買進建議。",
+      "eps": [
+        "EP308"
+      ],
+      "first_ep": "EP308",
+      "id": "ep308-holding-6",
+      "importance": "⭐⭐⭐⭐",
+      "name": "家樂福（Carrefour）",
+      "notion_id": "442b9258820781f894a2f5af9c426dad",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "US-COST",
+      "description": "主持人說太太選股第二檔是好市多；他自述之前買過但被洗掉（rows 54–55），這次納入一千萬元帳戶的買入清單（rows 52–53）；屬現行做多部位表態。不確定性邊界：他自述對好市多信仰不足、曾賣掉後狂噴，未揭露新部位比重或成本，不是買進建議。",
+      "eps": [
+        "EP308"
+      ],
+      "first_ep": "EP308",
+      "id": "ep308-holding-7",
+      "importance": "⭐⭐⭐⭐",
+      "name": "好市多（Costco，COST）",
+      "notion_id": "442b9258820781fc9e6af7e28080e7b7",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "TWSE-8454",
+      "description": "主持人說太太認為 Momo 會統一整個電商（rows 55–57），納入一千萬元帳戶的買入清單（rows 52–53）；屬現行做多部位表態。不確定性邊界：他明說這些是太太的說法、自己沒有去考證，未揭露比重或成本，不是買進建議。",
+      "eps": [
+        "EP308"
+      ],
+      "first_ep": "EP308",
+      "id": "ep308-holding-8",
+      "importance": "⭐⭐⭐⭐",
+      "name": "富邦媒（Momo，8454）",
+      "notion_id": "442b9258820781b28499db07f9bf19f6",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "US-KO",
+      "description": "主持人說太太選股包含可口可樂、是兩人最愛喝的飲料（row 57），納入一千萬元帳戶的買入清單（rows 52–53）；屬現行做多部位表態。不確定性邊界：選股理由偏生活化、未做財報考證，未揭露比重或成本，不是買進建議。",
+      "eps": [
+        "EP308"
+      ],
+      "first_ep": "EP308",
+      "id": "ep308-holding-9",
+      "importance": "⭐⭐⭐⭐",
+      "name": "可口可樂（Coca-Cola，KO）",
+      "notion_id": "442b925882078139812bec33e70f980f",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "TWSE-5904",
+      "description": "主持人說太太選股包含寶雅、認為很有機會（rows 57–59），納入一千萬元帳戶的買入清單（rows 52–53）；屬現行做多部位表態。不確定性邊界：他自述寶雅前面已走過一波，未揭露比重或成本，不是買進建議。",
+      "eps": [
+        "EP308"
+      ],
+      "first_ep": "EP308",
+      "id": "ep308-holding-10",
+      "importance": "⭐⭐⭐⭐",
+      "name": "寶雅（5904）",
+      "notion_id": "442b9258820781d5a371d088747927ab",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "TWSE-6469",
+      "description": "主持人說太太選股包含大樹藥局、認為很有機會；他自述大樹已經炒過一輪（rows 58–59），納入一千萬元帳戶的買入清單（rows 52–53）；屬現行做多部位表態。不確定性邊界：他明說大樹已炒過一輪，未揭露比重或成本，不是買進建議。",
+      "eps": [
+        "EP308"
+      ],
+      "first_ep": "EP308",
+      "id": "ep308-holding-11",
+      "importance": "⭐⭐⭐⭐",
+      "name": "大樹藥局（6469）",
+      "notion_id": "442b9258820781239d56d6f0c21d059d",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "ES-ITX",
+      "description": "主持人說太太選股提到 Zara，但不確定買不買得到，且太太認為 UNIQLO 比 Zara 好一些（row 60），納入一千萬元帳戶的買入清單（rows 52–53）；屬現行做多部位表態。不確定性邊界：不確定是否能買到、未揭露比重或成本，不是買進建議。",
+      "eps": [
+        "EP308"
+      ],
+      "first_ep": "EP308",
+      "id": "ep308-holding-12",
+      "importance": "⭐⭐⭐⭐",
+      "name": "Zara（Inditex）",
+      "notion_id": "442b92588207811aa6abc6c28861d9e7",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "JP-9983",
+      "description": "主持人說太太選股 UNIQLO 買得到、且太太認為 UNIQLO 比 Zara 好一些（row 60），納入一千萬元帳戶的買入清單（rows 52–53）；屬現行做多部位表態。不確定性邊界：未揭露比重或成本、屬太太選股實驗，不是買進建議。",
+      "eps": [
+        "EP308"
+      ],
+      "first_ep": "EP308",
+      "id": "ep308-holding-13",
+      "importance": "⭐⭐⭐⭐",
+      "name": "UNIQLO（Fast Retailing）",
+      "notion_id": "442b9258820781c69a88febbfcd5d6ef",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "US-MCD",
+      "description": "主持人說太太選股最後一檔是麥當勞（row 60），納入一千萬元帳戶的買入清單（rows 52–53）；屬現行做多部位表態。不確定性邊界：選股理由為生活化消費經驗，未揭露比重或成本，不是買進建議。",
+      "eps": [
+        "EP308"
+      ],
+      "first_ep": "EP308",
+      "id": "ep308-holding-14",
+      "importance": "⭐⭐⭐⭐",
+      "name": "麥當勞（McDonald's，MCD）",
+      "notion_id": "442b925882078147ba56d518dffb6379",
+      "type": "🏢公司/標的"
     }
   ]
 }
