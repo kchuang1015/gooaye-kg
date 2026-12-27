@@ -18946,9 +18946,9 @@
     "last_update": "2026-12-27",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP311 分析報告",
+    "source": "EP1-EP312 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2959,
+    "total_entities": 2975,
     "total_relations": 911
   },
   "nodes": [
@@ -26488,16 +26488,17 @@
     },
     {
       "category": "🧠 投資心理",
-      "description": "理解原則的前因後果，再建立適合自己的方法與方向。",
+      "description": "不要把任何人當神",
       "eps": [
-        "EP69"
+        "EP69",
+        "EP312"
       ],
       "first_ep": "EP69",
       "id": "ep69-no-guru",
       "importance": "⭐⭐⭐",
       "name": "不要把任何人當神",
       "notion_id": "3abb9258820781c7bb81f18d1fe28009",
-      "type": "💡概念"
+      "type": "🧠心法"
     },
     {
       "category": "🛡️ 風險管理",
@@ -55269,10 +55270,11 @@
     },
     {
       "code": "US-NVDA",
-      "description": "主持人回顧美股持股時把輝達列為抱得痛苦的持股之一（rows 958–999），並說接下來一兩年會有很強勁的 AI 潮、願意開始慢慢加碼輝達（rows 1076–1090）；屬現行做多部位與加碼表態。不確定性邊界：他坦言輝達估值仍高、不知道底部在哪，且深不見底時不會去補，未揭露比重與成本，不是買進建議。",
+      "description": "說「輝達就自己認為比較有機會噴」，因為題材完全搭到、車用仍旺，現在市場最香的是 AI，多頭回來時應該「all eyes on AI」（rows 311–319）；屬明確看多表態。不確定性邊界：他說這是自己的猜測，未揭露部位、價位或比重，且是回應聽眾時的市場預期，不是買進建議。",
       "eps": [
         "EP304",
-        "EP309"
+        "EP309",
+        "EP312"
       ],
       "first_ep": "EP304",
       "id": "ep304-holding-2",
@@ -55505,12 +55507,13 @@
     },
     {
       "code": "US-TSLA",
-      "description": "談馬斯克財務狀況與特斯拉股價時自述「要不是我自己有投資特斯拉」，並討論馬斯克股權質押、賣股與 Margin Call 爭議（rows 299–571）；屬現行做多部位自述。不確定性邊界：他未揭露比重與成本，並說馬斯克是否被 Margin Call「介於有跟沒有之間」、要等下一次 10-K 才知，報導與反方說法都可能有誤，不是買進建議。",
+      "description": "回應聽眾祝福時說特斯拉降價的新聞「是一個利多」，不解為何市場當利空，理由是毛利高可支撐降價、長期競爭力仍在（rows 269–284）；屬明確看多表態。不確定性邊界：他說特斯拉要 V 還需要時間、前面賣壓太重，也明說不是保證特斯拉會走出來，未揭露部位或價位，不是買進建議。",
       "eps": [
         "EP306",
         "EP307",
         "EP309",
-        "EP310"
+        "EP310",
+        "EP312"
       ],
       "first_ep": "EP306",
       "id": "ep306-holding-1",
@@ -56282,6 +56285,209 @@
       "importance": "⭐⭐⭐⭐",
       "name": "科技股（主持人能力圈持倉）",
       "notion_id": "443b92588207811ba02be66f1b7dadc1",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "市場反應像兩階段認證",
+      "eps": [
+        "EP312"
+      ],
+      "first_ep": "EP312",
+      "id": "ep312-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "市場反應像兩階段認證",
+      "notion_id": "443b9258820781788245fddfe435e4c1",
+      "type": "🧠心法"
+    },
+    {
+      "description": "父母彼此才是重心",
+      "eps": [
+        "EP312"
+      ],
+      "first_ep": "EP312",
+      "id": "ep312-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "父母彼此才是重心",
+      "notion_id": "443b9258820781859309cead8a22233e",
+      "type": "🧠心法"
+    },
+    {
+      "description": "基本面分析最重要",
+      "eps": [
+        "EP312"
+      ],
+      "first_ep": "EP312",
+      "id": "ep312-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "基本面分析最重要",
+      "notion_id": "443b9258820781948996e1af0f02d0c9",
+      "type": "🧠心法"
+    },
+    {
+      "description": "市場永遠是對的只是部分正確",
+      "eps": [
+        "EP312"
+      ],
+      "first_ep": "EP312",
+      "id": "ep312-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "市場只是部分正確",
+      "notion_id": "443b925882078177bd49dac3b73492b2",
+      "type": "🧠心法"
+    },
+    {
+      "description": "成功學沒用是因為時代背景",
+      "eps": [
+        "EP312"
+      ],
+      "first_ep": "EP312",
+      "id": "ep312-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "成功學受時代背景限制",
+      "notion_id": "443b92588207812fb8c2ff263516abca",
+      "type": "🧠心法"
+    },
+    {
+      "code": "MARKET-TW",
+      "description": "說台股真的很強、站上 450 壓力後「我覺得下禮拜精彩可期，就看有沒有一波攻上去的機會」，並說這裡是「表態的位置」、有進攻意願（rows 24–30）；屬明確看多台股表態。不確定性邊界：他同時提醒年假前資金收斂、丙種資金撤出與期貨保證金調高，若沒有消息支撐未必續攻，且未揭露部位比重，不是買進建議。",
+      "eps": [
+        "EP312"
+      ],
+      "first_ep": "EP312",
+      "id": "ep312-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "台股（站上 450 後偏多）",
+      "notion_id": "443b92588207815e8f61c53675b97882",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "INDEX-TAIFEX-FUTURES",
+      "description": "說自己的台指期 covered call（一口大台配四口 sell call）部位已直接回補，決定下週不再賣 call、「等於說我完全就站在多方」，並說現在應該是繼續買標的（rows 31–37）；屬現行台指期部位調整與偏多自述。不確定性邊界：他未揭露口數、成本與實際部位大小，自述只是自己的意見，市場仍可能因消息面或長假因素變盤，不是買進建議。",
+      "eps": [
+        "EP312"
+      ],
+      "first_ep": "EP312",
+      "id": "ep312-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "台指期（covered call 回補、轉偏多）",
+      "notion_id": "443b9258820781f9bb56c717aa4a2fa9",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "SECTOR-MEMORY",
+      "description": "說記憶體現在是十幾年來最糟的時刻、景氣循環股要買在高本益比，結論是「所以我覺得記憶體可以稍微注意一下」，並說一線廠若耐得住風寒「會是蠻有機會的」（rows 40–45）；屬明確關注研究表態。不確定性邊界：他說沒人知道底在哪、可能再殺一兩成，二線廠在景氣調整中可能被淘汰，且未指明個股、價位或部位，不是買進建議。",
+      "eps": [
+        "EP312"
+      ],
+      "first_ep": "EP312",
+      "id": "ep312-holding-3",
+      "importance": "⭐⭐⭐⭐",
+      "name": "記憶體產業（景氣循環低檔）",
+      "notion_id": "443b925882078102b6f2f8d75214e518",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "SECTOR-IC-DESIGN",
+      "description": "說除了記憶體之外「我自己可能還是比較傾向去往 IC Design 的方向去找，包含說像是台股美股都是這樣子」，並說美股有在看 Lattice、Marvell 等小型 IC Design（rows 45–46）；屬明確觀察研究方向表態。不確定性邊界：他未指名單一標的或部位，只說是自己會去找的方向，且 Marvell 目前表現較差，不是買進建議。",
+      "eps": [
+        "EP312"
+      ],
+      "first_ep": "EP312",
+      "id": "ep312-holding-4",
+      "importance": "⭐⭐⭐⭐",
+      "name": "IC Design（台股／美股）",
+      "notion_id": "443b925882078180a28df13bc0c80dfc",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "US-LSCC",
+      "description": "說美股有在看幾個較小家的 IC Design、點名 Lattice，並說 FPGA 相關公司「大家可以注意」、用量後面應該會提升，最後說「我在關注這些公司，可能找到機會，我想要去介入它」（rows 45–46）；屬明確觀察研究表態。不確定性邊界：尚未持有、未給目標價或進場時點，也說不是報牌，只是研究名單，不是買進建議。",
+      "eps": [
+        "EP312"
+      ],
+      "first_ep": "EP312",
+      "id": "ep312-holding-5",
+      "importance": "⭐⭐⭐⭐",
+      "name": "Lattice Semiconductor（FPGA）",
+      "notion_id": "443b9258820781e18c8bebef9c8ec782",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "US-AMD",
+      "description": "說 AI 硬體需求實打實，除了輝達之外其他公司會更快介入，「像是 AMD，可能就可以稍微注意一下」，並說輝達在 AI 領域吃掉九成以上（rows 47–48）；屬明確關注表態。不確定性邊界：只是「可以稍微注意」，未揭露部位、價位或進場條件，不是買進建議。",
+      "eps": [
+        "EP312"
+      ],
+      "first_ep": "EP312",
+      "id": "ep312-holding-6",
+      "importance": "⭐⭐⭐⭐",
+      "name": "AMD（AI 硬體）",
+      "notion_id": "443b92588207819fa2a6e38c4a8253ea",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "INDEX-SEMICONDUCTOR-FUTURES",
+      "description": "說除了 IC Design 之外「我也直接壓了半導體期，這已經買了一陣子了，買了好幾個月了」，以整體族群押景氣循環，並明說「這是我做多的一個東西」（rows 49–50）；屬現行做多部位自述。不確定性邊界：他未指明半導體期的具體商品、口數與成本，只說以族群提高勝率，且仍可能再跌，不是買進建議。",
+      "eps": [
+        "EP312"
+      ],
+      "first_ep": "EP312",
+      "id": "ep312-holding-7",
+      "importance": "⭐⭐⭐⭐",
+      "name": "半導體期（景氣循環做多）",
+      "notion_id": "443b9258820781d58743d4478bd37ba3",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "SECTOR-BIOTECH",
+      "description": "說做空的東西「偏向是生技跟運輸相關的，這個是我目前手上的東西」，並表示會繼續把空單往下調（rows 50–52）；屬現行放空部位自述。不確定性邊界：他未指名個股、口數或價位，且同時說正在降低空方部位，不是放空建議。",
+      "eps": [
+        "EP312"
+      ],
+      "first_ep": "EP312",
+      "id": "ep312-holding-8",
+      "importance": "⭐⭐⭐⭐",
+      "name": "生技（做空部位）",
+      "notion_id": "443b92588207816e86b7cd37b275686e",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "SECTOR-TRANSPORT",
+      "description": "說做空的東西除了生技，「運輸相關的，這個是我目前手上的東西」，並說會把做空部位繼續往下降（rows 50–52）；屬現行放空部位自述。不確定性邊界：他未指名個股、口數或價位，且同時說正在降低空方部位，不是放空建議。",
+      "eps": [
+        "EP312"
+      ],
+      "first_ep": "EP312",
+      "id": "ep312-holding-9",
+      "importance": "⭐⭐⭐⭐",
+      "name": "運輸（做空部位）",
+      "notion_id": "443b9258820781b98ba0c55ed7ad31f2",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "SECTOR-DATA-CENTER-SERVER",
+      "description": "說 Data Center 下修「上新聞之後，我反而覺得，你要找地方買，就是反過來」，點名嘉澤、緯穎、建設等跌下後很多人會找機會補，並說看好長期的東西「其實應該是站在買方」（rows 54–56）；屬明確轉多表態。不確定性邊界：他上一集才短線看空、也自述判斷有時會錯，未揭露部位、價位與比重，不是買進建議。",
+      "eps": [
+        "EP312"
+      ],
+      "first_ep": "EP312",
+      "id": "ep312-holding-10",
+      "importance": "⭐⭐⭐⭐",
+      "name": "資料中心／伺服器（上新聞後轉買方）",
+      "notion_id": "443b9258820781529c74d8d04554a3f9",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "THEME-AI",
+      "description": "說多頭回來時應該 all eyes on AI、「所以 AI 應該有機會變成一個主流股」，認為 AI 會變成主流題材（rows 314–319）；屬明確看多 AI 題材表態。不確定性邊界：他說是自己的猜測、前提是多頭回來，未指明個股、價位或部位，不是買進建議。",
+      "eps": [
+        "EP312"
+      ],
+      "first_ep": "EP312",
+      "id": "ep312-holding-13",
+      "importance": "⭐⭐⭐⭐",
+      "name": "AI 題材（主流股）",
+      "notion_id": "443b92588207818bba56d6a27fd03cd1",
       "type": "🏢公司/標的"
     }
   ]
