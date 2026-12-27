@@ -18946,9 +18946,9 @@
     "last_update": "2026-12-27",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP310 分析報告",
+    "source": "EP1-EP311 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2951,
+    "total_entities": 2959,
     "total_relations": 911
   },
   "nodes": [
@@ -56184,6 +56184,104 @@
       "importance": "⭐⭐⭐⭐",
       "name": "台指期（無限轉倉、槓桿 90–110%）",
       "notion_id": "443b9258820781b6822ee6ad808796e4",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "壞消息大多是已知",
+      "eps": [
+        "EP311"
+      ],
+      "first_ep": "EP311",
+      "id": "ep311-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "壞消息大多是已知",
+      "notion_id": "443b9258820781559e31f6a1a8e13169",
+      "type": "🧠心法"
+    },
+    {
+      "description": "要多空配置才活得下去",
+      "eps": [
+        "EP311"
+      ],
+      "first_ep": "EP311",
+      "id": "ep311-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "要多空配置才活得下去",
+      "notion_id": "443b92588207812cb564e7eb4dfb201b",
+      "type": "🧠心法"
+    },
+    {
+      "description": "做自己舒服的事",
+      "eps": [
+        "EP311"
+      ],
+      "first_ep": "EP311",
+      "id": "ep311-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "做自己舒服的事",
+      "notion_id": "443b925882078120a9c4fb11244e6b75",
+      "type": "🧠心法"
+    },
+    {
+      "description": "沒有東西永垂不朽",
+      "eps": [
+        "EP311"
+      ],
+      "first_ep": "EP311",
+      "id": "ep311-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "沒有東西永垂不朽",
+      "notion_id": "443b925882078157a78fdfdff3358289",
+      "type": "🧠心法"
+    },
+    {
+      "description": "超出能力圈不碰",
+      "eps": [
+        "EP311"
+      ],
+      "first_ep": "EP311",
+      "id": "ep311-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "超出能力圈不碰",
+      "notion_id": "443b925882078126911be829aecf8c5f",
+      "type": "🧠心法"
+    },
+    {
+      "description": "信任感就是互相尊重",
+      "eps": [
+        "EP311"
+      ],
+      "first_ep": "EP311",
+      "id": "ep311-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "信任感就是互相尊重",
+      "notion_id": "443b925882078105b17ed4c598d7f559",
+      "type": "🧠心法"
+    },
+    {
+      "code": "SECTOR-DATA-CENTER-SERVER",
+      "description": "說 GCP 大型資料中心資本支出與 OPEX 下修、Amazon Annapurna 把加單砍掉（rows 499–514），並說接下來一兩季 Data Center 砍單會讓他「要嘛就是空手 要嘛就是補空單在這邊」，而不是逢低買進（rows 660–696）；屬明確短線看空表態。不確定性邊界：他同時肯定 server 是長期大趨勢，也自述太早放空可能被市場軋兩個月、要控制部位；未指名個股、價位或空單比重，不是放空建議。",
+      "eps": [
+        "EP311"
+      ],
+      "first_ep": "EP311",
+      "id": "ep311-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "資料中心／伺服器（Data Center／Server）",
+      "notion_id": "443b92588207817892b0e874498caa1f",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "SECTOR-TECH",
+      "description": "回應聽眾時說希望科技股趕快回春，坦言「超出我能力圈範圍的東西我就傾向不要去碰它 但是我能力圈範圍的東西現在跟大便一樣爛」，這陣子靠太太的價值股撐著（rows 1445–1466）；屬對現行科技股持倉的直接自述。不確定性邊界：他未指名個股、比重或成本，只表達科技部位承壓與希望回春，並說能力圈外不碰，不是買進建議。",
+      "eps": [
+        "EP311"
+      ],
+      "first_ep": "EP311",
+      "id": "ep311-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "科技股（主持人能力圈持倉）",
+      "notion_id": "443b92588207811ba02be66f1b7dadc1",
       "type": "🏢公司/標的"
     }
   ]
