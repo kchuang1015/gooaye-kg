@@ -18946,9 +18946,9 @@
     "last_update": "2026-12-28",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP313 分析報告",
+    "source": "EP1-EP314 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2990,
+    "total_entities": 3000,
     "total_relations": 911
   },
   "nodes": [
@@ -48111,11 +48111,12 @@
     },
     {
       "code": "2330",
-      "description": "主持人回答台積電赴美設廠時說，美國廠成本可能讓毛利部分受影響，但「長線不影響他看多」；前段也提到巴菲特持股支撐（row 592），屬對台積電的長線看多表態。不確定性邊界：他未揭露台積電部位、張數或成本，也承認短期毛利可能受影響、先進製程仍留台灣，不是買進時點建議。",
+      "description": "全面看多台積電法說：Q1 營收僅估季減 14%、維持 15–20% 年複成長、長期毛利 53%、先進製程與先進封裝領先、經營層看多並加碼，「整體看下來就是非常好啦」，是「非常優秀的公司」（rows 504–890）；屬明確看多表態。不確定性邊界：他同時列出反壟斷風聲與三星降價搶單兩大隱憂，N7 疲弱、中國需求待農曆年驗證，未揭露部位或目標價，不是買進建議。",
       "eps": [
         "EP245",
         "EP297",
-        "EP299"
+        "EP299",
+        "EP314"
       ],
       "first_ep": "EP245",
       "id": "ep245-holding-3",
@@ -56677,6 +56678,130 @@
       "importance": "⭐⭐⭐⭐",
       "name": "利基型面板（車用、反射式）",
       "notion_id": "444b9258820781d28700c2d9d9a6f22c",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "不要使用大量槓桿",
+      "eps": [
+        "EP314"
+      ],
+      "first_ep": "EP314",
+      "id": "ep314-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "不要使用大量槓桿",
+      "notion_id": "444b9258820781028219e125450039fa",
+      "type": "🧠心法"
+    },
+    {
+      "description": "績效要用整體部位計算",
+      "eps": [
+        "EP314"
+      ],
+      "first_ep": "EP314",
+      "id": "ep314-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "績效要用整體部位計算",
+      "notion_id": "444b92588207811f9c5ac2c1d78b01ce",
+      "type": "🧠心法"
+    },
+    {
+      "description": "較看好Data Center與車用",
+      "eps": [
+        "EP314"
+      ],
+      "first_ep": "EP314",
+      "id": "ep314-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "較看好 Data Center 與車用",
+      "notion_id": "444b9258820781f7922ae541702828f9",
+      "type": "🧠心法"
+    },
+    {
+      "description": "長期毛利率維持53%",
+      "eps": [
+        "EP314"
+      ],
+      "first_ep": "EP314",
+      "id": "ep314-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "長期毛利率維持 53%",
+      "notion_id": "444b9258820781b8bb97c131052ebbca",
+      "type": "🧠心法"
+    },
+    {
+      "description": "現金長期只會貶損",
+      "eps": [
+        "EP314"
+      ],
+      "first_ep": "EP314",
+      "id": "ep314-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "現金長期只會貶損",
+      "notion_id": "444b9258820781dda64ddea66c3b3c55",
+      "type": "🧠心法"
+    },
+    {
+      "description": "發現問題就解決一半",
+      "eps": [
+        "EP314"
+      ],
+      "first_ep": "EP314",
+      "id": "ep314-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "發現問題就解決一半",
+      "notion_id": "444b9258820781899547dbec1b491d0e",
+      "type": "🧠心法"
+    },
+    {
+      "code": "SECTOR-PERISCOPE-LENS",
+      "description": "說大立光今年可以看潛望式鏡頭，iPhone 15 Pro 應會採用，涵蓋「從鏡頭到模組之間的公司」，「大家可以稍微看一下，應該是有機會」，並稱是手機少數重大更新、資金可能願意炒作（rows 378–395）；屬明確關注研究表態。不確定性邊界：大立光營收可顯著提升但毛利受蘋果價格控管壓抑，手機題材整體熱度低，未指名個股、價位或部位，不是買進建議。",
+      "eps": [
+        "EP314"
+      ],
+      "first_ep": "EP314",
+      "id": "ep314-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "潛望式鏡頭供應鏈（iPhone 15 Pro）",
+      "notion_id": "444b92588207810cb304eb1a08da2580",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "SECTOR-IC-DESIGN",
+      "description": "說按照長鞭理論，台積電開始復甦時「應該很多IC設計都要復甦了」，並提到顯卡庫存去化良好（rows 799–806）；屬明確看多 IC 設計復甦表態。不確定性邊界：他未指名個股或部位，PC、MB 與消費性 MCU 仍有一段路，復甦時點與力道未知，不是買進建議。",
+      "eps": [
+        "EP314"
+      ],
+      "first_ep": "EP314",
+      "id": "ep314-holding-3",
+      "importance": "⭐⭐⭐⭐",
+      "name": "IC 設計（台積電復甦帶動）",
+      "notion_id": "444b92588207817bb116f081ec083dd3",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "SECTOR-GRAPHICS-CARDS",
+      "description": "說「之前比較慘的顯卡，我有跟大家提醒說，底應該已經打完了，因為就我了解到的是，庫存狀況去化得很好」（rows 799–806）；屬明確看多顯卡庫存落底表態。不確定性邊界：PC、MB 與消費性 MCU 仍疲弱，消費力道未知，未指名個股或部位，不是買進建議。",
+      "eps": [
+        "EP314"
+      ],
+      "first_ep": "EP314",
+      "id": "ep314-holding-4",
+      "importance": "⭐⭐⭐⭐",
+      "name": "顯卡（庫存落底）",
+      "notion_id": "444b9258820781e29bf3e6c34b78aa9f",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "SECTOR-DC-AUTO",
+      "description": "說手機之外「可能還是要往 Data Center 跟車用方向」，認為較有估值上修的可能性（rows 485–503）；屬明確關注研究方向表態。不確定性邊界：他未指名個股、價位或部位，僅稱是自己看法，且手機與消費性電子需求仍疲弱，不是買進建議。",
+      "eps": [
+        "EP314"
+      ],
+      "first_ep": "EP314",
+      "id": "ep314-holding-5",
+      "importance": "⭐⭐⭐⭐",
+      "name": "Data Center 與車用（估值上修）",
+      "notion_id": "444b92588207819cafa9cdc9c0984c55",
       "type": "🏢公司/標的"
     }
   ]
