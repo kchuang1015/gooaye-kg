@@ -18941,14 +18941,14 @@
   "metadata": {
     "apply_authorized": false,
     "created": "2026-02-24",
-    "lastUpdated": "2026-12-27",
+    "lastUpdated": "2026-12-28",
     "last_repair": "2026-02-28",
-    "last_update": "2026-12-27",
+    "last_update": "2026-12-28",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP312 分析報告",
+    "source": "EP1-EP313 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 2975,
+    "total_entities": 2990,
     "total_relations": 911
   },
   "nodes": [
@@ -56488,6 +56488,195 @@
       "importance": "⭐⭐⭐⭐",
       "name": "AI 題材（主流股）",
       "notion_id": "443b92588207818bba56d6a27fd03cd1",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "長格局就是無腦多",
+      "eps": [
+        "EP313"
+      ],
+      "first_ep": "EP313",
+      "id": "ep313-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "長格局無腦多",
+      "notion_id": "444b9258820781be93d5fef8db00f3df",
+      "type": "🧠心法"
+    },
+    {
+      "description": "盤整出飆股",
+      "eps": [
+        "EP313"
+      ],
+      "first_ep": "EP313",
+      "id": "ep313-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "盤整出飆股",
+      "notion_id": "444b9258820781f5a583c8e10141acc5",
+      "type": "🧠心法"
+    },
+    {
+      "description": "七八成散戶贏不了大盤",
+      "eps": [
+        "EP313"
+      ],
+      "first_ep": "EP313",
+      "id": "ep313-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "多數散戶贏不了大盤",
+      "notion_id": "444b925882078182a69ee741fbac7857",
+      "type": "🧠心法"
+    },
+    {
+      "description": "不做預言、見招拆招",
+      "eps": [
+        "EP313"
+      ],
+      "first_ep": "EP313",
+      "id": "ep313-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "不做預言、見招拆招",
+      "notion_id": "444b9258820781a781c7f88d4dfd4058",
+      "type": "🧠心法"
+    },
+    {
+      "description": "出名後想凹你的人一定有",
+      "eps": [
+        "EP313"
+      ],
+      "first_ep": "EP313",
+      "id": "ep313-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "出名後想凹你的人一定有",
+      "notion_id": "444b92588207817ba9b8fae9d0476ea2",
+      "type": "🧠心法"
+    },
+    {
+      "description": "完全covered call不用額外避險",
+      "eps": [
+        "EP313"
+      ],
+      "first_ep": "EP313",
+      "id": "ep313-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "完全 covered call 不用額外避險",
+      "notion_id": "444b9258820781b4ab26fc3b842ced16",
+      "type": "🧠心法"
+    },
+    {
+      "code": "MARKET-TW",
+      "description": "說 2023 年市場應該會蠻有機會、台灣「可以好好地關注一下」、「表現應該會繼續的很不錯」，並說台股估值偏低（rows 22–26）；屬明確看多台股表態。不確定性邊界：他同時說盤整區間下檔有限、上檔受庫存偏高與消費不確定壓抑，大型權值股空間有限；未揭露部位比重，不是買進建議。",
+      "eps": [
+        "EP313"
+      ],
+      "first_ep": "EP313",
+      "id": "ep313-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "台股（今年表現應該會很不錯）",
+      "notion_id": "444b9258820781ae8942f181b7e51e68",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "SECTOR-FPGA",
+      "description": "說上一集提過「FPGA 的東西我也想要看」，並收到聽眾回饋其在資料中心用量比 BMC 晶片更高，但自己不會公開點名小型個股（rows 29–30）；屬明確研究觀察表態。不確定性邊界：他明說不直接點名這類小東西、避開小型股，未揭露持有或具體標的，不是買進建議。",
+      "eps": [
+        "EP313"
+      ],
+      "first_ep": "EP313",
+      "id": "ep313-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "FPGA（延續研究觀察）",
+      "notion_id": "444b92588207815fb975dbef83a03259",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "MARKET-TW-SMALL",
+      "description": "說盤整區間「盤整出飆股」、「所以才會往小型股去做一些布局」，並以低軌衛星等小型次題材為例（rows 34–37）；屬現行小型股布局自述。不確定性邊界：他稱這是自己的猜測，小型股流動性與波動風險較高，未揭露實際持股或比重，不是買進建議。",
+      "eps": [
+        "EP313"
+      ],
+      "first_ep": "EP313",
+      "id": "ep313-holding-3",
+      "importance": "⭐⭐⭐⭐",
+      "name": "小型股（盤整出飆股、布局）",
+      "notion_id": "444b92588207818cbb00c3917e44aa15",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "SECTOR-LEO-SATELLITE",
+      "description": "說低軌道衛星是小型次題材，Starlink IPO 是強催化劑，「大家可以開始去往低軌道衛星注意」，並提出營收占比 10–20% 以上、估值合理、毛利健康等篩選條件（rows 37–42）；屬明確關注作多表態。不確定性邊界：Starlink 上市時程未知，IPO 常先衝高再割一波，他未揭露部位，不是買進建議。",
+      "eps": [
+        "EP313"
+      ],
+      "first_ep": "EP313",
+      "id": "ep313-holding-4",
+      "importance": "⭐⭐⭐⭐",
+      "name": "低軌道衛星（Starlink 上市催化劑）",
+      "notion_id": "444b925882078141bc64e98646485f73",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "PRIVATE-STARLINK",
+      "description": "說若 Starlink 上市「IPO 就會直接先塞個…我會想要布局一些」，並說重點放在台灣供應鏈（rows 38–42）；屬明確 IPO 布局意願表態。不確定性邊界：Starlink 尚未上市、估值與時程都是他人猜測，IPO 常見先漲後割，他提醒要小心且未實際持有，不是買進建議。",
+      "eps": [
+        "EP313"
+      ],
+      "first_ep": "EP313",
+      "id": "ep313-holding-5",
+      "importance": "⭐⭐⭐⭐",
+      "name": "Starlink（SpaceX IPO 布局）",
+      "notion_id": "444b925882078143a822c39aaec356f1",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "SECTOR-VR",
+      "description": "說若蘋果推出 VR「整個供應鏈都可以稍微去注意一下」，即使個別公司占比只有 3%–5% 也可能先反應（rows 44–46）；屬明確關注表態。不確定性邊界：他未指名個股，只說供應鏈可注意、占比可能很低，且 Apple VR 推出與否未知，不是買進建議。",
+      "eps": [
+        "EP313"
+      ],
+      "first_ep": "EP313",
+      "id": "ep313-holding-6",
+      "importance": "⭐⭐⭐⭐",
+      "name": "VR 供應鏈（Apple VR）",
+      "notion_id": "444b92588207815c9f2bf821fc168ea5",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "SECTOR-PASSIVE-COMPONENTS",
+      "description": "說被動元件過去四年沒資金關注、籌碼乾淨、估值低，近期開始有資金流入，未來電動車用量多好幾倍，車用／工控產品組合「可以稍微注意一下」（rows 46–49）；屬明確關注研究表態。不確定性邊界：他說第三、四季狀況仍差，資金是低檔蹲守而非春江水暖，未揭露部位，不是買進建議。",
+      "eps": [
+        "EP313"
+      ],
+      "first_ep": "EP313",
+      "id": "ep313-holding-7",
+      "importance": "⭐⭐⭐⭐",
+      "name": "被動元件（車用／工控）",
+      "notion_id": "444b9258820781c49beac6aba2cc9c49",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "TWSE-2327",
+      "description": "說有接到車用與工控相關的被動元件，特別是以大哥國巨及其他旗下公司，要注意產品組合、不要太多消費性，「應該都會是有機會」（rows 47–48）；屬明確研究關注表態。不確定性邊界：他未揭露部位或買賣時點，且被動元件景氣到第三、四季仍差，不是買進建議。",
+      "eps": [
+        "EP313"
+      ],
+      "first_ep": "EP313",
+      "id": "ep313-holding-8",
+      "importance": "⭐⭐⭐⭐",
+      "name": "國巨（被動元件龍頭）",
+      "notion_id": "444b9258820781169801d0efad0b9a0e",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "SECTOR-NICHE-PANEL",
+      "description": "說一般面板不碰，但「一些小型的利基型面板廠這個可能可以稍微看一下」，舉介於 LCD 與電子紙之間的反射式顯示與車用面板，說車用是確定還有成長性的題材（rows 51–53）；屬明確關注研究表態。不確定性邊界：他未指名個股、未揭露部位，且說手機平板用面板要跳過，不是買進建議。",
+      "eps": [
+        "EP313"
+      ],
+      "first_ep": "EP313",
+      "id": "ep313-holding-9",
+      "importance": "⭐⭐⭐⭐",
+      "name": "利基型面板（車用、反射式）",
+      "notion_id": "444b9258820781d28700c2d9d9a6f22c",
       "type": "🏢公司/標的"
     }
   ]
