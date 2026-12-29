@@ -18946,9 +18946,9 @@
     "last_update": "2026-12-29",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP316 分析報告",
+    "source": "EP1-EP317 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 3023,
+    "total_entities": 3037,
     "total_relations": 911
   },
   "nodes": [
@@ -57090,6 +57090,182 @@
       "importance": "⭐⭐⭐⭐",
       "name": "新興市場（EM 預期報酬溢價）",
       "notion_id": "445b92588207819fa9c1c1469e120357",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "悲觀者聰明樂觀者贏",
+      "eps": [
+        "EP317"
+      ],
+      "first_ep": "EP317",
+      "id": "ep317-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "悲觀者聰明樂觀者贏",
+      "notion_id": "445b9258820781b086c7eb34e8faca15",
+      "type": "🧠心法"
+    },
+    {
+      "description": "停損設太緊",
+      "eps": [
+        "EP317"
+      ],
+      "first_ep": "EP317",
+      "id": "ep317-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "停損設太緊",
+      "notion_id": "445b92588207810985fcf3a04bf6c173",
+      "type": "🧠心法"
+    },
+    {
+      "description": "開槓桿最怕被洗掉",
+      "eps": [
+        "EP317"
+      ],
+      "first_ep": "EP317",
+      "id": "ep317-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "開槓桿最怕被洗掉",
+      "notion_id": "445b925882078104bd13f545214f2ea8",
+      "type": "🧠心法"
+    },
+    {
+      "description": "生命週期投資法",
+      "eps": [
+        "EP317"
+      ],
+      "first_ep": "EP317",
+      "id": "ep317-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "生命週期投資法",
+      "notion_id": "445b9258820781ccb44dd6e3262a43f4",
+      "type": "🧠心法"
+    },
+    {
+      "description": "輝達CUDA太深",
+      "eps": [
+        "EP317"
+      ],
+      "first_ep": "EP317",
+      "id": "ep317-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "輝達CUDA太深",
+      "notion_id": "445b9258820781148caefdfec3f2bede",
+      "type": "🧠心法"
+    },
+    {
+      "description": "台灣股權很便宜",
+      "eps": [
+        "EP317"
+      ],
+      "first_ep": "EP317",
+      "id": "ep317-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "台灣股權很便宜",
+      "notion_id": "445b9258820781038010f67335e09451",
+      "type": "🧠心法"
+    },
+    {
+      "code": "MARKET-TW",
+      "description": "在回覆台海兵推與外資賣超的聽眾問題時，說過去兩年都是加台股、外資把台股賣便宜讓含息報酬比美股更好，重申「我還是選擇繼續加大台股」，並在前段跌深反彈時說自己長期就是多方（rows 24–25、96–99）；屬明確的當前做多台股部位表態。不確定性邊界：他同時說地緣風險真實存在、沒有人能預測中國何時動武，也說自己可能看錯，未給目標點位、金額或時間表，不是買進建議。",
+      "eps": [
+        "EP317"
+      ],
+      "first_ep": "EP317",
+      "id": "ep317-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "台股大盤（外資賣壓下持續加大台股）",
+      "notion_id": "445b9258820781d1b1f5ec7df7a0b32d",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "US-EQUITY",
+      "description": "在台股加碼段落中明確說「我自己本身是已經在美股有配置東西的」，只是過去兩年不加大美股；另在回答聽眾時說若自己選，會偏好市值加權的標普 500、等回 200 日均線以下再加碼，不喜歡價格加權的道瓊（rows 92–94、99）；屬明確的當前美股配置與看多市值加權指數表態。不確定性邊界：他強調投資有信仰成分、道瓊與標普的比較看長期，沒有揭露具體 ETF、價位、金額或比例，且說這是個人選擇，不是買進建議。",
+      "eps": [
+        "EP317"
+      ],
+      "first_ep": "EP317",
+      "id": "ep317-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "美股大盤（既有配置、偏好市值加權）",
+      "notion_id": "445b92588207816bb175cc5b288b81d6",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "NASDAQ-MSFT",
+      "description": "談 AI 半導體與雲端需求時，說 AI 是「不可忽視的大趨勢」，在標的選擇上「目前我們可以比較明確知道的，就是微軟輝達」，並以微軟財報的 Azure／OpenAI ChatGPT 導入與 Machine Learning 成長作為依據（rows 37–39）；屬明確看多微軟表態。不確定性邊界：他同時說現在仍是 still early、不是現在就要「歐印」滿倉，AI 產值占比仍低，沒有揭露自身微軟部位、價位或比重，不是買進建議。",
+      "eps": [
+        "EP317"
+      ],
+      "first_ep": "EP317",
+      "id": "ep317-holding-3",
+      "importance": "⭐⭐⭐⭐",
+      "name": "微軟（Azure／OpenAI ChatGPT）",
+      "notion_id": "445b925882078111ac1bf14097145f64",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "NASDAQ-NVDA",
+      "description": "在比較 AMD 與輝達時說 AI 的第一把交椅還是輝達、輝達在 AI 領域的佈局又深又大、CUDA 優勢很難追上，並在標的選擇上把輝達與微軟並列為「比較明確知道的」（rows 39–40）；屬明確看多輝達表態。不確定性邊界：這是在 AI 趨勢主題下的長期看法，他沒有揭露自身輝達部位、價位或比重，也提醒目前 AI 在半導體產值仍小，不是買進建議。",
+      "eps": [
+        "EP317"
+      ],
+      "first_ep": "EP317",
+      "id": "ep317-holding-4",
+      "importance": "⭐⭐⭐⭐",
+      "name": "輝達（AI 算力第一把交椅）",
+      "notion_id": "445b925882078143a186f19d72058678",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "NASDAQ-AMD",
+      "description": "介紹 CES 發表的 Instinct MI300 時稱「另外一個強者AMD，其實也是沒有在睡覺」，認為有機會成為輝達的競爭對手、走價格路線，且「即便價格比較便宜，他應該也是可以賺到爛掉」（rows 39–41）；屬明確看多 AMD 表態。不確定性邊界：他同時說 AMD 與輝達距離還很遠、砸錢未必有成果、CUDA 優勢難追，沒有揭露自身 AMD 部位或比重，不是買進建議。",
+      "eps": [
+        "EP317"
+      ],
+      "first_ep": "EP317",
+      "id": "ep317-holding-5",
+      "importance": "⭐⭐⭐⭐",
+      "name": "AMD（Instinct MI300 挑戰者）",
+      "notion_id": "445b9258820781c9bdf8c4730e0ae82f",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "TWSE-2330",
+      "description": "總結 AI 趨勢時說，不管無廠半導體設計公司或台灣硬體製造，「像是台積電，都一定有很強大的動能」，旁邊的線材載板與 PCIe5 也會有新契機（row 41）；屬明確看多台積電表態。不確定性邊界：這是對 AI 趨勢帶動的產業動能判斷，沒有給出具體目標價、時間表或自身台積電部位，且同時提醒 AI 目前仍在早期，不是買進建議。",
+      "eps": [
+        "EP317"
+      ],
+      "first_ep": "EP317",
+      "id": "ep317-holding-6",
+      "importance": "⭐⭐⭐⭐",
+      "name": "台積電（AI 硬體製造動能）",
+      "notion_id": "445b92588207816fb5dee4395a1e47dc",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "SECTOR-AI-SUPPLY",
+      "description": "延續 AI 趨勢段落，說 AI 之後可以幫助無廠半導體設計公司、台灣硬體製造，甚至是旁邊的一些線材載板、PCIe5 等等，這些東西都會有新的契機，並稱是不可忽視的未來很大動能（row 41）；屬明確看多 AI 供應鏈表態。不確定性邊界：沒有指名個別公司、報酬率或進場時點，也提醒 AI 目前在半導體產值占比仍低、仍在早期，不是買進建議。",
+      "eps": [
+        "EP317"
+      ],
+      "first_ep": "EP317",
+      "id": "ep317-holding-7",
+      "importance": "⭐⭐⭐⭐",
+      "name": "AI 供應鏈（無廠 IC 設計、線材載板、PCIe5）",
+      "notion_id": "445b92588207813eb1f0f3e72c25f39e",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "MARKET-EM",
+      "description": "引述美國銀行報告與上一集 AQR 觀點，說新興市場今年資金流入是 2021 年以來最大、過去八九年來第二大，「新興市場開始很吸引人」「很多錢在往新興市場灌」（rows 49–50）；屬明確看多新興市場表態。不確定性邊界：他同時轉述市場可能還有第二個極度恐慌、沒有人在預測，沒有指名 ETF、比重或價位，這是報告與資金流的觀察，不是買進建議。",
+      "eps": [
+        "EP317"
+      ],
+      "first_ep": "EP317",
+      "id": "ep317-holding-8",
+      "importance": "⭐⭐⭐⭐",
+      "name": "新興市場（BofA 資金流入）",
+      "notion_id": "445b9258820781edbbecc89135c1f508",
       "type": "🏢公司/標的"
     }
   ]
