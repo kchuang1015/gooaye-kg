@@ -18946,9 +18946,9 @@
     "last_update": "2026-12-29",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP315 分析報告",
+    "source": "EP1-EP316 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 3012,
+    "total_entities": 3023,
     "total_relations": 911
   },
   "nodes": [
@@ -56953,6 +56953,143 @@
       "importance": "⭐⭐⭐⭐",
       "name": "金融股（防疫險與海外債回吐後）",
       "notion_id": "445b9258820781e498b4e54c8d3d0259",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "階級遺傳包含觀念",
+      "eps": [
+        "EP316"
+      ],
+      "first_ep": "EP316",
+      "id": "ep316-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "階級會遺傳的是觀念",
+      "notion_id": "445b9258820781fe81ecf79923510db2",
+      "type": "🧠心法"
+    },
+    {
+      "description": "勇敢買單自己國家股市",
+      "eps": [
+        "EP316"
+      ],
+      "first_ep": "EP316",
+      "id": "ep316-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "投資元年要勇敢買單",
+      "notion_id": "445b92588207819da3d1c9d87b661843",
+      "type": "🧠心法"
+    },
+    {
+      "description": "50年房貸",
+      "eps": [
+        "EP316"
+      ],
+      "first_ep": "EP316",
+      "id": "ep316-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "五十年房貸直接貸爆",
+      "notion_id": "445b9258820781ed86ebfeee14ed23f0",
+      "type": "🧠心法"
+    },
+    {
+      "description": "不要All in",
+      "eps": [
+        "EP316"
+      ],
+      "first_ep": "EP316",
+      "id": "ep316-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "不要 All in",
+      "notion_id": "445b9258820781d19bc7cb3dc5a0d9eb",
+      "type": "🧠心法"
+    },
+    {
+      "description": "查董事長信用",
+      "eps": [
+        "EP316"
+      ],
+      "first_ep": "EP316",
+      "id": "ep316-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "查董事長的信用",
+      "notion_id": "445b92588207814583ddcddd3571255e",
+      "type": "🧠心法"
+    },
+    {
+      "description": "指數80現金20配置",
+      "eps": [
+        "EP316"
+      ],
+      "first_ep": "EP316",
+      "id": "ep316-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "指數80現金20配置",
+      "notion_id": "445b9258820781218d4cc899a31d1022",
+      "type": "🧠心法"
+    },
+    {
+      "code": "MARKET-TW",
+      "description": "在 Capital Market Assumptions 報告段落中表示，今年持續加大台灣部位是因為台灣估值真的便宜，並說外資若買單相同預期報酬，可能看到更多資金流入，結論是「台灣的投資人，要勇敢的去買單自己國家的股市，因為現在可能是一個很棒的機會」（rows 50–52）；屬明確看多台股表態。不確定性邊界：他說的是估值與預期報酬的條件式觀點，同時提到台海風險可能讓外資降低一點，沒有目標點位、部位比重或時間表，也不是買進建議。",
+      "eps": [
+        "EP316"
+      ],
+      "first_ep": "EP316",
+      "id": "ep316-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "台股大盤（估值便宜、勇敢買單）",
+      "notion_id": "445b9258820781518035da864f625f3b",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "US-EQUITY",
+      "description": "引用 Capital Market Assumptions 報告，指 US Equities 的 5–10 年通膨調整後預期報酬由 3.8% 上修到 4.2%，並在整理時說「債券跟股票跟全球股債配都是...趕快介入，趕快投資的好機會」（rows 43–47）；屬明確看多美股（資產類別）表態。不確定性邊界：這是報告的長期預期報酬數字，他本人強調沒有人有水晶球、預期會隨戰爭與通膨變化，且未給具體 ETF、價位或部位比重，不是買進建議。",
+      "eps": [
+        "EP316"
+      ],
+      "first_ep": "EP316",
+      "id": "ep316-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "美股（US Equities 預期報酬上修）",
+      "notion_id": "445b9258820781cda40bfbae81b5d834",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "PORTFOLIO-6040",
+      "description": "同一報告指出 Global 6040 全球六四股債配的 5–10 年通膨調整後預期報酬由 2% 上升到 3%，並將「債券跟股票跟全球股債配」並列為預期報酬全面變好、應趕快投資的標的（rows 44–47）；屬明確看多全球股債配置表態。不確定性邊界：他明確說預期不是保證、通膨與戰爭事件會改寫數字，且沒有指定股債工具、比重或再平衡時點，不是買進建議。",
+      "eps": [
+        "EP316"
+      ],
+      "first_ep": "EP316",
+      "id": "ep316-holding-3",
+      "importance": "⭐⭐⭐⭐",
+      "name": "全球股債配置（Global 6040）",
+      "notion_id": "445b9258820781adbc33de0713b0791a",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "US-BONDS",
+      "description": "說過去不看債券的人在今年可以看股債配，「因為債變得很吸引人」；引用報告指 US High Yield Credit 的 5–10 年預期報酬由 -0.1% 升至 3.2%、Ten Year Treasury 由 -0.8% 升至 1.3%，並稱「債券跟股票跟全球股債配都是...趕快投資的好機會」（rows 46–47）；屬明確看多美國債券表態。不確定性邊界：這是長期預期報酬與殖利率的論述，他同時說沒有人有水晶球，未指定債券 ETF、存續期間或部位比重，不是買進建議。",
+      "eps": [
+        "EP316"
+      ],
+      "first_ep": "EP316",
+      "id": "ep316-holding-4",
+      "importance": "⭐⭐⭐⭐",
+      "name": "美國債券（公債與高收益債）",
+      "notion_id": "445b9258820781e08cded6fc33b25ead",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "MARKET-EM",
+      "description": "引述報告稱新興市場相對美國的預期報酬溢價是 20 幾年來最高，「現在是投資新興市場非常好的機會」，並說新興市場未來預期報酬好很多、可能是很有吸引力的投資標的（rows 48–50）；屬明確看多新興市場表態。不確定性邊界：他同時提到新興市場有其風險、匯率避險成本與台海風險，並說明可用中國 ETF 加台灣 ETF 或 Vanguard 新興市場 ETF 組合，未給單一標的、價位或部位，不是買進建議。",
+      "eps": [
+        "EP316"
+      ],
+      "first_ep": "EP316",
+      "id": "ep316-holding-5",
+      "importance": "⭐⭐⭐⭐",
+      "name": "新興市場（EM 預期報酬溢價）",
+      "notion_id": "445b92588207819fa9c1c1469e120357",
       "type": "🏢公司/標的"
     }
   ]
