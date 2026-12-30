@@ -18946,9 +18946,9 @@
     "last_update": "2026-12-30",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP319 分析報告",
+    "source": "EP1-EP320 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 3059,
+    "total_entities": 3065,
     "total_relations": 911
   },
   "nodes": [
@@ -56907,9 +56907,10 @@
     },
     {
       "code": "MARKET-TW-SMALL",
-      "description": "自述 9 月多開始布局時，除期貨與 00685L 外，還有「一些小鬼股」持續加碼（rows 218–221）；屬直接現行小型股多頭曝險。不確定性邊界：未指名個股、成本或部位比重，且過年長假流動性風險高，僅係自身部位揭露，不是買進建議。",
+      "description": "自述今年開始布局市值 50 億元以下的小型股，「我選擇去買這些沒有被炒過的公司」，並說已分批買進其中一家（rows 31–36）；屬直接現行小型股多頭曝險。不確定性邊界：未指名個股、成本或部位比重，也說流動性不好、對未來經濟預期不明朗，僅係自身部位揭露，不是買進建議。",
       "eps": [
-        "EP315"
+        "EP315",
+        "EP320"
       ],
       "first_ep": "EP315",
       "id": "ep315-holding-3",
@@ -57547,6 +57548,78 @@
       "name": "美國運通（American Express，AXP）",
       "notion_id": "446b9258820781acb7b0d6b02f0bb9e4",
       "type": "🏢公司/標的"
+    },
+    {
+      "description": "賺錢也要守得住",
+      "eps": [
+        "EP320"
+      ],
+      "first_ep": "EP320",
+      "id": "ep320-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "賺錢也要守得住",
+      "notion_id": "446b9258820781cca296c7ae7e7619df",
+      "type": "🧠心法"
+    },
+    {
+      "description": "資本主義每個位階都有消費",
+      "eps": [
+        "EP320"
+      ],
+      "first_ep": "EP320",
+      "id": "ep320-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "資本主義每個位階都有消費",
+      "notion_id": "446b925882078155b6b4f0a58d511278",
+      "type": "🧠心法"
+    },
+    {
+      "description": "美國經濟呈K型反轉",
+      "eps": [
+        "EP320"
+      ],
+      "first_ep": "EP320",
+      "id": "ep320-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "K 型反轉",
+      "notion_id": "446b9258820781648201f7997d45e665",
+      "type": "🧠心法"
+    },
+    {
+      "description": "資料中心資本支出打底",
+      "eps": [
+        "EP320"
+      ],
+      "first_ep": "EP320",
+      "id": "ep320-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "資料中心資本支出打底",
+      "notion_id": "446b925882078146bc43c6ef6a26423d",
+      "type": "🧠心法"
+    },
+    {
+      "description": "2023是AI元年",
+      "eps": [
+        "EP320"
+      ],
+      "first_ep": "EP320",
+      "id": "ep320-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "2023 AI 元年",
+      "notion_id": "446b9258820781829daaf7587cb058f6",
+      "type": "🧠心法"
+    },
+    {
+      "description": "同儕育兒壓力",
+      "eps": [
+        "EP320"
+      ],
+      "first_ep": "EP320",
+      "id": "ep320-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "同儕育兒壓力",
+      "notion_id": "446b9258820781a88a34fddeaacf7841",
+      "type": "🧠心法"
     }
   ]
 }
