@@ -18941,14 +18941,14 @@
   "metadata": {
     "apply_authorized": false,
     "created": "2026-02-24",
-    "lastUpdated": "2026-12-29",
+    "lastUpdated": "2026-12-30",
     "last_repair": "2026-02-28",
-    "last_update": "2026-12-29",
+    "last_update": "2026-12-30",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP317 分析報告",
+    "source": "EP1-EP318 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 3037,
+    "total_entities": 3048,
     "total_relations": 911
   },
   "nodes": [
@@ -56102,9 +56102,10 @@
     },
     {
       "code": "TWSE-2330",
-      "description": "展望 2023 年權值股時說「我覺得台積電跟台達電 是最可以注意的兩支」（rows 1004–1024）；屬明確關注研究表態。不確定性邊界：他自嘲去年權值股預測完全 miss、只是勇敢預測，未揭露部位、價位或加碼理由，不是買進建議。",
+      "description": "說特斯拉 FSD 晶片全部拉到台積電 N5A 投片，雖然車用在台積電佔比低於一成，但特斯拉成長強勁，若所有晶片都在台積電生產，「台積電就可以跟著它的成長性一起爬上去」，其他競爭對手也可能跟進，對台積電是「很不錯的動能」（rows 29–31）；並在 Intel 段落稱讚台積電不與客戶競爭的夥伴模式（rows 46–50）；屬明確看多台積電表態。不確定性邊界：車用佔比仍小、晶片可能在亞利桑那或台灣廠而細節未定、供應鏈消息可能是謠言或改設計，沒有目標價、部位或進場時點，不是買進建議。",
       "eps": [
-        "EP310"
+        "EP310",
+        "EP318"
       ],
       "first_ep": "EP310",
       "id": "ep310-holding-5",
@@ -57266,6 +57267,143 @@
       "importance": "⭐⭐⭐⭐",
       "name": "新興市場（BofA 資金流入）",
       "notion_id": "445b9258820781edbbecc89135c1f508",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "看漲說漲",
+      "eps": [
+        "EP318"
+      ],
+      "first_ep": "EP318",
+      "id": "ep318-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "看漲說漲看跌說跌",
+      "notion_id": "446b92588207817c926fd23f38ddd87e",
+      "type": "🧠心法"
+    },
+    {
+      "description": "大漲是利空",
+      "eps": [
+        "EP318"
+      ],
+      "first_ep": "EP318",
+      "id": "ep318-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "大漲本身就是利空",
+      "notion_id": "446b9258820781779d9ceb4bb0294c72",
+      "type": "🧠心法"
+    },
+    {
+      "description": "Intel價值陷阱",
+      "eps": [
+        "EP318"
+      ],
+      "first_ep": "EP318",
+      "id": "ep318-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "Intel 價值陷阱",
+      "notion_id": "446b925882078130a437d7d73f1745c0",
+      "type": "🧠心法"
+    },
+    {
+      "description": "台積電不與客戶爭",
+      "eps": [
+        "EP318"
+      ],
+      "first_ep": "EP318",
+      "id": "ep318-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "台積電不與客戶競爭",
+      "notion_id": "446b92588207816ab719f84112475ecd",
+      "type": "🧠心法"
+    },
+    {
+      "description": "投資抗通膨",
+      "eps": [
+        "EP318"
+      ],
+      "first_ep": "EP318",
+      "id": "ep318-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "投資抗通膨",
+      "notion_id": "446b9258820781a7a2c5df961fd7e234",
+      "type": "🧠心法"
+    },
+    {
+      "description": "武裝到牙齒",
+      "eps": [
+        "EP318"
+      ],
+      "first_ep": "EP318",
+      "id": "ep318-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "武裝到牙齒才有和平",
+      "notion_id": "446b92588207814bb46fffc430fbfaef",
+      "type": "🧠心法"
+    },
+    {
+      "code": "NASDAQ-TSLA",
+      "description": "在談美股開年漲勢時明說「像我自己最大的部位就是特斯拉跟輝達」，並說特斯拉從底部一個月漲約七成；隨後逐項檢視財報與展望：毛利率可望隨上海解封與產能提升續揚、降價後仍有溢價空間可碾壓傳統車廠、Cybertruck 與 Model 2 擴大 TAM、整體覺得公司沒有太大問題（rows 17、21–35）；屬明確的當前做多特斯拉部位表態。不確定性邊界：他坦言 2022 年的暴跌令他意外、供應鏈消息可能是傳聞或後續修正、晶片與電池供應仍有變數，沒有給目標價、部位金額或時間表，不是買進建議。",
+      "eps": [
+        "EP318"
+      ],
+      "first_ep": "EP318",
+      "id": "ep318-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "特斯拉 Tesla（TSLA）",
+      "notion_id": "446b925882078109a494cc588dda93b7",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "NASDAQ-AMD",
+      "description": "在 Intel 段落說 AMD 是 Intel 非常大的競爭對手，Intel 的 Sapphire Rapids 一再延遲讓 AMD 的 Genoa 搶下市佔，預期 AMD 在 Data Center「真的是蠶食鯨吞的去把 Intel 的市場給吃掉」，並在後段說「AMD 我也覺得說它在競爭上，它是比 Intel 有優勢的」（rows 39–42）；屬明確看多 AMD 表態。不確定性邊界：他同時說 AMD 與輝達在 AI 領域距離還很遠、輝達 CUDA 優勢難追，沒有給 AMD 目標價、估值、部位或時間表，不是買進建議。",
+      "eps": [
+        "EP318"
+      ],
+      "first_ep": "EP318",
+      "id": "ep318-holding-3",
+      "importance": "⭐⭐⭐⭐",
+      "name": "AMD（超微，AMD）",
+      "notion_id": "446b9258820781ad8e0bfe7ab018087c",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "NASDAQ-NVDA",
+      "description": "在談美股開年漲勢時明說「像我自己最大的部位就是特斯拉跟輝達」，並說輝達從底部漲了四、五成；後在 Intel／AMD 比較段落明說「我是站在輝達這一邊的」，認為輝達在 AI 佈局深、CUDA 優勢難追上（rows 17、42）；屬明確的當前做多輝達部位表態。不確定性邊界：他未揭露部位金額、成本或比重，也說自己很常看錯、資料可能被公司或大環境改變，沒有目標價或時間表，不是買進建議。",
+      "eps": [
+        "EP318"
+      ],
+      "first_ep": "EP318",
+      "id": "ep318-holding-4",
+      "importance": "⭐⭐⭐⭐",
+      "name": "輝達 NVIDIA（NVDA）",
+      "notion_id": "446b9258820781b6a910f2ecfdce40cc",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "TWSE-3443",
+      "description": "回覆聽眾問高位階的 ASIC 與航空股時說 ASIC「應該就講創意吧」，雖提到客戶可能延後 tape-out 的壞消息，但說創意是他去年看 memo 與未來展望時「少數都還看好的一家公司」，是少數被看好的 ASIC 股、有資金在關注（rows 97–99）；屬明確看多創意表態。不確定性邊界：他同時提到客戶延後 tape-out 的壞消息、說「稍微注意聽聽就好」，沒有目標價、部位或時間表，且語氣是回覆聽眾的舉例，不是買進建議。",
+      "eps": [
+        "EP318"
+      ],
+      "first_ep": "EP318",
+      "id": "ep318-holding-5",
+      "importance": "⭐⭐⭐⭐",
+      "name": "創意（Global Unichip，3443）",
+      "notion_id": "446b9258820781e99e5df2c4f7265ef6",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "SECTOR-AVIATION",
+      "description": "回答航空股問題時說「我覺得可能表現不會這麼好」，因為過去的獲利來自航空貨運附加費與漲價，開始載客後未必那麼賺錢，認為不會到很賺錢、也難推升股價，報復性旅遊走完可能回歸平靜，並說「這是我自己的一個猜想」（rows 99–100）；屬明確偏空表態（做空）。不確定性邊界：這是他的個人猜想，未指名航空公司、沒有放空部位、目標價或價位，航空需求也可能超乎預期，不是放空建議。",
+      "eps": [
+        "EP318"
+      ],
+      "first_ep": "EP318",
+      "id": "ep318-holding-6",
+      "importance": "⭐⭐⭐⭐",
+      "name": "航空股（貨運附加費與報復性旅遊）",
+      "notion_id": "446b92588207817b85e4e6f13b264bed",
       "type": "🏢公司/標的"
     }
   ]
