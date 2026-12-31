@@ -18946,9 +18946,9 @@
     "last_update": "2026-12-31",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP321 分析報告",
+    "source": "EP1-EP322 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 3072,
+    "total_entities": 3084,
     "total_relations": 911
   },
   "nodes": [
@@ -57707,6 +57707,156 @@
       "importance": "⭐⭐⭐⭐",
       "name": "微軟 Bing（AI 應用）",
       "notion_id": "447b92588207811695f5f2498dd38404",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "人人不信反而會噴",
+      "eps": [
+        "EP322"
+      ],
+      "first_ep": "EP322",
+      "id": "ep322-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "行情總在大家覺得不可能時噴出",
+      "notion_id": "447b9258820781a1873ed3e9b51712aa",
+      "type": "🧠心法"
+    },
+    {
+      "description": "百萬到千萬差在胃納量",
+      "eps": [
+        "EP322"
+      ],
+      "first_ep": "EP322",
+      "id": "ep322-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "百萬到千萬的差別是胃納量",
+      "notion_id": "447b9258820781eeabe4fe311488358e",
+      "type": "🧠心法"
+    },
+    {
+      "description": "賠錢要檢討自己",
+      "eps": [
+        "EP322"
+      ],
+      "first_ep": "EP322",
+      "id": "ep322-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "賠錢要檢討自己",
+      "notion_id": "447b9258820781ac8043c4110139bb04",
+      "type": "🧠心法"
+    },
+    {
+      "description": "AI不是騙局",
+      "eps": [
+        "EP322"
+      ],
+      "first_ep": "EP322",
+      "id": "ep322-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "AI 不是騙局",
+      "notion_id": "447b925882078170b555efd910307c60",
+      "type": "🧠心法"
+    },
+    {
+      "description": "資安是需要壞人的產業",
+      "eps": [
+        "EP322"
+      ],
+      "first_ep": "EP322",
+      "id": "ep322-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "資安是需要壞人的產業",
+      "notion_id": "447b9258820781e4b0a9e3785724a06f",
+      "type": "🧠心法"
+    },
+    {
+      "description": "物質目標沒有終點",
+      "eps": [
+        "EP322"
+      ],
+      "first_ep": "EP322",
+      "id": "ep322-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "物質目標沒有終點",
+      "notion_id": "447b9258820781158771ce2841d32122",
+      "type": "🧠心法"
+    },
+    {
+      "code": "PORTFOLIO-SELF",
+      "description": "被問軟著陸等總經劇本時直言「你可以把我們這邊想像成就多軍台，我也不跟你演啦，我自己跟你講說，老子就是多軍啦」，並說若下跌至少還有錢可以加（row 75）；前文也提到交易室多數人降低部位、但股市仍會有曝險（rows 41–43）。屬明確的自身多頭立場表態。不確定性邊界：未指名個股、部位比例、價位或槓桿，明確說不知道會不會跌，不是買進或擇時建議。",
+      "eps": [
+        "EP322"
+      ],
+      "first_ep": "EP322",
+      "id": "ep322-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "自身市場立場（多軍、留現金加碼）",
+      "notion_id": "447b92588207813489c6e61f17e16333",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "NASDAQ-MSFT",
+      "description": "說 Google 付給蘋果的授權金從 100 億增至 150 億美元，接下來「微軟有機會去挑戰這個位置」，並引述 Nadella 要讓「Google Dance」、可能搶 iOS 的內建搜尋引擎位置（rows 43–48）。屬對微軟搜尋與 AI 攻勢的積極研究表態。不確定性邊界：他個人假設蘋果應不會直接換成微軟，只是競爭與合作推演，未提持股、價位、時間表或買進建議。",
+      "eps": [
+        "EP322"
+      ],
+      "first_ep": "EP322",
+      "id": "ep322-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "微軟（MSFT）搜尋引擎挑戰",
+      "notion_id": "447b9258820781038e04d5dbe18e0a1b",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "NASDAQ-AAPL",
+      "description": "分析搜尋引擎競爭時說「無論如何，蘋果在這裡面應該就會受惠」，因為有底氣向 Google 漲價，可能再一次收割；並提蘋果有收購計畫支持自研搜尋（rows 46–48）。屬明確的受惠預期表態。不確定性邊界：只是競爭格局推論，未提自身部位、價位、買進建議，也說短期內看不到蘋果自推搜尋。",
+      "eps": [
+        "EP322"
+      ],
+      "first_ep": "EP322",
+      "id": "ep322-holding-3",
+      "importance": "⭐⭐⭐⭐",
+      "name": "蘋果（AAPL）搜尋競爭受惠",
+      "notion_id": "447b92588207818da3c3ff62b54e3e1e",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "THEME-MEMORY",
+      "description": "說在 AI 部分看到資安與前幾集聊過的記憶體相關機會，記憶體主要在美商、台廠可能就是創見，但創見股價已噴多（rows 64–68），並稱「現在覺得明朗的東西，就是記憶體相關的內容」（row 68）。屬明確納入追蹤的題材表態。不確定性邊界：未指名具體美商標的、沒有部位或價位，且說台廠創見已漲多，不是買進建議。",
+      "eps": [
+        "EP322"
+      ],
+      "first_ep": "EP322",
+      "id": "ep322-holding-4",
+      "importance": "⭐⭐⭐⭐",
+      "name": "記憶體相關類股（美商為主、台廠創見）",
+      "notion_id": "447b92588207817eb426f8c13551879b",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "THEME-CYBERSECURITY",
+      "description": "AI 時代資料有價、隱私意識提高使資安成為剛需，並說「現在覺得明朗的東西，就是記憶體相關的內容，然後以及可能像資安相關內容」（rows 56–68）。屬明確納入追蹤的題材表態。不確定性邊界：沒有指定單一標的、部位、價位或時間表，僅說從美系資安到台系硬體供應鏈可以綁在一起看、觀察股價是否進攻。",
+      "eps": [
+        "EP322"
+      ],
+      "first_ep": "EP322",
+      "id": "ep322-holding-5",
+      "importance": "⭐⭐⭐⭐",
+      "name": "資安類股（美系資安＋台系 ODM）",
+      "notion_id": "447b9258820781db8bfee9d0e1e1e0c5",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "NASDAQ-CRWD",
+      "description": "說 CrowdStrike 是大家已非常熟悉、過去分析聊過的「非常強的一個 Software as a Service 的資安公司」，並延伸談美系資安與台系 ODM 結合（rows 62–64）。屬正面的研究追蹤表態。不確定性邊界：只是既有的公司評價與產業分析，未提持股、價位或買進建議，也沒有新的財務預估。",
+      "eps": [
+        "EP322"
+      ],
+      "first_ep": "EP322",
+      "id": "ep322-holding-6",
+      "importance": "⭐⭐⭐⭐",
+      "name": "CrowdStrike（CRWD）",
+      "notion_id": "447b92588207814b89e2ff6ed975d78c",
       "type": "🏢公司/標的"
     }
   ]
