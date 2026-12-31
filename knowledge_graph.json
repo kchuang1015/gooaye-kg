@@ -18941,14 +18941,14 @@
   "metadata": {
     "apply_authorized": false,
     "created": "2026-02-24",
-    "lastUpdated": "2026-12-30",
+    "lastUpdated": "2026-12-31",
     "last_repair": "2026-02-28",
-    "last_update": "2026-12-30",
+    "last_update": "2026-12-31",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP320 分析報告",
+    "source": "EP1-EP321 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 3065,
+    "total_entities": 3072,
     "total_relations": 911
   },
   "nodes": [
@@ -56117,9 +56117,10 @@
     },
     {
       "code": "TWSE-2308",
-      "description": "展望 2023 年權值股時把台達電與台積電並列「最可以注意的兩支」（rows 1004–1024）；屬明確關注研究表態。不確定性邊界：他自嘲去年權值股預測完全 miss、只是勇敢預測，未揭露部位、價位或加碼理由，不是買進建議。",
+      "description": "談台達電（2308）的 Power supplies、風扇散熱、車用電子與自動化，說電動車時代是台達電的 shining moment，「我會覺得他有點希望」，若起來可能帶動產業，「這個是我們的一個初步的觀察」（rows 76–80）。屬明確研究觀察表態。不確定性邊界：只是初步觀察與「有點希望」，未揭露部位、價位或買進建議，也提到電動車零組件已開始被殺價、一兩年後可能不香。",
       "eps": [
-        "EP310"
+        "EP310",
+        "EP321"
       ],
       "first_ep": "EP310",
       "id": "ep310-holding-6",
@@ -57550,9 +57551,10 @@
       "type": "🏢公司/標的"
     },
     {
-      "description": "賺錢也要守得住",
+      "description": "賺錢要守得住",
       "eps": [
-        "EP320"
+        "EP320",
+        "EP321"
       ],
       "first_ep": "EP320",
       "id": "ep320-mindsets-1",
@@ -57620,6 +57622,92 @@
       "name": "同儕育兒壓力",
       "notion_id": "446b9258820781a88a34fddeaacf7841",
       "type": "🧠心法"
+    },
+    {
+      "description": "不要整天all in all out",
+      "eps": [
+        "EP321"
+      ],
+      "first_ep": "EP321",
+      "id": "ep321-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "不要整天 all in all out",
+      "notion_id": "447b925882078187a620d275112aaa00",
+      "type": "🧠心法"
+    },
+    {
+      "description": "只有新手賺完整段",
+      "eps": [
+        "EP321"
+      ],
+      "first_ep": "EP321",
+      "id": "ep321-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "只有新手賺完那整段",
+      "notion_id": "447b9258820781b3a3f2c6c4c7303ed2",
+      "type": "🧠心法"
+    },
+    {
+      "description": "先問Why me",
+      "eps": [
+        "EP321"
+      ],
+      "first_ep": "EP321",
+      "id": "ep321-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "先問 Why me",
+      "notion_id": "447b92588207816cb6f1e695cee56890",
+      "type": "🧠心法"
+    },
+    {
+      "description": "電動車是台達電時刻",
+      "eps": [
+        "EP321"
+      ],
+      "first_ep": "EP321",
+      "id": "ep321-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "電動車是台達電 shining moment",
+      "notion_id": "447b9258820781bb854bd5b2cf29b2d6",
+      "type": "🧠心法"
+    },
+    {
+      "description": "微軟Bing會放圖案",
+      "eps": [
+        "EP321"
+      ],
+      "first_ep": "EP321",
+      "id": "ep321-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "微軟 Bing AI 搜尋",
+      "notion_id": "447b9258820781949bf5f0c9ea3b814f",
+      "type": "🧠心法"
+    },
+    {
+      "code": "PORTFOLIO-SELF",
+      "description": "自述現股加期貨、含保證金的總部位通常維持 80–90% 以上，把握高時會拉到 1.2–1.3 倍；本波反彈後近日持續減碼，今天把全部質押部位清掉，轉為純現股並留現金（rows 21–25）。屬直接現行多頭曝險。不確定性邊界：未指名個股、成本或精確水位，且他明確說正在降低槓桿與部位，不代表看空或加碼，也不是跟單建議。",
+      "eps": [
+        "EP321"
+      ],
+      "first_ep": "EP321",
+      "id": "ep321-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "台股自身總部位（現股＋期貨，主動減碼）",
+      "notion_id": "447b92588207812f841af2d66af64979",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "NASDAQ-MSFT",
+      "description": "談微軟 Bing 搜尋引擎右上角將放 AI 圖示、按下去可做重點統整，「我真的覺得這家 AI 太令人興奮了，之後一定有很多酷的東西可以跟大家分享」（rows 106–107）。屬對微軟 AI 產品的積極追蹤表態。不確定性邊界：只是讚賞 AI 功能，未說買微軟或任何股票，也未給部位、價位或時間表，不是買進建議。",
+      "eps": [
+        "EP321"
+      ],
+      "first_ep": "EP321",
+      "id": "ep321-holding-3",
+      "importance": "⭐⭐⭐⭐",
+      "name": "微軟 Bing（AI 應用）",
+      "notion_id": "447b92588207811695f5f2498dd38404",
+      "type": "🏢公司/標的"
     }
   ]
 }
