@@ -18946,9 +18946,9 @@
     "last_update": "2026-12-31",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP322 分析報告",
+    "source": "EP1-EP323 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 3084,
+    "total_entities": 3094,
     "total_relations": 911
   },
   "nodes": [
@@ -57857,6 +57857,130 @@
       "importance": "⭐⭐⭐⭐",
       "name": "CrowdStrike（CRWD）",
       "notion_id": "447b92588207814b89e2ff6ed975d78c",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "這次拉回是讚機會",
+      "eps": [
+        "EP323"
+      ],
+      "first_ep": "EP323",
+      "id": "ep323-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "這次拉回是讚機會",
+      "notion_id": "447b9258820781c796b7d73c7a906b52",
+      "type": "🧠心法"
+    },
+    {
+      "description": "半導體狂漲要減碼",
+      "eps": [
+        "EP323"
+      ],
+      "first_ep": "EP323",
+      "id": "ep323-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "半導體狂漲要減碼",
+      "notion_id": "447b9258820781408ebec62939bc14d3",
+      "type": "🧠心法"
+    },
+    {
+      "description": "建議長輩買債券",
+      "eps": [
+        "EP323"
+      ],
+      "first_ep": "EP323",
+      "id": "ep323-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "建議長輩買債券",
+      "notion_id": "447b9258820781f0b036dfbf4175a68a",
+      "type": "🧠心法"
+    },
+    {
+      "description": "出來混一定會挨刀",
+      "eps": [
+        "EP323"
+      ],
+      "first_ep": "EP323",
+      "id": "ep323-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "出來混一定會挨刀",
+      "notion_id": "447b9258820781bf9955c922c427bbed",
+      "type": "🧠心法"
+    },
+    {
+      "description": "巴菲特賣八成台積電",
+      "eps": [
+        "EP323"
+      ],
+      "first_ep": "EP323",
+      "id": "ep323-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "巴菲特賣八成台積電",
+      "notion_id": "447b92588207817f939bc52b9c051291",
+      "type": "🧠心法"
+    },
+    {
+      "description": "台積電搶走特斯拉單",
+      "eps": [
+        "EP323"
+      ],
+      "first_ep": "EP323",
+      "id": "ep323-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "台積電搶走特斯拉單",
+      "notion_id": "447b9258820781e9818cc37fddba3b1b",
+      "type": "🧠心法"
+    },
+    {
+      "code": "TWSE-6285",
+      "description": "說啟碁在車用布局很不錯，應已與美國電動車充電樁公司達成合作協議，並要大家「稍微去看一下」（row 40）；屬明確納入研究追蹤的公司表態。不確定性邊界：明說後續出貨量不知道，未提自身持股、價位、時間表或買進建議，只是研究觀察。",
+      "eps": [
+        "EP323"
+      ],
+      "first_ep": "EP323",
+      "id": "ep323-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "啟碁（6285）車用與充電樁合作",
+      "notion_id": "447b925882078191bab1c148a7f4a136",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "PORTFOLIO-SELF",
+      "description": "說手上有現金、這波拉回是「很讚的機會」，並表示自己會在季線附近再考慮進場；前文也說半導體狂漲時必須減碼（rows 43–53）。屬明確的自身偏多、逢回布局立場表態。不確定性邊界：明說不是操作建議、每個人要承擔自己能接受的風險，且會等季線附近、不確定會跌多深，未指名個股、價位或部位比例。",
+      "eps": [
+        "EP323"
+      ],
+      "first_ep": "EP323",
+      "id": "ep323-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "自身市場立場（半導體拉回是機會、季線再考慮）",
+      "notion_id": "447b9258820781a4a9edcb7f3751be55",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "THEME-CYBERSECURITY-SUPPLY",
+      "description": "回答 VPN 投資機會時說上集談到的資安公司很多在美股，台股則是供應鏈硬體設備，「上一集講到的東西都有切這塊，你可以注意」（rows 62–63）；屬明確延續研究追蹤的台股供應鏈表態。不確定性邊界：沒有指定個別台股公司、部位、價位或時間表，是產業線索而非買進建議。",
+      "eps": [
+        "EP323"
+      ],
+      "first_ep": "EP323",
+      "id": "ep323-holding-3",
+      "importance": "⭐⭐⭐⭐",
+      "name": "資安台股供應鏈（延續 EP322 觀察）",
+      "notion_id": "447b9258820781fe8541ce868f568159",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "US-BONDS",
+      "description": "回答長輩 150 萬資產配置時說「現在是一個很好的機會，直接買債券」，認為債券適合長輩、放到到期可穩定領息，並建議公司債或美國公債（rows 90–92）；屬明確看多債券的表態。不確定性邊界：是針對長輩屬性與存續到期的配置建議，未指定債券 ETF、存續期間或比重，也提醒美元定存有匯差風險，不是對所有人的買進建議。",
+      "eps": [
+        "EP323"
+      ],
+      "first_ep": "EP323",
+      "id": "ep323-holding-4",
+      "importance": "⭐⭐⭐⭐",
+      "name": "美國公債與投資級債（長輩配置）",
+      "notion_id": "447b9258820781f58a86e1f5c45257fb",
       "type": "🏢公司/標的"
     }
   ]
