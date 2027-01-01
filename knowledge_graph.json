@@ -18941,14 +18941,14 @@
   "metadata": {
     "apply_authorized": false,
     "created": "2026-02-24",
-    "lastUpdated": "2026-12-31",
+    "lastUpdated": "2027-01-01",
     "last_repair": "2026-02-28",
-    "last_update": "2026-12-31",
+    "last_update": "2027-01-01",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP323 分析報告",
+    "source": "EP1-EP324 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 3094,
+    "total_entities": 3102,
     "total_relations": 911
   },
   "nodes": [
@@ -57981,6 +57981,104 @@
       "importance": "⭐⭐⭐⭐",
       "name": "美國公債與投資級債（長輩配置）",
       "notion_id": "447b9258820781f58a86e1f5c45257fb",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "中性偏悲觀",
+      "eps": [
+        "EP324"
+      ],
+      "first_ep": "EP324",
+      "id": "ep324-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "航空股中性偏悲觀",
+      "notion_id": "448b9258820781a6bd8aee5ef793d839",
+      "type": "🧠心法"
+    },
+    {
+      "description": "小型股量化條件",
+      "eps": [
+        "EP324"
+      ],
+      "first_ep": "EP324",
+      "id": "ep324-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "小型股量化條件",
+      "notion_id": "448b9258820781999c9ecfa00254da91",
+      "type": "🧠心法"
+    },
+    {
+      "description": "工業電腦毛利漂亮",
+      "eps": [
+        "EP324"
+      ],
+      "first_ep": "EP324",
+      "id": "ep324-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "工業電腦毛利漂亮",
+      "notion_id": "448b92588207818e83ebcecc3da294fb",
+      "type": "🧠心法"
+    },
+    {
+      "description": "來市場是來賺錢",
+      "eps": [
+        "EP324"
+      ],
+      "first_ep": "EP324",
+      "id": "ep324-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "來市場是來賺錢",
+      "notion_id": "448b92588207813fa61af7626844aebe",
+      "type": "🧠心法"
+    },
+    {
+      "description": "認知還太淺",
+      "eps": [
+        "EP324"
+      ],
+      "first_ep": "EP324",
+      "id": "ep324-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "認知還太淺",
+      "notion_id": "448b925882078182807de52d878ea88c",
+      "type": "🧠心法"
+    },
+    {
+      "description": "不吃回吐",
+      "eps": [
+        "EP324"
+      ],
+      "first_ep": "EP324",
+      "id": "ep324-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "不吃回吐",
+      "notion_id": "448b9258820781b99ab7d7c21281ca01",
+      "type": "🧠心法"
+    },
+    {
+      "code": "TWSE-2610/2618",
+      "description": "回顧先前 QA 對航空股的意見：附加費紅利消失、看不到未來一兩季明顯好轉，明說「我是比較處於說中性偏比較悲觀在看待這個產業」，並在 row 88 說「沒有辦法去看多他」；屬對航空產業的明確偏空表態。不確定性邊界：是產業看法而非放空建議，未揭露任何空單、價位或時間表；星宇航空的飆漲另述，不併入本列。",
+      "eps": [
+        "EP324"
+      ],
+      "first_ep": "EP324",
+      "id": "ep324-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "航空股產業（華航2610／長榮航2618）",
+      "notion_id": "448b9258820781d087c3ee1bfb46caa7",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "TWSE-2395/6414/6166/6192/6105/3594",
+      "description": "逐列說明工業電腦族群的客製化、缺料受害與緩解、母公司採購庇蔭後，明說「我把資金塞進這些小硅谷」（row 131），並在 rows 106–108 說明自己的選股條件（過去四季獲利、市值較小、營收成長、董監持股）；屬自身資金的現行做多部位表態。不確定性邊界：未揭露個股明細、部位大小、成本價位或加減碼時間表，族群點名（研華／樺漢／凌華／立端／瑞傳／磐儀）只作敘事，不代表個股建议。",
+      "eps": [
+        "EP324"
+      ],
+      "first_ep": "EP324",
+      "id": "ep324-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "工業電腦族群（研華2395／樺漢6414／凌華6166／立端6192／瑞傳6105／磐儀3594）",
+      "notion_id": "448b9258820781489b2fe5979559b200",
       "type": "🏢公司/標的"
     }
   ]
