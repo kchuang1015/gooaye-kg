@@ -18946,9 +18946,9 @@
     "last_update": "2027-01-01",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP325 分析報告",
+    "source": "EP1-EP326 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 3114,
+    "total_entities": 3120,
     "total_relations": 911
   },
   "nodes": [
@@ -57374,10 +57374,11 @@
     },
     {
       "code": "NASDAQ-NVDA",
-      "description": "在盤點 AI 受惠者時說「目前看起來最大的應該就是 TSM 輝達跟 Tesla」，並說輝達有很強勁的 AI 晶片跟 CUDA、OpenAI 用輝達的 Solution 訓練 ChatGPT（rows 351–446）；屬明確看多輝達表態。不確定性邊界：未揭露部位金額、成本或比重，也說輝達二月財報還要再看，沒有目標價或時間表，不是買進建議。",
+      "description": "主持人自述「我自己本身是輝達第五第六年的投資者了，吃過兩次他媽的腰斬」，屬直接且現行的多頭部位揭露；同段並以訓練電腦市佔九成以上、CUDA 綁定說明其寡佔優勢（「基本上就直接看輝達就對了」）。不確定性邊界：這是長抱部位的誠實揭露，不是短線看多建議——他同時說這次 earnings call「有點吹過頭」、「你要期待它在 AI 相關的營收快速的噴上來，我覺得比較困難一點」，並提醒「不能過度暈船」，因此方向只反映現有 exposure。",
       "eps": [
         "EP318",
-        "EP319"
+        "EP319",
+        "EP326"
       ],
       "first_ep": "EP318",
       "id": "ep318-holding-4",
@@ -58230,6 +58231,78 @@
       "name": "高通（QCOM）／博通（AVGO）",
       "notion_id": "448b925882078152b674d8516790be42",
       "type": "🏢公司/標的"
+    },
+    {
+      "description": "沒有共識的題材才有甜頭",
+      "eps": [
+        "EP326"
+      ],
+      "first_ep": "EP326",
+      "id": "ep326-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "沒有共識的題材才有甜頭",
+      "notion_id": "448b9258820781a3a087c708dbef1cde",
+      "type": "🧠心法"
+    },
+    {
+      "description": "技術進展與商業成功是兩回事",
+      "eps": [
+        "EP326"
+      ],
+      "first_ep": "EP326",
+      "id": "ep326-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "技術進展與商業成功是兩回事",
+      "notion_id": "448b925882078188913edb0d8a6df514",
+      "type": "🧠心法"
+    },
+    {
+      "description": "訓練電腦寡佔直接看輝達",
+      "eps": [
+        "EP326"
+      ],
+      "first_ep": "EP326",
+      "id": "ep326-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "訓練電腦量少價高寡佔",
+      "notion_id": "448b92588207816d835ce8b0d18f3045",
+      "type": "🧠心法"
+    },
+    {
+      "description": "Edge Computing會是爆發重點",
+      "eps": [
+        "EP326"
+      ],
+      "first_ep": "EP326",
+      "id": "ep326-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "Edge 終端量大才是爆發重點",
+      "notion_id": "448b92588207812b9d85d918f62cb8c1",
+      "type": "🧠心法"
+    },
+    {
+      "description": "不能原地舒服會出事情",
+      "eps": [
+        "EP326"
+      ],
+      "first_ep": "EP326",
+      "id": "ep326-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "不能原地舒服",
+      "notion_id": "448b925882078100a6a3f205248ffcd1",
+      "type": "🧠心法"
+    },
+    {
+      "description": "多數人高估自己的耐受度",
+      "eps": [
+        "EP326"
+      ],
+      "first_ep": "EP326",
+      "id": "ep326-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "不要高估自己的耐受度",
+      "notion_id": "448b9258820781d7a3c2f585cde86699",
+      "type": "🧠心法"
     }
   ]
 }
