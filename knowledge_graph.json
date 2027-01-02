@@ -18946,9 +18946,9 @@
     "last_update": "2027-01-02",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP327 分析報告",
+    "source": "EP1-EP328 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 3129,
+    "total_entities": 3139,
     "total_relations": 911
   },
   "nodes": [
@@ -58413,6 +58413,130 @@
       "importance": "⭐⭐⭐⭐",
       "name": "Vanguard Total World Stock ETF（VT）",
       "notion_id": "449b9258820781afbec8ce463a021925",
+      "type": "🏢公司/標的"
+    },
+    {
+      "description": "年初就決定今年不做空",
+      "eps": [
+        "EP328"
+      ],
+      "first_ep": "EP328",
+      "id": "ep328-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "今年不做空：便宜時要多買而不是放空",
+      "notion_id": "449b92588207810c8332fb0405e62922",
+      "type": "🧠心法"
+    },
+    {
+      "description": "只買會上漲的股票是動能精髓",
+      "eps": [
+        "EP328"
+      ],
+      "first_ep": "EP328",
+      "id": "ep328-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "只買會上漲的股票，代價是摩擦成本",
+      "notion_id": "449b925882078192a975f8e3b1a2d69e",
+      "type": "🧠心法"
+    },
+    {
+      "description": "跌破盤整區間就減碼出場",
+      "eps": [
+        "EP328"
+      ],
+      "first_ep": "EP328",
+      "id": "ep328-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "進場看基本面，出場融合技術面、跌破區間就減碼",
+      "notion_id": "449b92588207819a921bf2f00e0f884a",
+      "type": "🧠心法"
+    },
+    {
+      "description": "持股以工業電腦與資安為主，媒體大量切入",
+      "eps": [
+        "EP328"
+      ],
+      "first_ep": "EP328",
+      "id": "ep328-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "大量媒體曝光是強催化，也可能是出貨時機",
+      "notion_id": "449b9258820781a4a851fd21dd118665",
+      "type": "🧠心法"
+    },
+    {
+      "description": "SiC材料還是香，只是價格太貴",
+      "eps": [
+        "EP328"
+      ],
+      "first_ep": "EP328",
+      "id": "ep328-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "SiC 降用量是 cost down，不是材料失去價值",
+      "notion_id": "449b9258820781e4aaa8e69d27e7a4e3",
+      "type": "🧠心法"
+    },
+    {
+      "description": "服役最難的是服從不想做的事",
+      "eps": [
+        "EP328"
+      ],
+      "first_ep": "EP328",
+      "id": "ep328-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "服役最難的不是體能，而是要服從",
+      "notion_id": "449b9258820781da9520f9b398b3bb11",
+      "type": "🧠心法"
+    },
+    {
+      "code": "PORTFOLIO-SELF",
+      "description": "自述目前持股主軸是工業電腦與資安、去年底開始佈局、今年兩者表現都不錯，並在前段明說「算是很明確的就直接在做多啦」，同時把槓桿位與期貨位去掉、換到現股；屬現行多頭曝險與部位結構的直接揭露。不確定性邊界：這是部位與操作方式的誠實揭露，不是叫聽眾照做，也沒有指名個股、價位或建議進場時點。",
+      "eps": [
+        "EP328"
+      ],
+      "first_ep": "EP328",
+      "id": "ep328-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "主持人現行持股主軸（工業電腦＋資安，現股、去槓桿）",
+      "notion_id": "449b92588207812ab8f0d7e0e5d2462b",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "TSLA/AUTO-SUPPLY",
+      "description": "自述除了直接買特斯拉，也買車用供應鏈，理由是同為看好、公司展望連動性高，並採汰弱留強布局；Investor Day 後決定車用供應鏈先抱著。屬現行多頭部位的直接揭露。不確定性邊界：他同時明說 SiC 用量縮減對供應鏈一定有衝擊、估值會受影響，只是判斷長期可能反而加速滲透，並非無風險推薦，也沒有加碼指令。",
+      "eps": [
+        "EP328"
+      ],
+      "first_ep": "EP328",
+      "id": "ep328-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "特斯拉（TSLA）與車用供應鏈",
+      "notion_id": "449b92588207819c94b0dfaf1fc56f30",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "WOLF",
+      "description": "自述持有 Wolfspeed，理由是它在第三代半導體碳化矽基板市佔最高、技術最領先；特斯拉宣布 SiC 用量縮減 75% 後，他判斷問題在價格太貴而非材料不行，決定 hold 住這個供應鏈。屬現行多頭部位的直接揭露。不確定性邊界：他明說短期會吃到逆風、市佔也在慢慢下滑、毛利可能被壓縮，這是既有部位的持有決定，不是買進建議。",
+      "eps": [
+        "EP328"
+      ],
+      "first_ep": "EP328",
+      "id": "ep328-holding-3",
+      "importance": "⭐⭐⭐⭐",
+      "name": "Wolfspeed（碳化矽基板）",
+      "notion_id": "449b92588207812cadaee6051e9ca321",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "FOOD-LIANHWA",
+      "description": "回答「肥宅對應哪種股票」時指名聯華食品這類食品股：平常沒有人注意，但股災崩下來時「這個東西可能還是可以考慮買」；屬對指名個股的明確觀察／研究立場。不確定性邊界：這是條件式的觀察名單（要等股災），不是現有部位，也沒有任何價位或買進時點建議。",
+      "eps": [
+        "EP328"
+      ],
+      "first_ep": "EP328",
+      "id": "ep328-holding-4",
+      "importance": "⭐⭐⭐⭐",
+      "name": "聯華食品與食品股（股災觀察名單）",
+      "notion_id": "449b925882078146b978c2d0d2be6c83",
       "type": "🏢公司/標的"
     }
   ]
