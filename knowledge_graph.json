@@ -18941,14 +18941,14 @@
   "metadata": {
     "apply_authorized": false,
     "created": "2026-02-24",
-    "lastUpdated": "2027-01-01",
+    "lastUpdated": "2027-01-02",
     "last_repair": "2026-02-28",
-    "last_update": "2027-01-01",
+    "last_update": "2027-01-02",
     "migration_stage": "EP1-EP80-full-postimage",
     "ontology_registry_version": "1.2.0",
-    "source": "EP1-EP326 分析報告",
+    "source": "EP1-EP327 分析報告",
     "source_set_sha256": "414ea8f3bf8dbd806fe44a3f861bfb288fcf6ed881e0f20a4ca4b6b0ebba5432",
-    "total_entities": 3120,
+    "total_entities": 3129,
     "total_relations": 911
   },
   "nodes": [
@@ -58303,6 +58303,117 @@
       "name": "不要高估自己的耐受度",
       "notion_id": "448b9258820781d7a3c2f585cde86699",
       "type": "🧠心法"
+    },
+    {
+      "description": "工作是最快到第一桶金的方式",
+      "eps": [
+        "EP327"
+      ],
+      "first_ep": "EP327",
+      "id": "ep327-mindsets-1",
+      "importance": "⭐⭐⭐",
+      "name": "小本金先靠工作，不靠捷徑",
+      "notion_id": "449b9258820781ba86fae41280f9a582",
+      "type": "🧠心法"
+    },
+    {
+      "description": "快速獲利方法存在但高機率會死",
+      "eps": [
+        "EP327"
+      ],
+      "first_ep": "EP327",
+      "id": "ep327-mindsets-2",
+      "importance": "⭐⭐⭐",
+      "name": "高報酬的方法都隱含高機率死亡",
+      "notion_id": "449b9258820781e09d02ded09e601d3d",
+      "type": "🧠心法"
+    },
+    {
+      "description": "先評估下檔風險",
+      "eps": [
+        "EP327"
+      ],
+      "first_ep": "EP327",
+      "id": "ep327-mindsets-3",
+      "importance": "⭐⭐⭐",
+      "name": "先評估下檔風險再談上檔",
+      "notion_id": "449b92588207818ebac5ca3821f5f270",
+      "type": "🧠心法"
+    },
+    {
+      "description": "只能賺到認知範圍內的錢",
+      "eps": [
+        "EP327"
+      ],
+      "first_ep": "EP327",
+      "id": "ep327-mindsets-4",
+      "importance": "⭐⭐⭐",
+      "name": "只能賺到認知範圍內的錢",
+      "notion_id": "449b9258820781718a2df2226edcddbd",
+      "type": "🧠心法"
+    },
+    {
+      "description": "資本主義是長期的接力賽",
+      "eps": [
+        "EP327"
+      ],
+      "first_ep": "EP327",
+      "id": "ep327-mindsets-5",
+      "importance": "⭐⭐⭐",
+      "name": "資本主義是長期的接力賽",
+      "notion_id": "449b9258820781eab746fb9e0748581f",
+      "type": "🧠心法"
+    },
+    {
+      "description": "慢慢來真的比較快",
+      "eps": [
+        "EP327"
+      ],
+      "first_ep": "EP327",
+      "id": "ep327-mindsets-6",
+      "importance": "⭐⭐⭐",
+      "name": "慢慢來真的比較快",
+      "notion_id": "449b9258820781299af6c5b856ad5778",
+      "type": "🧠心法"
+    },
+    {
+      "code": "PORTFOLIO-SELF",
+      "description": "回答聽眾「當初還是菜雞怎麼敢融資融到滿」時自述「我都是融資全滿」、但同時維持三到五檔標的的適量配置、明說不會 all in，並在後段強調基本風控（避免非判斷力造成的失誤）與敬畏市場；屬現行多頭曝險的自我揭露。不確定性邊界：這是操作方式的誠實揭露，不是叫聽眾照做，也沒有指名任何標的；同一段他自承菜雞期信心過高、事後回頭看「怎麼這麼敢」，因此方向只反映現有 exposure。",
+      "eps": [
+        "EP327"
+      ],
+      "first_ep": "EP327",
+      "id": "ep327-holding-1",
+      "importance": "⭐⭐⭐⭐",
+      "name": "主持人自身槓桿與部位配置（融資全滿、3–5 檔）",
+      "notion_id": "449b9258820781a0ba7fd39c5324a1f6",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "00675/00685",
+      "description": "對聽眾 006208（20%）為核心的配置，建議把 2% 撥去「00675、00685 之類的」槓桿型 ETF、每年再平衡，並說「如果這邊看對，你也可以賺到更多的錢」；指名工具且為偏多表態。不確定性邊界：他同時明說槓桿型 ETF「本身就是增加更多的風險」、要先評估，屬有條件的建議而非無風險推薦，也不是他自己的部位。",
+      "eps": [
+        "EP327"
+      ],
+      "first_ep": "EP327",
+      "id": "ep327-holding-2",
+      "importance": "⭐⭐⭐⭐",
+      "name": "台股槓桿型 ETF（00675／00685）",
+      "notion_id": "449b925882078168b946d3e28106acf9",
+      "type": "🏢公司/標的"
+    },
+    {
+      "code": "VT",
+      "description": "對繼承兩百萬現金、詢問如何穩妥運用的聽眾，給出「還有一個更無腦的做法，就是直接去買VT」「它就是很穩」的明確建議，指名全球市值型 ETF 並表態其穩健性；同段也建議參考前面聽眾的美股／台股配置。不確定性邊界：這是給聽眾的配置建議、不是主持人自身部位，且他同時要求先整理情緒、不要一次把所有錢打進去、不要做超出認知範圍的事。",
+      "eps": [
+        "EP327"
+      ],
+      "first_ep": "EP327",
+      "id": "ep327-holding-3",
+      "importance": "⭐⭐⭐⭐",
+      "name": "Vanguard Total World Stock ETF（VT）",
+      "notion_id": "449b9258820781afbec8ce463a021925",
+      "type": "🏢公司/標的"
     }
   ]
 }
